@@ -1,0 +1,27 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj.user
+# renv (se versiona renv.lock, no la librería)
+renv/library/
+renv/local/
+renv/staging/
+renv/cellar/
+# Quarto
+/.quarto/
+report/*_files/
+report/*.html
+slides/*_files/
+slides/*.html
+*_cache/
+# Resultados regenerables
+data/processed/*
+!data/processed/.gitkeep
+output/**/*.png
+output/**/*.pdf
+output/**/*.rds
+# Sistema
+.DS_Store
+.obsidian/

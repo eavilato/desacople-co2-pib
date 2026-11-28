@@ -1,0 +1,29 @@
+---
+title: "¿Se desacopla el CO2 del crecimiento económico? Panel de países, 2000 a 2022"
+author: "Enrique Avila Torres"
+lang: es
+format:
+  pdf: default
+  html: default
+execute:
+  echo: false
+  warning: false
+---
+
+## Introducción
+
+## Datos
+
+## Análisis exploratorio
+
+## Elasticidad CO2-PIB
+
+## Modelo jerárquico y validación
+
+## Explicación con la mezcla energética
+
+## Conclusiones y limitaciones
+
+## Declaración de uso de herramientas de IA
+
+## Referencias

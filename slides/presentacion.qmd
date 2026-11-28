@@ -1,0 +1,14 @@
+---
+title: "Desacople CO2-PIB"
+author: "Enrique Avila Torres"
+lang: es
+format: revealjs
+---
+
+## Pregunta
+
+## Datos
+
+## Resultados
+
+## Conclusiones

@@ -1,0 +1,7 @@
+# Registro de uso de herramientas de IA
+
+Antes de usar IA, revisar la política del profesor para el curso. Este registro sirve para la declaración del informe.
+
+| Fecha | Herramienta | Para qué | Qué revisé o cambié yo |
+|---|---|---|---|
+| 2026-11-27 | Claude (Anthropic) | Comparar opciones de proyecto, diseño, propuesta y estructura inicial del repositorio | Elegí la opción y el enfoque; pendiente revisar el diseño |
