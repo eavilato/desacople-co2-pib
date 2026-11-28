@@ -66,13 +66,6 @@ Se eligió servicios y no industria porque la industria incluye la extracción d
   - La democracia y las rentas podrían reflejar en parte la calidad de las estadísticas del PIB más que diferencias en el uso de energía.
   - 2020 (pandemia) es un año atípico.
 
-## Propuesta opcional: Monte Carlo (pendiente de confirmar)
-
-Si hay tiempo, se agregan dos usos de Monte Carlo. Ninguno cambia la regla de decisión de H1 a H5 de arriba: se reportarían como análisis complementarios.
-
-- **Propagar la incertidumbre de la primera etapa a la segunda.** La meta-regresión usa las elasticidades estimadas de cada país como si fueran datos, aunque tienen error. Se simularían muchas veces elasticidades plausibles para cada país, a partir de su distribución estimada o de un bootstrap de sus años, y se volvería a ajustar la meta-regresión en cada réplica. La dispersión de los coeficientes entre réplicas muestra cuánto cambian las conclusiones por el ruido de la primera etapa. El modelo jerárquico ya incorpora esta incertidumbre, así que la comparación también sirve para validar el contraste frecuentista.
-- **Pruebas de permutación para H1 a H5.** Se permutarían los valores de cada covariable entre países, manteniendo las demás fijas, para obtener la distribución del coeficiente cuando no hay asociación. El valor p resultante no depende de suponer normalidad y se compararía con el de REML.
-
 ## Plan de trabajo
 
 | Fechas | Actividad |
@@ -88,7 +81,7 @@ Si hay tiempo, se agregan dos usos de Monte Carlo. Ninguno cambia la regla de de
 | 9 a 10 dic | Revisión, presentación y ensayo |
 | 11 dic | Entrega |
 
-Si hay atraso, se recortan primero los extras exploratorios (incluida la propuesta de Monte Carlo), después la extensión a 2024, y la pregunta de calidad de vida se reduce a una figura. Las hipótesis H1 a H5 con sus comprobaciones de robustez y la tabla de sensibilidad a la fuente no se recortan. El plan día a día está en `PLAN.md`.
+Si hay atraso, se recortan primero los extras exploratorios, después la extensión a 2024, y la pregunta de calidad de vida se reduce a una figura. Las hipótesis H1 a H5 con sus comprobaciones de robustez y la tabla de sensibilidad a la fuente no se recortan. El plan día a día está en `PLAN.md`.
 
 ## Fuentes de datos
 
