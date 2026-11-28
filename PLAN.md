@@ -4,7 +4,7 @@ Cada día termina con un commit. Las tareas marcadas con **(clave)** son las que
 
 | Día | Tarea | Entregable |
 |---|---|---|
-| Sáb 28 nov | Instalar R, Quarto y paquetes; `renv::init()`; abrir el proyecto; **confirmar panel (164 países vs. 79)** | `renv.lock`, repo funcionando |
+| Sáb 28 nov | Instalar R, Quarto y paquetes; `renv::init()`; abrir el proyecto | `renv.lock`, repo funcionando |
 | Dom 29 nov | **(clave)** Limpieza: panel 2000-2022, quitar agregados (World, continentes), tasas de crecimiento con diferencias de logaritmos | `scripts/01_limpieza.R`, `data/processed/panel.rds`, tabla de cobertura |
 | Lun 30 nov | Univariado: CO2 per cápita, crecimiento del PIB y del CO2, proporción de fósiles | 2 figuras y tabla resumen |
 | Mar 1 dic | Bivariado: crecimiento CO2 contra PIB; MCO por país y elasticidad agrupada | `03_mco_bootstrap.R` (parte MCO), figura de dispersión |
@@ -21,4 +21,4 @@ Cada día termina con un commit. Las tareas marcadas con **(clave)** son las que
 
 **Holgura:** si el Gibbs se atrasa, el 6 de diciembre se reduce a la parte de México y la permutación; la sensibilidad a 2020 pasa al 9.
 
-**Punto abierto:** la propuesta usa el panel de 164 países para estimar la elasticidad y el subpanel de 79 para explicarla con la mezcla energética. Confirmar antes del 29 de noviembre.
+**Panel (decidido el 28 nov):** 164 países para estimar la elasticidad y el subpanel de 79 para explicarla con la mezcla energética.
