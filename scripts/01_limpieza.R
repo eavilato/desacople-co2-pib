@@ -3,7 +3,8 @@
 # (160, mezcla de la EIA) y subpanel de robustez (79, mezcla del Energy Institute).
 # Entrada: data/raw/. Salida: data/processed/panel.rds, data/processed/panel.csv,
 # data/processed/ndc.csv, output/tables/cobertura_fuentes.csv,
-# output/tables/paises_muestras.csv.
+# output/tables/paises_muestras.csv, output/tables/covariables_pais.csv
+# (una fila por país con las covariables fijadas en docs/hipotesis.md).
 
 suppressPackageStartupMessages(library(tidyverse))
 source("R/funciones.R")
@@ -124,6 +125,17 @@ cw <- leer("climatewatch-emisiones-sector.csv") |>
             sector_manufactura_pct = pct_seguro(manufactura, total),
             sector_edificios_pct = pct_seguro(edificios, total))
 
+# 8b. Extras y bienestar (réplicas de los WDI y del IDH) ---------------------------
+extras <- leer("extras-bienestar.csv") |>
+  filter(between(year, 1999, ANIO_EXT)) |>
+  mutate(serie = recode(serie,
+    "eg_imp_cons_zs" = "importaciones_energia_pct",
+    "en_atm_pm25_mc_m3" = "pm25",
+    "sp_dyn_le00_in" = "esperanza_vida",
+    "sh_dyn_mort" = "mortalidad_menores5",
+    "hdi_human_development_index" = "idh")) |>
+  pivot_wider(names_from = serie, values_from = value)
+
 # NDC (una fila por país; se usa en la explicación como agrupación)
 ndc <- leer("climatewatch-ndc.csv") |>
   select(iso3c, indicador, valor) |>
@@ -142,6 +154,7 @@ panel <- co2 |>
   left_join(fmi, by = c("iso3c", "year")) |>
   left_join(grapher, by = c("iso3c", "year")) |>
   left_join(cw, by = c("iso3c", "year")) |>
+  left_join(extras, by = c("iso3c", "year")) |>
   arrange(iso3c, year) |>
   group_by(iso3c) |>
   mutate(
@@ -224,10 +237,50 @@ cobertura <- tribble(
   "democracia_liberal",    "V-Dem (OWID)",                   2000, 2022,
   "subsidios_fosiles_pct", "UNEP (OWID)",                    2010, 2022,
   "co2_cw",                "Climate Watch",                  2000, 2022,
-  "sector_electricidad_pct", "Climate Watch",                2000, 2022
+  "sector_electricidad_pct", "Climate Watch",                2000, 2022,
+  "servicios_pct",         "Banco Mundial WDI",              2000, 2022,
+  "importaciones_energia_pct", "Banco Mundial WDI (réplica)", 2000, 2022,
+  "pm25",                  "Banco Mundial WDI (réplica)",    2000, 2022,
+  "esperanza_vida",        "Banco Mundial WDI (réplica)",    2000, 2022,
+  "mortalidad_menores5",   "Banco Mundial WDI (réplica)",    2000, 2022,
+  "idh",                   "PNUD vía Gapminder",             2000, 2022
 ) |>
   mutate(paises_164 = pmap_int(list(variable, desde, hasta), contar_completos, d = p164))
 write_csv(cobertura, "output/tables/cobertura_fuentes.csv")
 
+# 12. Covariables por país (definición fijada en docs/hipotesis.md) ---------------
+# Promedios de 2000 a 2022 con los años disponibles; cambios = promedio 2020-2022
+# menos promedio 2000-2002. Sin imputación: un país sin dato queda fuera de esa prueba.
+prom <- function(x) if (all(is.na(x))) NA_real_ else mean(x, na.rm = TRUE)
+cambio <- function(x, year) prom(x[year >= 2020 & year <= 2022]) - prom(x[year >= 2000 & year <= 2002])
+covariables <- panel |>
+  filter(muestra_164, between(year, ANIO_INI, ANIO_FIN)) |>
+  group_by(iso3c, pais, muestra_160, muestra_79) |>
+  summarise(
+    # Hipótesis principales (H1 a H5)
+    fosil_pct_eia      = prom(fosil_pct_eia),
+    rentas_recursos_pct = prom(rentas_recursos_pct),
+    democracia_liberal = prom(democracia_liberal),
+    servicios_pct      = prom(servicios_pct),
+    log_pib_pc_ppa     = log(prom(pib_pc_ppa)),
+    # Robustez con el Energy Institute (79 países)
+    fosil_pct_ei       = prom(fosil_pct_ei),
+    # Extras opcionales (exploratorios)
+    importaciones_energia_pct = prom(importaciones_energia_pct),
+    cambio_pm25        = cambio(pm25, year),
+    # Pregunta aparte: bienestar (no son covariables de beta_i)
+    esperanza_vida_2000 = prom(esperanza_vida[year <= 2002]),
+    cambio_esperanza_vida = cambio(esperanza_vida, year),
+    cambio_log_mortalidad5 = cambio(log(mortalidad_menores5), year),
+    idh_2000           = prom(idh[year <= 2002]),
+    cambio_idh         = cambio(idh, year),
+    .groups = "drop") |>
+  mutate(across(where(is.double), \(v) ifelse(is.finite(v), v, NA_real_))) |>
+  mutate(muestra_principal = muestra_160 & !is.na(fosil_pct_eia) & !is.na(rentas_recursos_pct) &
+           !is.na(democracia_liberal) & !is.na(servicios_pct) & !is.na(log_pib_pc_ppa))
+write_csv(covariables, "output/tables/covariables_pais.csv")
+
+message(sprintf("Covariables: %d países con las 5 de las hipótesis principales",
+                sum(covariables$muestra_principal)))
 message(sprintf("Panel: %d filas; muestras 164 = %d, 160 = %d, 79 = %d",
                 nrow(panel), length(paises_164), length(paises_160), length(paises_79)))

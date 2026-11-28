@@ -22,7 +22,13 @@ execute:
 
 ## Modelo jerárquico y validación
 
-## Explicación con la mezcla energética
+## Explicación de las diferencias entre países
+
+<!-- H1 a H5 fijadas en docs/hipotesis.md: fósiles (EIA), rentas de recursos, democracia liberal, servicios, ingreso. Declarar el cribado previo (output/tables/cribado_covariables.csv), Holm y robustez. Redactar como asociación entre países, no como efecto causal. -->
+
+## Desacople y bienestar
+
+<!-- Pregunta aparte y descriptiva: probabilidad de desacople contra cambio en esperanza de vida, mortalidad de menores de 5 e IDH (2000-02 a 2020-22). -->
 
 ## Sensibilidad a la fuente de datos
 
