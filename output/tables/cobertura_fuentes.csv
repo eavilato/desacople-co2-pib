@@ -1,0 +1,31 @@
+variable,fuente,desde,hasta,paises_164
+co2_gcb,Global Carbon Budget (OWID),2000,2022,164
+pib_maddison,Maddison Project (OWID),2000,2022,164
+co2_consumo,Global Carbon Budget (OWID),2000,2022,117
+fosil_pct_ei,Energy Institute (OWID),2000,2022,79
+fosil_pct_eia,EIA International,2000,2022,160
+co2_eia,EIA International,2000,2022,161
+fosil_elec_pct,Ember / Energy Institute (OWID),2000,2022,163
+pib_wdi,Banco Mundial WDI,2000,2022,160
+pib_wdi,Banco Mundial WDI,2000,2024,159
+pib_pwt,Penn World Table 11.0,2000,2022,160
+pib_pc_ppa,Banco Mundial WDI,2000,2022,158
+industria_pct,Banco Mundial WDI,2000,2022,146
+manufactura_pct,Banco Mundial WDI,2000,2022,132
+urbano_pct,Banco Mundial WDI,2000,2022,163
+comercio_pct,Banco Mundial WDI,2000,2022,139
+intensidad_energia,Banco Mundial WDI,2000,2021,161
+rentas_recursos_pct,Banco Mundial WDI,2000,2021,153
+renov_final_pct,Banco Mundial WDI,2000,2021,162
+co2_edgar_wdi,EDGAR v<c3><ad>a Banco Mundial,2000,2022,160
+co2_edgar,EDGAR 2026,2000,2022,161
+co2_edgar,EDGAR 2026,2000,2024,161
+gob_efectividad,Banco Mundial WGI,2002,2022,161
+gob_estado_derecho,Banco Mundial WGI,2002,2022,163
+crec_pib_fmi,FMI WEO,2000,2024,154
+anomalia_temp,Copernicus ERA5 (OWID),2000,2022,158
+precio_carbono,Dolphin y Merkle (OWID),2000,2022,164
+democracia_liberal,V-Dem (OWID),2000,2022,160
+subsidios_fosiles_pct,UNEP (OWID),2010,2022,136
+co2_cw,Climate Watch,2000,2022,162
+sector_electricidad_pct,Climate Watch,2000,2022,159

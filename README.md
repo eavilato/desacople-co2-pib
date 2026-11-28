@@ -9,14 +9,14 @@ Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias C
 ## Estructura
 
 ```
-data/raw/          Datos de Our World in Data (copia del 27 nov 2026)
+data/raw/          Datos crudos de 11 fuentes (copia del 27 y 28 nov 2026)
 data/processed/    Panel limpio (se regenera, no se versiona)
 R/                 Funciones reutilizables (Gibbs, bootstrap)
-scripts/           Análisis en orden: 00 descarga ... 06 explicación
+scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad
 output/            Figuras y tablas (se regeneran)
 report/            Informe en Quarto (4 a 6 páginas)
 slides/            Presentación en Quarto revealjs (20 min)
-docs/              Propuesta y diseño
+docs/              Propuesta, diseño y diccionario de datos (fuentes-datos.md)
 PLAN.md            Plan día a día
 USO-IA.md          Registro de uso de herramientas de IA
 ```
@@ -28,7 +28,7 @@ Requisitos: R 4.4 o más reciente y Quarto.
 ```r
 install.packages("renv")
 renv::restore()                       # instala las versiones de renv.lock
-for (s in sort(list.files("scripts", "^0[1-6].*\\.R$", full.names = TRUE))) source(s)
+for (s in sort(list.files("scripts", "^0[1-7].*\\.R$", full.names = TRUE))) source(s)
 ```
 
 ```bash
@@ -38,4 +38,15 @@ quarto render slides/presentacion.qmd
 
 ## Datos y citas
 
-Our World in Data, *Energy dataset* (github.com/owid/energy-data) y *CO2 and Greenhouse Gas Emissions dataset* (github.com/owid/co2-data), que consolidan datos del Energy Institute (Statistical Review of World Energy), Global Carbon Project, Ember y la U.S. Energy Information Administration. Licencia CC BY 4.0.
+`scripts/00_descargar_datos.R` descarga todo sin clave (no repite lo que ya existe) y `scripts/01_limpieza.R` arma el panel. Muestras: 164 países para estimar la elasticidad, 160 con la mezcla energética de la EIA para explicarla y 79 con datos del Energy Institute como comprobación. El diccionario, las licencias y la cobertura están en [`docs/fuentes-datos.md`](docs/fuentes-datos.md).
+
+| Fuente | Qué aporta | Licencia |
+|---|---|---|
+| Our World in Data (Global Carbon Budget, Maddison, Energy Institute, Ember) | CO2, PIB, población, mezcla energética de 79 países, CO2 de consumo | CC BY 4.0 |
+| EIA, International Energy Data | Mezcla de energía primaria de 160 países, CO2 alternativo | Dominio público |
+| Banco Mundial, WDI y WGI | Covariables, gobernanza, PIB y CO2 alternativos | CC BY 4.0 |
+| Penn World Table 11.0 | PIB real para sensibilidad, capital humano | CC BY 4.0 |
+| EDGAR 2026 (JRC) | CO2 fósil total y por sector | CC BY-NC-ND 4.0 |
+| FMI, World Economic Outlook | Crecimiento del PIB | Uso libre con cita |
+| OWID grapher (Dolphin y Merkle, ERA5, V-Dem, UNEP) | Precio del carbono, temperatura, democracia, subsidios | CC BY 4.0 (V-Dem CC BY-SA) |
+| Climate Watch (WRI) | CO2 por sector y metas de las NDC | CC BY 4.0 |

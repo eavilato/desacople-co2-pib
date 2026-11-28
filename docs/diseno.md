@@ -1,6 +1,6 @@
 # Opción 2: ¿Se desacopla el CO2 del crecimiento económico? Panel de países, 2000 a 2022
 
-Diseño, 2026-11-27. Estado: **opción elegida por Enrique el 2026-11-27; falta su aprobación del diseño para pasar al plan**. Comparativo en `comparativo.md`.
+Diseño, 2026-11-27; actualizado el 2026-11-28 con las fuentes nuevas. Estado: **opción elegida por Enrique el 2026-11-27; panel decidido el 28 nov; Enrique pidió incorporar las fuentes de prioridad A y B el 28 nov**. Comparativo en `comparativo.md`; diccionario de datos en `docs/fuentes-datos.md`.
 
 ## Intención y por qué
 Mismo curso y rúbrica que la opción 1 (informe de 4 a 6 páginas, entrega el 11 de dic., trabajo individual). Enrique quiere que el proyecto siga siendo de energía (petróleo y gas, renovables, emisiones de CO2) y que la prioridad sea tener los mejores datos posibles.
@@ -12,6 +12,7 @@ Pregunta: **¿cuánto crecen las emisiones de CO2 cuando crece la economía de u
 - Mostrar que compartir información entre países (modelo jerárquico) da estimaciones más confiables que país por país.
 - Comparar el modelo jerárquico con el panel agrupado y con las estimaciones individuales.
 - Explicar las diferencias entre países con la mezcla energética, con México como caso destacado.
+- Comprobar que las conclusiones no dependen de la fuente de datos (CO2 y PIB de varias fuentes).
 
 ## Fuera de alcance
 Causalidad (el diseño es observacional), proyecciones a futuro, modelos de series de tiempo avanzados y precios de energía.
@@ -20,11 +21,17 @@ Causalidad (el diseño es observacional), proyecciones a futuro, modelos de seri
 - Regresar niveles de CO2 contra niveles de PIB: ambos suben con el tiempo y da una relación espuria. **Siempre se usan tasas de crecimiento.**
 - Interpretar como "causa" una elasticidad.
 
-## Datos (descargados en `datos-owid/`)
-Our World in Data, conjuntos *energy-data* y *co2-data*, que consolidan el Statistical Review del Energy Institute, Global Carbon Project, Ember y la EIA. Hay que citar OWID y las fuentes originales.
-- **Panel principal:** países con CO2, PIB y población completos de 2000 a 2022.
-- **Subpanel:** unos 79 países (cerca del 80% de la población mundial) con además consumo de petróleo, gas y carbón y proporción de fósiles, para explicar diferencias.
-- Limitación: el PIB de OWID llega a 2022, y 2020 (pandemia) es un año atípico.
+## Datos (en `data/raw/`, detalle en `docs/fuentes-datos.md`)
+Base: Our World in Data, conjuntos *energy-data* y *co2-data* (CO2 del Global Carbon Budget, PIB de Maddison, mezcla del Energy Institute). Se agregan, por decisión de Enrique del 28 nov, las fuentes de prioridad A y B de la revisión de fuentes:
+- **A, para la explicación:** EIA International (proporción de fósiles, carbón, gas y petróleo en la energía primaria para 160 países), Banco Mundial WDI (PIB per cápita PPA, industria, manufactura, urbanización, comercio, intensidad energética, rentas de recursos) y WGI (gobernanza), y columnas de OWID que no se usaban (electricidad fósil, CO2 de consumo).
+- **A, para sensibilidad:** PIB del Banco Mundial (hasta 2024) y CO2 de EDGAR.
+- **B:** CO2 de consumo (GCB), EDGAR 2026 por sector, FMI WEO, Penn World Table 11.0, anomalía de temperatura (ERA5), precio del carbono ponderado por emisiones, Climate Watch (sectores y NDC), V-Dem y subsidios a fósiles.
+
+Muestras:
+- **Panel principal:** 164 países con CO2, PIB y población completos de 2000 a 2022.
+- **Subpanel de explicación:** 160 de esos países con mezcla energética de la EIA (faltan Afganistán, Gambia, Montenegro y Serbia). La proporción de fósiles de la EIA tiene correlación de 0.94 con la del Energy Institute en los 79 países comunes (diferencia media de 5.4 puntos).
+- **Subpanel de robustez:** los 79 países con la mezcla del Energy Institute (cerca del 80% de la población mundial), que era el subpanel original.
+- Limitación: el PIB de Maddison llega a 2022 y 2020 (pandemia) es un año atípico. La extensión a 2024 usa el PIB del Banco Mundial.
 
 ## Prueba exploratoria (no es resultado; sirve para dimensionar)
 Con tasas de crecimiento de 164 países y 3,608 observaciones: elasticidad agrupada cercana a 0.64; elasticidades por país entre −0.62 y 2.96 con mediana 0.73; **error estándar mediano de 0.37 y para el 52% de los países el intervalo del 95% incluye el cero**; en 42 de 164 países el CO2 baja mientras el PIB sube. México: elasticidad 0.72, error 0.18. Es decir, cada país por separado es muy ruidoso, lo que justifica el modelo jerárquico.
@@ -41,9 +48,26 @@ Decisiones mías (propuestas) salvo C.
 3. **Cautela con la clasificación:** el encogimiento acerca a todos los países a μ, así que el 96% de los intervalos jerárquicos excluye el cero (frente a 48% individual) por el efecto del promedio y no por diferencias entre países. La clasificación en desacople absoluto, relativo o acoplado se hace con la posterior de cada β_i y se reporta como probabilidad, no como etiqueta tajante.
 4. **Comparación:** elasticidades individuales (MCO), jerárquicas y agrupada; gráfico de "contracción" y tabla con ancho de intervalos.
 5. **Bootstrap por país** (Chihara, cap. 5 y 9) para la elasticidad agrupada y para una posible curva que se aplana con el ingreso.
-6. **Explicación:** regresar β_i (posterior) contra proporción de fósiles, PIB per cápita y carbón; pruebas de permutación entre grupos (ricos y emergentes).
+6. **Explicación (160 países):** regresar β_i (posterior) contra proporción de fósiles (EIA), carbón, PIB per cápita PPA, industria y efectividad del gobierno; repetir con los 79 del Energy Institute. Pruebas de permutación entre grupos: ricos y emergentes, y con o sin precio al carbono (solo 25 países tienen precio mayor que cero en 2022, por eso se usa como grupo y no como variable continua). La anomalía de temperatura entra como control opcional del crecimiento anual del CO2.
 7. **Validación:** simulación con β_i conocidos para verificar que el modelo jerárquico reduce el error frente a MCO; chequeo predictivo; sensibilidad a excluir 2020.
-8. **Herramienta:** R, reporte en Quarto en español.
+8. **Sensibilidad a la fuente** (`scripts/07_sensibilidad_fuentes.R`): repetir la elasticidad con CO2 de EDGAR y de la EIA, PIB del Banco Mundial, de la Penn World Table y del FMI, el periodo extendido a 2024 y el CO2 de consumo. Se reporta en una tabla: elasticidad agrupada, mediana, porcentaje en desacople absoluto y acoplado, correlación de los β_i con el caso base, y México.
+9. **Herramienta:** R, reporte en Quarto en español.
+
+## Prototipo con las fuentes nuevas (28 nov; no es resultado)
+Sensibilidad a la fuente (MCO por país, al menos 18 años con datos):
+
+| Caso | Agrupada | Mediana | Países | Correlación de β_i con la base | % desacople absoluto | % acoplado | México |
+|---|---|---|---|---|---|---|---|
+| Base: CO2 GCB y PIB Maddison | 0.64 | 0.73 | 164 | 1 | 6.7 | 26.2 | 0.72 |
+| PIB Banco Mundial | 0.73 | 0.78 | 161 | 0.70 | 8.1 | 29.8 | 0.66 |
+| PIB Penn World Table | 0.73 | 0.77 | 160 | 0.80 | 8.8 | 28.8 | 0.66 |
+| PIB FMI | 0.69 | 0.76 | 159 | 0.64 | 8.8 | 29.6 | 0.65 |
+| CO2 EDGAR 2026, PIB Maddison | 0.62 | 0.73 | 161 | 0.78 | 11.2 | 25.5 | 0.85 |
+| CO2 EIA, PIB Maddison | 0.61 | 0.79 | 161 | 0.41 | 13.0 | 39.1 | 0.77 |
+| CO2 de consumo, PIB Maddison | 0.79 | 1.08 | 118 | 0.34 | 5.1 | 55.9 | 1.06 |
+| PIB Banco Mundial, 2001-2024 | 0.73 | 0.76 | 161 | 0.66 | 7.5 | 30.4 | 0.67 |
+
+Lectura: la elasticidad promedio es estable (0.61 a 0.73 con CO2 territorial), pero el β_i de cada país cambia bastante según la fuente (correlaciones de 0.41 a 0.80). Esto refuerza el modelo jerárquico y obliga a reportar la clasificación por país con cautela. Con CO2 de consumo la elasticidad sube a 0.79 y la mitad de los países queda acoplada, lo que sugiere que parte del desacople territorial se explica por importar emisiones. En la explicación, la proporción de fósiles tiene pendiente negativa con t = −2.97 en 77 países y t = −1.78 en 158; deja de ser significativa al agregar industria y gobernanza.
 
 ## Mapa a la rúbrica
 Univariado: distribución de CO2 per cápita, crecimiento y proporción de fósiles. Bivariado: crecimiento de CO2 contra PIB y β_i contra mezcla energética. Visualizaciones: mapa o dispersión de elasticidades, contracción, desacople por grupo, México contra pares, mezcla energética. Interpretación: relación con política energética y desarrollo.
@@ -54,12 +78,14 @@ Chihara y Hesterberg (cap. 2, 5, 9, 11, 13), Robert (jerárquico y priors), Case
 ## Riesgos y lo abierto
 - Más trabajo de cálculo que la opción 1 (Gibbs jerárquico y simulación): 14 días alcanzan, pero sin margen holgado.
 - La elasticidad con 22 datos es ruidosa; el modelo jerárquico lo mitiga pero no lo elimina. Se dice explícitamente.
-- Propuesta mía, pendiente de confirmar: panel principal de 164 países para la elasticidad y subpanel de 79 para explicarla con la mezcla energética.
+- Más fuentes significa más limpieza: se mitiga con un solo script de unión (`01_limpieza.R`) y con la regla de recortar primero lo opcional (ver `PLAN.md`).
+- La elasticidad por país depende de la fuente; se reporta la tabla de sensibilidad y no se afirma la clasificación de un país con una sola fuente.
+- Licencias: EDGAR (IEA-EDGAR CO2) es CC BY-NC-ND, se permite el uso académico sin modificar el archivo; V-Dem es CC BY-SA. El resto es CC BY 4.0 o dominio público.
 
 ## Comparación con la opción 1
 | Criterio | Opción 1: volatilidad | Opción 2: desacople |
 |---|---|---|
-| Datos | EIA, 2,741 días, descarga ya probada | OWID, 164 países (79 con mezcla energética), descarga ya probada |
+| Datos | EIA, 2,741 días, descarga ya probada | OWID y 10 fuentes más, 164 países (160 con mezcla energética de la EIA), descarga ya probada |
 | Calidad de la fuente | Primaria y diaria | Compilada, citar fuentes originales |
 | Univariado y bivariado (45 pts con visualizaciones) | Bien, pero bivariado es solo WTI contra Henry Hub | Muy bien, bivariado es el centro |
 | Rigor estadístico | Cambio de punto, bootstrap por bloques, simulación | Jerárquico bayesiano, bootstrap por país, simulación |
