@@ -1,0 +1,11 @@
+caso,y,x,desde,hasta,agrupada,mediana,paises,cor_base,pct_absoluto,pct_acoplado,mexico
+Base: CO2 GCB ~ PIB Maddison,crec_co2,crec_pib,2001,2022,0.637,0.727,164,1,6.707,26.22,0.722
+CO2 GCB ~ PIB Banco Mundial,crec_co2,crec_pib_wdi,2001,2022,0.727,0.78,161,0.702,8.075,29.814,0.658
+CO2 GCB ~ PIB Penn World Table,crec_co2,crec_pib_pwt,2001,2022,0.726,0.768,160,0.802,8.75,28.75,0.658
+CO2 GCB ~ PIB FMI,crec_co2,crec_pib_fmi,2001,2022,0.693,0.76,159,0.635,8.805,29.56,0.654
+CO2 EDGAR ~ PIB Banco Mundial,crec_co2_wdi,crec_pib_wdi,2001,2022,0.717,0.797,158,0.688,8.861,26.582,0.773
+CO2 EDGAR 2026 ~ PIB Maddison,crec_co2_edgar,crec_pib,2001,2022,0.621,0.731,161,0.779,11.18,25.466,0.846
+CO2 EIA ~ PIB Maddison,crec_co2_eia,crec_pib,2001,2022,0.609,0.787,161,0.412,13.043,39.13,0.77
+CO2 de consumo ~ PIB Maddison,crec_co2_cons,crec_pib,2001,2022,0.792,1.077,118,0.335,5.085,55.932,1.062
+"CO2 GCB ~ PIB Banco Mundial, 2001-2024",crec_co2,crec_pib_wdi,2001,2024,0.728,0.756,161,0.662,7.453,30.435,0.666
+"CO2 EDGAR 2026 ~ PIB Banco Mundial, 2001-2024",crec_co2_edgar,crec_pib_wdi,2001,2024,0.713,0.809,158,0.615,10.127,25.949,0.783

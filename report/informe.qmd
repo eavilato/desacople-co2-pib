@@ -14,6 +14,8 @@ execute:
 
 ## Datos
 
+<!-- Panel de 164 países 2000-2022 (GCB y Maddison vía OWID); 160 con mezcla de la EIA para explicar; 79 del Energy Institute como robustez. Covariables: Banco Mundial (WDI, WGI), PWT, EDGAR, FMI, Climate Watch, precio del carbono, ERA5, V-Dem. Tabla de cobertura: output/tables/cobertura_fuentes.csv. Diccionario: docs/fuentes-datos.md. -->
+
 ## Análisis exploratorio
 
 ## Elasticidad CO2-PIB
@@ -21,6 +23,10 @@ execute:
 ## Modelo jerárquico y validación
 
 ## Explicación con la mezcla energética
+
+## Sensibilidad a la fuente de datos
+
+<!-- output/tables/sensibilidad_fuentes.csv: elasticidad con CO2 de EDGAR y EIA, PIB del Banco Mundial, PWT y FMI, periodo a 2024 y CO2 de consumo. -->
 
 ## Conclusiones y limitaciones
 
