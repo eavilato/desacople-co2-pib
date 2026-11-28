@@ -14,6 +14,8 @@
 #   EDGAR 2026 (JRC) .......... jeodpp.jrc.ec.europa.eu
 #   OWID grapher .............. precio del carbono, temperatura, V-Dem, subsidios fósiles
 #   Climate Watch (WRI) ....... emisiones por sector y contenido de las NDC
+#   WDI (réplica open-numbers) . importaciones de energía, PM2.5, esperanza de vida, mortalidad
+#   Gapminder systema_globalis . IDH (réplica del PNUD)
 
 suppressPackageStartupMessages({
   library(dplyr); library(tidyr); library(readr); library(purrr); library(jsonlite)
@@ -179,6 +181,20 @@ if (falta("climatewatch-ndc.csv")) {
     d <- fromJSON(sprintf("https://www.climatewatchdata.org/api/v1/data/ndc_content?indicator_ids[]=%s&per_page=1000", id))$data
     tibble(iso3c = d$iso_code3, indicador = slug, nombre = d$indicator_name, valor = d$value)
   }) |> bind_rows() |> filter(grepl("^[A-Z]{3}$", iso3c)) |> write_csv(ruta("climatewatch-ndc.csv"))
+}
+
+# 9. Extras y bienestar: réplicas en GitHub de los WDI y de Gapminder ------------
+# open-numbers replica los WDI completos (actualizado el 18 oct 2026) y el IDH del PNUD.
+# Se usan porque se descargan desde cualquier red; los valores son los del Banco Mundial y del PNUD.
+if (falta("extras-bienestar.csv")) {
+  wdi <- "https://raw.githubusercontent.com/open-numbers/ddf--open_numbers--world_development_indicators/master/datapoints/ddf--datapoints--%s--by--geo--time.csv"
+  gm  <- "https://raw.githubusercontent.com/open-numbers/ddf--gapminder--systema_globalis/master/countries-etc-datapoints/ddf--datapoints--%s--by--geo--time.csv"
+  series <- c(eg_imp_cons_zs = wdi, en_atm_pm25_mc_m3 = wdi, sp_dyn_le00_in = wdi,
+              sh_dyn_mort = wdi, hdi_human_development_index = gm)
+  imap(series, function(plantilla, id) {
+    d <- read_csv(sprintf(plantilla, id), show_col_types = FALSE)
+    tibble(iso3c = toupper(d$geo), serie = id, year = as.integer(d$time), value = d[[id]])
+  }) |> bind_rows() |> filter(year >= 1990, !is.na(value)) |> write_csv(ruta("extras-bienestar.csv"))
 }
 
 message("Listo. Archivos en ", dir_raw)

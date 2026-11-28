@@ -1,6 +1,6 @@
 # Fuentes de datos y diccionario
 
-Actualizado el 28 de noviembre de 2026. Todas las fuentes se descargan con `scripts/00_descargar_datos.R` y se unen en `scripts/01_limpieza.R`. La revisión completa de fuentes (incluidas las que se descartaron) está en la carpeta del proyecto, `fuentes-adicionales/revision-fuentes-datos.md`.
+Actualizado el 28 de noviembre de 2026 (covariables y bienestar agregados el mismo día). Todas las fuentes se descargan con `scripts/00_descargar_datos.R` y se unen en `scripts/01_limpieza.R`. La revisión completa de fuentes (incluidas las que se descartaron) está en la carpeta del proyecto, `fuentes-adicionales/revision-fuentes-datos.md`.
 
 ## Muestras
 
@@ -26,6 +26,7 @@ La lista de países de cada muestra se guarda en `output/tables/paises_muestras.
 | `owid-grapher-politica-clima.csv` | OWID grapher: Dolphin y Merkle (precio del carbono), Copernicus ERA5 (temperatura), V-Dem (democracia), UNEP (subsidios) | CC BY 4.0 (V-Dem CC BY-SA 4.0) | 1990-2025 | Política climática, clima, instituciones |
 | `climatewatch-emisiones-sector.csv` | Climate Watch (WRI), emisiones históricas, fuente 274 | CC BY 4.0 | 1990-2023 | Participación de sectores en el CO2 |
 | `climatewatch-ndc.csv` | Climate Watch, contenido de las NDC | CC BY 4.0 | Corte 2026 | Tipo y año de la meta climática (grupos) |
+| `extras-bienestar.csv` | WDI (réplica de open-numbers en GitHub, 18 oct 2026): `EG.IMP.CONS.ZS`, `EN.ATM.PM25.MC.M3`, `SP.DYN.LE00.IN`, `SH.DYN.MORT`; IDH del PNUD (réplica de Gapminder) | CC BY 4.0 | 1990-2024 | Extras exploratorios y pregunta de bienestar |
 
 ## Diccionario del panel (`data/processed/panel.rds`)
 
@@ -67,6 +68,21 @@ Una fila por país y año, de 2000 a 2024. Las tasas `crec_*` son diferencias de
 | `democracia_liberal`, `democracia_electoral` | Índices de democracia | 0 a 1 | V-Dem vía OWID |
 | `subsidios_fosiles_pct` | Subsidios a combustibles fósiles (desde 2010) | % del PIB | UNEP vía OWID |
 | `sector_electricidad_pct`, `sector_transporte_pct`, `sector_manufactura_pct`, `sector_edificios_pct` | Participación del sector en el CO2 | % | Climate Watch |
+| `importaciones_energia_pct` | Importaciones netas de energía (negativo = exportador neto) | % del uso | WDI |
+| `pm25` | Exposición media a PM2.5 | µg/m³ | WDI |
+| `esperanza_vida`, `mortalidad_menores5` | Esperanza de vida al nacer; mortalidad de menores de 5 | años; por 1,000 nacidos vivos | WDI |
+| `idh` | Índice de Desarrollo Humano | 0 a 1 | PNUD |
+
+## Covariables por país (`output/tables/covariables_pais.csv`)
+
+Una fila por país de los 164, definida en `docs/hipotesis.md`. Son promedios de 2000 a 2022 con los años disponibles, y los cambios se calculan como el promedio 2020-22 menos el promedio 2000-02. `muestra_principal` marca los 152 países con las cinco covariables de H1 a H5.
+
+| Columna | Uso | Países |
+|---|---|---|
+| `fosil_pct_eia`, `rentas_recursos_pct`, `democracia_liberal`, `servicios_pct`, `log_pib_pc_ppa` | H1 a H5 | 163, 162, 161, 162, 159 |
+| `fosil_pct_ei` | Robustez de H1 | 79 |
+| `importaciones_energia_pct`, `cambio_pm25` | Extras exploratorios | 139, 162 |
+| `esperanza_vida_2000`, `cambio_esperanza_vida`, `cambio_log_mortalidad5`, `idh_2000`, `cambio_idh` | Pregunta de bienestar | 163, 163, 162, 153, 153 |
 | `crec_co2`, `crec_co2_cons`, `crec_co2_eia`, `crec_co2_edgar`, `crec_co2_wdi` | Crecimiento del CO2 según cada fuente | log | Calculado |
 | `crec_pib`, `crec_pib_wdi`, `crec_pib_pwt`, `crec_pob` | Crecimiento del PIB y de la población | log | Calculado |
 
@@ -98,6 +114,11 @@ Países con la serie completa en el periodo indicado (de `output/tables/cobertur
 | Democracia liberal | V-Dem | 2000-2022 | 160 |
 | Subsidios fósiles | UNEP | 2010-2022 | 136 |
 | Sectores del CO2 | Climate Watch | 2000-2022 | 159 a 162 |
+| Servicios % PIB | Banco Mundial | 2000-2022 | 146 |
+| Importaciones netas de energía | Banco Mundial | 2000-2022 | 118 |
+| PM2.5 | Banco Mundial | 2000-2022 | 162 |
+| Esperanza de vida / mortalidad de menores de 5 | Banco Mundial | 2000-2022 | 163 / 162 |
+| IDH | PNUD | 2000-2022 | 152 |
 
 ## Acceso y reproducibilidad
 
@@ -121,3 +142,6 @@ Países con la serie completa en el periodo indicado (de `output/tables/cobertur
 - Coppedge, M. et al. (2026). V-Dem Dataset (versión 2026), procesado por Our World in Data.
 - UNEP (2026). Indicador ODS 12.c.1, subsidios a combustibles fósiles.
 - World Resources Institute (2026). Climate Watch, historical emissions y NDC content. climatewatchdata.org.
+- UNDP (2025). *Human Development Report*, series del IDH; réplica de Gapminder (github.com/open-numbers/ddf--gapminder--systema_globalis).
+- Réplica de los WDI: github.com/open-numbers/ddf--open_numbers--world_development_indicators.
+- Martínez, L. R. (2022). How Much Should We Trust the Dictator's GDP Growth Estimates? *Journal of Political Economy*, 130(10).

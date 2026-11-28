@@ -16,7 +16,7 @@ scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensi
 output/            Figuras y tablas (se regeneran)
 report/            Informe en Quarto (4 a 6 páginas)
 slides/            Presentación en Quarto revealjs (20 min)
-docs/              Propuesta, diseño y diccionario de datos (fuentes-datos.md)
+docs/              Propuesta, diseño, hipótesis fijadas (hipotesis.md) y diccionario de datos (fuentes-datos.md)
 PLAN.md            Plan día a día
 USO-IA.md          Registro de uso de herramientas de IA
 ```
@@ -38,7 +38,7 @@ quarto render slides/presentacion.qmd
 
 ## Datos y citas
 
-`scripts/00_descargar_datos.R` descarga todo sin clave (no repite lo que ya existe) y `scripts/01_limpieza.R` arma el panel. Muestras: 164 países para estimar la elasticidad, 160 con la mezcla energética de la EIA para explicarla y 79 con datos del Energy Institute como comprobación. El diccionario, las licencias y la cobertura están en [`docs/fuentes-datos.md`](docs/fuentes-datos.md).
+`scripts/00_descargar_datos.R` descarga todo sin clave (no repite lo que ya existe) y `scripts/01_limpieza.R` arma el panel. Muestras: 164 países para estimar la elasticidad, 160 con la mezcla energética de la EIA para explicarla y 79 con datos del Energy Institute como comprobación. El diccionario, las licencias y la cobertura están en [`docs/fuentes-datos.md`](docs/fuentes-datos.md). Las cinco covariables que explican la elasticidad y sus pruebas se fijaron de antemano en [`docs/hipotesis.md`](docs/hipotesis.md); los resultados son asociaciones entre países, no efectos causales.
 
 | Fuente | Qué aporta | Licencia |
 |---|---|---|
@@ -50,3 +50,4 @@ quarto render slides/presentacion.qmd
 | FMI, World Economic Outlook | Crecimiento del PIB | Uso libre con cita |
 | OWID grapher (Dolphin y Merkle, ERA5, V-Dem, UNEP) | Precio del carbono, temperatura, democracia, subsidios | CC BY 4.0 (V-Dem CC BY-SA) |
 | Climate Watch (WRI) | CO2 por sector y metas de las NDC | CC BY 4.0 |
+| Banco Mundial WDI (réplica de open-numbers en GitHub) y PNUD (vía Gapminder) | Importaciones de energía, PM2.5, esperanza de vida, mortalidad de menores de 5, IDH | CC BY 4.0 |

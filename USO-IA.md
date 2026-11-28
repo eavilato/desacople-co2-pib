@@ -6,3 +6,4 @@ Antes de usar IA, revisar la política del profesor para el curso. Este registro
 |---|---|---|---|
 | 2026-11-27 | Claude (Anthropic) | Comparar opciones de proyecto, diseño, propuesta y estructura inicial del repositorio | Elegí la opción y el enfoque; pendiente revisar el diseño |
 | 2026-11-28 | Claude (Anthropic) | Revisión de fuentes de datos adicionales; descarga de 8 fuentes nuevas; scripts de descarga, limpieza y sensibilidad; diccionario de datos; actualización del plan, el diseño y la propuesta | Pedí incorporar las fuentes A y B; pendiente revisar el PR, correr los scripts en mi computadora y validar el panel |
+| 2026-11-28 | Claude (Anthropic) | Cribado de 38 covariables candidatas; hipótesis fijadas de antemano; datos de bienestar y contaminación; actualización de documentos | Elegí las cinco covariables y dejé bienestar como pregunta aparte |

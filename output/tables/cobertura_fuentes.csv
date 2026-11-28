@@ -29,3 +29,9 @@ democracia_liberal,V-Dem (OWID),2000,2022,160
 subsidios_fosiles_pct,UNEP (OWID),2010,2022,136
 co2_cw,Climate Watch,2000,2022,162
 sector_electricidad_pct,Climate Watch,2000,2022,159
+servicios_pct,Banco Mundial WDI,2000,2022,146
+importaciones_energia_pct,Banco Mundial WDI (r<c3><a9>plica),2000,2022,118
+pm25,Banco Mundial WDI (r<c3><a9>plica),2000,2022,162
+esperanza_vida,Banco Mundial WDI (r<c3><a9>plica),2000,2022,163
+mortalidad_menores5,Banco Mundial WDI (r<c3><a9>plica),2000,2022,162
+idh,PNUD v<c3><ad>a Gapminder,2000,2022,152
