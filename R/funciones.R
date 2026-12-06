@@ -32,3 +32,46 @@ betas_mco <- function(panel, y = "crec_co2", x = "crec_pib", desde = 2001, hasta
 estandarizar <- function(d, vars) {
   d |> dplyr::mutate(dplyr::across(dplyr::all_of(vars), \(v) as.numeric(scale(v))))
 }
+
+# Muestreador de Gibbs para el modelo jerárquico de dos etapas:
+#   b_hat_i ~ Normal(beta_i, se_i^2)         (se_i conocido, de MCO)
+#   beta_i  ~ Normal(z_i' gamma, tau^2)      (z_i incluye el intercepto)
+#   gamma   ~ Normal(0, sd_gamma^2 I)        (prior normal difusa)
+#   tau     ~ half-Cauchy(0, escala_tau)     (prior débil; expansión de parámetros:
+#                                             tau2 | a ~ IG(1/2*(n+1), SS/2 + 1/a),
+#                                             a | tau2 ~ IG(1, 1/tau2 + 1/escala^2))
+# `Z` es la matriz n x p (primera columna de unos para el intercepto).
+# Devuelve una lista con arreglos de iteraciones: gamma (iter x p), tau2, beta (iter x n).
+gibbs_jerarquico <- function(b_hat, se, Z = matrix(1, length(b_hat), 1),
+                             n_iter = 6000, burn = 1000, sd_gamma = 100,
+                             escala_tau = 1, semilla = 1) {
+  set.seed(semilla)
+  n <- length(b_hat); p <- ncol(Z)
+  v <- se^2
+  gam <- solve(crossprod(Z), crossprod(Z, b_hat)) |> drop()
+  tau2 <- var(b_hat - drop(Z %*% gam)); a <- 1
+  beta <- b_hat
+  K <- n_iter - burn
+  out_g <- matrix(NA_real_, K, p, dimnames = list(NULL, colnames(Z)))
+  out_t <- numeric(K); out_b <- matrix(NA_real_, K, n)
+  rinvgamma <- function(shape, rate) 1 / rgamma(1, shape = shape, rate = rate)
+  for (it in seq_len(n_iter)) {
+    mu <- drop(Z %*% gam)
+    # beta_i | resto
+    prec <- 1 / v + 1 / tau2
+    beta <- rnorm(n, (b_hat / v + mu / tau2) / prec, sqrt(1 / prec))
+    # gamma | resto
+    P <- crossprod(Z) / tau2 + diag(1 / sd_gamma^2, p)
+    Sig <- solve(P)
+    gam <- drop(Sig %*% crossprod(Z, beta) / tau2) + drop(t(chol(Sig)) %*% rnorm(p))
+    # tau2 y variable auxiliar a
+    SS <- sum((beta - drop(Z %*% gam))^2)
+    tau2 <- rinvgamma((n + 1) / 2, SS / 2 + 1 / a)
+    a <- rinvgamma(1, 1 / tau2 + 1 / escala_tau^2)
+    if (it > burn) {
+      k <- it - burn
+      out_g[k, ] <- gam; out_t[k] <- tau2; out_b[k, ] <- beta
+    }
+  }
+  list(gamma = out_g, tau2 = out_t, beta = out_b)
+}
