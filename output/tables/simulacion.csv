@@ -1,0 +1,7 @@
+tau,modelo,rmse_mco,rmse_jer,mejora_pct,cobertura_95,tau_estimado
+0.15,con covariables,0.66,0.15,77.223,0.935,0.146
+0.15,sin covariables,0.662,0.207,68.782,0.955,0.28
+0.3,con covariables,0.66,0.241,63.523,0.948,0.305
+0.3,sin covariables,0.662,0.263,60.213,0.952,0.387
+0.45,con covariables,0.66,0.309,53.217,0.949,0.456
+0.45,sin covariables,0.662,0.319,51.844,0.95,0.516
