@@ -12,7 +12,7 @@ Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias C
 data/raw/          Datos crudos de 11 fuentes (copia del 27 y 28 nov 2026)
 data/processed/    Panel limpio (se regenera, no se versiona)
 R/                 Funciones reutilizables (Gibbs, bootstrap)
-scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad
+scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles
 output/            Figuras y tablas (se regeneran)
 report/            Informe en Quarto (4 a 6 páginas)
 slides/            Presentación en Quarto revealjs (20 min)
@@ -28,7 +28,7 @@ Requisitos: R 4.4 o más reciente y Quarto.
 ```r
 install.packages("renv")
 renv::restore()                       # instala las versiones de renv.lock
-for (s in sort(list.files("scripts", "^0[1-7].*\\.R$", full.names = TRUE))) source(s)
+for (s in sort(list.files("scripts", "^0[1-8].*\\.R$", full.names = TRUE))) source(s)
 ```
 
 ```bash

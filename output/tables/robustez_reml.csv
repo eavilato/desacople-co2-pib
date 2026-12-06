@@ -1,9 +1,9 @@
 hipotesis,variable,signo_esperado,gamma,ee,ic_inf,ic_sup,p,p_holm,n,tau2,tau2_nulo,caso
-H1,fosil_pct_ei,+,-0.02981,0.04327,-0.1146,0.05499,0.4908,0.6798,77,0.02893,0.07307,"R1: 79 pa<c3><ad>ses, f<c3><b3>siles Energy Institute"
-H2,rentas_recursos_pct,-,-0.05639,0.05908,-0.1722,0.05941,0.3399,0.6798,77,0.02893,0.07307,"R1: 79 pa<c3><ad>ses, f<c3><b3>siles Energy Institute"
-H3,democracia_liberal,+,0.1139,0.06153,-0.006704,0.2345,0.06417,0.2567,77,0.02893,0.07307,"R1: 79 pa<c3><ad>ses, f<c3><b3>siles Energy Institute"
-H4,servicios_pct,?,0.1055,0.06468,-0.02126,0.2323,0.1028,0.3085,77,0.02893,0.07307,"R1: 79 pa<c3><ad>ses, f<c3><b3>siles Energy Institute"
-H5,log_pib_pc_ppa,-,-0.1153,0.05116,-0.21560000000000001,-0.01505,0.02419,0.1209,77,0.02893,0.07307,"R1: 79 pa<c3><ad>ses, f<c3><b3>siles Energy Institute"
+H1,fosil_pct_ei,+,-0.02981,0.04327,-0.1146,0.05499,0.4908,0.6798,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
+H2,rentas_recursos_pct,-,-0.05639,0.05908,-0.1722,0.05941,0.3399,0.6798,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
+H3,democracia_liberal,+,0.1139,0.06153,-0.006704,0.2345,0.06417,0.2567,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
+H4,servicios_pct,?,0.1055,0.06468,-0.02126,0.2323,0.1028,0.3085,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
+H5,log_pib_pc_ppa,-,-0.1153,0.05116,-0.21560000000000001,-0.01505,0.02419,0.1209,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
 H1,fosil_pct_eia,+,-0.02802,0.04353,-0.1133,0.0573,0.5198,0.6694,151,0.06502,0.1041,"R2: CO2 EDGAR, PIB Banco Mundial"
 H2,rentas_recursos_pct,-,-0.06976,0.04353,-0.1551,0.01557,0.1091,0.4363,151,0.06502,0.1041,"R2: CO2 EDGAR, PIB Banco Mundial"
 H3,democracia_liberal,+,0.05257,0.0545,-0.05424,0.1594,0.3347,0.6694,151,0.06502,0.1041,"R2: CO2 EDGAR, PIB Banco Mundial"
@@ -14,8 +14,8 @@ H2,rentas_recursos_pct,-,-0.1431,0.04776,-0.2367,-0.04947,0.002738,0.01369,152,0
 H3,democracia_liberal,+,0.04452,0.05533,-0.06393,0.153,0.4211,1,152,0.049,0.09811,R3: sin 2020
 H4,servicios_pct,?,0.03879,0.06246,-0.08362,0.1612,0.5346,1,152,0.049,0.09811,R3: sin 2020
 H5,log_pib_pc_ppa,-,-0.09594,0.05343,-0.2007,0.00879,0.07258,0.2903,152,0.049,0.09811,R3: sin 2020
-H1,fosil_pct_eia,+,-0.01367,0.03691,-0.08602,0.05867,0.7111,0.7111,142,0.04397,0.09304,R4: sin los 10 de mayor error est<c3><a1>ndar
-H2,rentas_recursos_pct,-,-0.09331,0.0447,-0.1809,-0.005709,0.03683,0.1473,142,0.04397,0.09304,R4: sin los 10 de mayor error est<c3><a1>ndar
-H3,democracia_liberal,+,0.0963,0.04937,-4.697e-4,0.1931,0.05112,0.1534,142,0.04397,0.09304,R4: sin los 10 de mayor error est<c3><a1>ndar
-H4,servicios_pct,?,0.07869,0.05499,-0.02908,0.1865,0.1524,0.3048,142,0.04397,0.09304,R4: sin los 10 de mayor error est<c3><a1>ndar
-H5,log_pib_pc_ppa,-,-0.1223,0.04656,-0.2136,-0.03102,0.008635,0.04317,142,0.04397,0.09304,R4: sin los 10 de mayor error est<c3><a1>ndar
+H1,fosil_pct_eia,+,-0.01367,0.03691,-0.08602,0.05867,0.7111,0.7111,142,0.04397,0.09304,R4: sin los 10 de mayor error estándar
+H2,rentas_recursos_pct,-,-0.09331,0.0447,-0.1809,-0.005709,0.03683,0.1473,142,0.04397,0.09304,R4: sin los 10 de mayor error estándar
+H3,democracia_liberal,+,0.0963,0.04937,-4.697e-4,0.1931,0.05112,0.1534,142,0.04397,0.09304,R4: sin los 10 de mayor error estándar
+H4,servicios_pct,?,0.07869,0.05499,-0.02908,0.1865,0.1524,0.3048,142,0.04397,0.09304,R4: sin los 10 de mayor error estándar
+H5,log_pib_pc_ppa,-,-0.1223,0.04656,-0.2136,-0.03102,0.008635,0.04317,142,0.04397,0.09304,R4: sin los 10 de mayor error estándar
