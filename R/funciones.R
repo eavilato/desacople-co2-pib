@@ -44,8 +44,9 @@ estandarizar <- function(d, vars) {
 # Devuelve una lista con arreglos de iteraciones: gamma (iter x p), tau2, beta (iter x n).
 gibbs_jerarquico <- function(b_hat, se, Z = matrix(1, length(b_hat), 1),
                              n_iter = 6000, burn = 1000, sd_gamma = 100,
-                             escala_tau = 1, semilla = 1) {
-  set.seed(semilla)
+                             escala_tau = 1, semilla = NULL) {
+  # semilla = NULL no toca el generador (para simulaciones con una semilla global)
+  if (!is.null(semilla)) set.seed(semilla)
   n <- length(b_hat); p <- ncol(Z)
   v <- se^2
   gam <- solve(crossprod(Z), crossprod(Z, b_hat)) |> drop()

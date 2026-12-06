@@ -47,7 +47,7 @@ varianza <- tibble(
 v1 <- replace(unname(H), 1, "fosil_pct_ei")
 r1 <- tabla_gamma(ajusta(betas_base, filter(cov, muestra_79, !is.na(fosil_pct_ei)) |>
                            drop_na(all_of(v1)), v1), v1) |>
-  mutate(caso = "R1: 79 países, fósiles Energy Institute")
+  mutate(caso = "R1: Energy Institute (77 de 79 con datos completos)")
 # 2. CO2 de EDGAR (vía Banco Mundial) y PIB del Banco Mundial
 b2 <- betas_mco(panel, "crec_co2_wdi", "crec_pib_wdi")
 r2 <- tabla_gamma(ajusta(b2, cov_p, unname(H)), unname(H)) |>
@@ -96,7 +96,7 @@ bienestar <- map_dfr(resultados, \(v) {
   m <- lm(reformulate(c("beta_post", ini, "log_pib_pc_ppa"), v), data = d)
   tibble(resultado = v, n = nrow(d),
          spearman_beta = cor(d$beta_post, d[[v]], method = "spearman"),
-         spearman_p_relativo = cor(d$p_desacople_relativo, d[[v]], method = "spearman"),
+         spearman_p_relativo = cor(d$p_beta_menor_1, d[[v]], method = "spearman"),
          coef_beta_control = coef(m)["beta_post"],
          ee_control = summary(m)$coefficients["beta_post", 2],
          p_control = summary(m)$coefficients["beta_post", 4])

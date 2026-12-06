@@ -35,12 +35,15 @@ a <- correr(d0, matrix(1, nrow(d0), 1, dimnames = list(NULL, "mu")))
 post0 <- tibble(iso3c = d0$iso3c, beta_mco = d0$beta, se = d0$se,
                 beta_post = colMeans(a$beta),
                 ic_inf = apply(a$beta, 2, quantile, .025), ic_sup = apply(a$beta, 2, quantile, .975),
-                p_desacople_absoluto = colMeans(a$beta < 0),      # CO2 baja cuando el PIB sube
-                p_desacople_relativo = colMeans(a$beta < 1)) |>   # CO2 crece menos que el PIB
+                # beta_i es la elasticidad de corto plazo (tasa de crecimiento del CO2 contra la del
+                # PIB, año a año); la tendencia de largo plazo queda en el intercepto alpha_i.
+                # Por eso beta < 0 NO equivale a "desacople absoluto". El desacople en niveles
+                # (CO2 cae con PIB creciendo) se mide en scripts/08_desacople_niveles.R.
+                p_beta_negativo = colMeans(a$beta < 0),
+                p_beta_menor_1 = colMeans(a$beta < 1)) |>
   left_join(distinct(select(panel, iso3c, pais)), by = "iso3c") |>
-  mutate(clase = case_when(p_desacople_absoluto > .9 ~ "absoluto",
-                           p_desacople_relativo > .9 ~ "relativo",
-                           p_desacople_relativo < .1 ~ "acoplado", TRUE ~ "incierto"))
+  mutate(clase = case_when(p_beta_menor_1 > .9 ~ "elasticidad menor a 1",
+                           p_beta_menor_1 < .1 ~ "elasticidad mayor a 1", TRUE ~ "incierto"))
 write_csv(mutate(post0, across(where(is.double), \(v) signif(v, 4))), "output/tables/gibbs_beta_paises.csv")
 write_csv(count(post0, clase), "output/tables/gibbs_clasificacion.csv")
 

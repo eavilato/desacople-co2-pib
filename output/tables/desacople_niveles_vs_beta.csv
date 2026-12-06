@@ -1,0 +1,10 @@
+clase_niveles,clase_beta,n
+PIB no crece,elasticidad menor a 1,1
+PIB no crece,incierto,5
+desacople absoluto,elasticidad mayor a 1,1
+desacople absoluto,elasticidad menor a 1,18
+desacople absoluto,incierto,23
+desacople relativo,elasticidad menor a 1,35
+desacople relativo,incierto,46
+sin desacople (CO2 crece igual o más),elasticidad menor a 1,9
+sin desacople (CO2 crece igual o más),incierto,26

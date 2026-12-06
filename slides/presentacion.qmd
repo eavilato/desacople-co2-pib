@@ -9,7 +9,7 @@ format: revealjs
 ## Pregunta
 
 - ¿Cuánto aumenta el CO2 de un país cuando crece su PIB?
-- ¿En cuántos países hay desacople (relativo: $\beta<1$; absoluto: $\beta<0$)?
+- ¿En cuántos países hay desacople en niveles (CO2 baja con PIB creciente = absoluto; crece menos que el PIB = relativo)?
 - ¿Qué se asocia con las diferencias entre países?
 
 ## Datos
@@ -22,7 +22,7 @@ format: revealjs
 
 ![](../output/figures/bootstrap_elasticidad.png){fig-align="center" width="60%"}
 
-Agrupada 0.64 (IC bootstrap por país 0.54 a 0.76); mediana de $\beta_i$ 0.73
+Elasticidad de corto plazo (CO2 contra PIB, año a año). Agrupada 0.64 (IC bootstrap por país 0.54 a 0.76); mediana de $\beta_i$ 0.73
 
 ## Modelo jerárquico
 
@@ -32,22 +32,29 @@ $\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(z_i'\gamma,\tau^2)$, Gibbs c
 
 ## Simulación
 
-El jerárquico reduce el error de MCO entre 52% y 77%; cobertura del 95% cercana a la nominal.
+El jerárquico reduce el error de MCO entre 52% y 77% con el modelo correcto y cobertura cercana al 95%. Si el error estándar de MCO está subestimado en 50%, la cobertura baja a 0.86-0.92.
 
 ## ¿Qué explica las diferencias?
 
-- Solo el ingreso (H5) cumple las tres condiciones: $\gamma=-0.12$ por desviación estándar, Holm 0.044
+- Solo el ingreso (H5) cumple la regla: $\gamma=-0.12$ por desviación estándar, Holm 0.044; resultado frágil (p>0.05 en 2 de 4 robusteces)
 - Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm
 - Mezcla fósil (H1): nula
 - Las covariables reducen $\tau^2$ en 52%
 - Asociación entre países, no causalidad
 
+## Desacople en niveles, 2000 a 2022
+
+- Absoluto (CO2 baja, PIB crece): 42 países (26%)
+- Relativo: 81 (49%)
+- Sin desacople: 35 (21%); PIB no crece: 6
+- $\beta_i$ no mide esto: EE. UU. baja su CO2 16% y tiene $\beta\approx1.3$
+
 ## Sensibilidad a la fuente
 
-Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB; el CO2 de consumo da la mayor.
+Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB. Con CO2 de consumo la mediana de $\beta_i$ pasa a 1.08.
 
 ## Conclusiones
 
-- Desacople relativo común, absoluto raro
-- El ingreso es la única variable robusta
+- Desacople en niveles frecuente: absoluto en 1 de cada 4 países, relativo en 1 de cada 2
+- El ingreso es la única variable que cumple la regla, de forma frágil
 - Limitaciones: dos etapas con $se_i$ conocido, cribado previo, CO2 territorial
