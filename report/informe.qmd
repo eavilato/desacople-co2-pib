@@ -18,6 +18,7 @@ mco <- t("mco_resumen.csv"); gam <- t("gibbs_gamma.csv"); reml <- t("explicacion
 rob <- t("robustez_reml.csv"); clas <- t("gibbs_clasificacion.csv")
 vred <- t("gibbs_varianza_explicada.csv"); sens <- t("sensibilidad_fuentes.csv")
 sim <- t("simulacion.csv"); diag <- t("gibbs_diagnosticos.csv")
+bien <- t("bienestar_desacople.csv")
 ```
 
 ## Introducción
@@ -71,7 +72,16 @@ Solo H5 (ingreso) cumple las tres condiciones: $\gamma=$ `r round(reml$gamma[5],
 
 ## Desacople y bienestar
 
-<!-- Pendiente: pregunta aparte y descriptiva. Probabilidad de desacople (gibbs_beta_paises.csv) contra cambio en esperanza de vida, mortalidad de menores de 5 e IDH (covariables_pais.csv). -->
+Pregunta aparte y descriptiva: ¿los países con $\beta_i$ menor (más desacople) mejoraron más en bienestar entre 2000-02 y 2020-22? No entra al modelo de $\beta_i$ y no se interpreta como efecto en ninguna dirección.
+
+```{r}
+bien |> transmute(Resultado = recode(resultado, cambio_esperanza_vida = "Cambio en esperanza de vida",
+    cambio_log_mortalidad5 = "Cambio en log mortalidad < 5 años", cambio_idh = "Cambio en IDH"),
+  n, `Spearman con β` = round(spearman_beta, 2), `Coef. de β con controles` = round(coef_beta_control, 3),
+  `p (sin corregir)` = round(p_control, 3)) |> knitr::kable()
+```
+
+Sin controles, un $\beta_i$ mayor se asocia con menor ganancia en esperanza de vida ($\rho=$ `r round(bien$spearman_beta[1], 2)`) y en IDH (`r round(bien$spearman_beta[3], 2)`), pero esto refleja en buena parte que los países más pobres tienen elasticidades mayores y mayores ganancias. Al controlar por el nivel inicial de bienestar y el ingreso, el coeficiente de $\beta_i$ es cercano a cero en esperanza de vida e IDH; en mortalidad infantil el valor p sin corregir es `r round(bien$p_control[2], 3)`, que no resiste una corrección por tres pruebas. No hay evidencia de que el desacople se asocie con mejor o peor bienestar una vez que se considera el punto de partida.
 
 ## Sensibilidad a la fuente de datos
 
@@ -84,7 +94,9 @@ La elasticidad agrupada va de `r min(sens$agrupada)` a `r max(sens$agrupada)` se
 
 ## Conclusiones y limitaciones
 
-<!-- Redactar al terminar: elasticidad ~0.64-0.73, desacople relativo generalizado y absoluto raro; solo el ingreso se asocia con beta_i de forma robusta; limitaciones: dos etapas con se conocido, asociación entre países, cribado previo, CO2 territorial, tasas anuales ruidosas. -->
+**Resultados principales.** La elasticidad CO2-PIB es de 0.64 (agrupada) a 0.73 (mediana por país): en promedio, un 1% más de PIB va con 0.6 a 0.7% más de CO2. El desacople relativo es común (63 países con probabilidad posterior mayor a 0.9) y el absoluto es raro (ninguno con esa certeza). De las cinco hipótesis, solo el ingreso (H5) se asocia con $\beta_i$ de forma robusta; la mezcla fósil (H1) no.
+
+**Limitaciones.** (1) Las asociaciones son entre países y no causales. (2) Hubo un cribado previo de 38 variables, por lo que los valores p son optimistas. (3) El modelo de dos etapas toma $se_i$ como conocido. (4) Se usa CO2 territorial; el de consumo da elasticidades mayores. (5) Las tasas anuales son ruidosas y 164 países con 21 observaciones cada uno dan $\beta_i$ muy inciertos. (6) El análisis de bienestar es descriptivo.
 
 ## Declaración de uso de herramientas de IA
 
@@ -92,4 +104,11 @@ Ver `USO-IA.md`.
 
 ## Referencias
 
-<!-- Pendiente: Our World in Data (Global Carbon Budget, Maddison, Energy Institute), EIA, Banco Mundial (WDI), V-Dem, Chihara y Hesterberg. -->
+- Chihara, L. y Hesterberg, T. *Mathematical Statistics with Resampling and R*.
+- Our World in Data: Global Carbon Budget, Maddison Project, Energy Institute Statistical Review (CC BY 4.0).
+- U.S. Energy Information Administration, International Energy Data.
+- Banco Mundial, World Development Indicators y Worldwide Governance Indicators (CC BY 4.0).
+- V-Dem, índice de democracia liberal (vía Our World in Data).
+- Penn World Table 11.0; EDGAR 2026 (JRC); FMI, World Economic Outlook; Climate Watch (WRI).
+- Viechtbauer, W. (2010). Conducting meta-analyses in R with the metafor package. *Journal of Statistical Software*, 36(3).
+- Plummer, M., Best, N., Cowles, K. y Vines, K. (2006). CODA: convergence diagnosis and output analysis for MCMC. *R News*, 6(1).

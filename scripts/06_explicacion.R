@@ -82,3 +82,24 @@ write_csv(mutate(varianza, across(where(is.double), \(v) signif(v, 4))), "output
 print(decision |> select(hipotesis, variable, gamma, ic_inf, ic_sup, p, p_holm, robustez_signo, apoyada), width = 200)
 print(varianza)
 print(robustez |> select(caso, hipotesis, gamma, p, n), n = 20)
+
+# --- Pregunta aparte (descriptiva): desacople y bienestar -----------------------------
+# Requiere output/tables/gibbs_beta_paises.csv (correr antes 04_jerarquico_gibbs.R).
+# No entra al modelo de beta_i; no se interpreta como efecto en ninguna dirección.
+post <- read_csv("output/tables/gibbs_beta_paises.csv", show_col_types = FALSE)
+bien <- inner_join(post, cov, by = "iso3c")
+resultados <- c("cambio_esperanza_vida", "cambio_log_mortalidad5", "cambio_idh")
+bienestar <- map_dfr(resultados, \(v) {
+  d <- bien |> drop_na(all_of(v), beta_post, esperanza_vida_2000, log_pib_pc_ppa)
+  ini <- if (v == "cambio_idh") "idh_2000" else "esperanza_vida_2000"
+  d <- d |> drop_na(all_of(ini))
+  m <- lm(reformulate(c("beta_post", ini, "log_pib_pc_ppa"), v), data = d)
+  tibble(resultado = v, n = nrow(d),
+         spearman_beta = cor(d$beta_post, d[[v]], method = "spearman"),
+         spearman_p_relativo = cor(d$p_desacople_relativo, d[[v]], method = "spearman"),
+         coef_beta_control = coef(m)["beta_post"],
+         ee_control = summary(m)$coefficients["beta_post", 2],
+         p_control = summary(m)$coefficients["beta_post", 4])
+})
+write_csv(mutate(bienestar, across(where(is.double), \(v) signif(v, 4))), "output/tables/bienestar_desacople.csv")
+print(bienestar, width = 200)
