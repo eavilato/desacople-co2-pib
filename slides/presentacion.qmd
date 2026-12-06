@@ -1,5 +1,6 @@
 ---
 title: "Desacople CO2-PIB"
+subtitle: "Panel de 164 países, 2001 a 2022"
 author: "Enrique Avila Torres"
 lang: es
 format: revealjs
@@ -7,8 +8,46 @@ format: revealjs
 
 ## Pregunta
 
+- ¿Cuánto aumenta el CO2 de un país cuando crece su PIB?
+- ¿En cuántos países hay desacople (relativo: $\beta<1$; absoluto: $\beta<0$)?
+- ¿Qué se asocia con las diferencias entre países?
+
 ## Datos
 
-## Resultados
+- 164 países, tasas de crecimiento 2001-2022: CO2 (Global Carbon Budget) y PIB (Maddison)
+- 152 países con cinco covariables fijadas de antemano (H1 a H5)
+- 11 fuentes; sensibilidad a la fuente de datos
+
+## Elasticidad agrupada
+
+![](../output/figures/bootstrap_elasticidad.png){fig-align="center" width="60%"}
+
+Agrupada 0.64 (IC bootstrap por país 0.54 a 0.76); mediana de $\beta_i$ 0.73
+
+## Modelo jerárquico
+
+$\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(z_i'\gamma,\tau^2)$, Gibbs con 4 cadenas ($\hat R\le1.012$)
+
+![](../output/figures/contraccion.png){fig-align="center" width="55%"}
+
+## Simulación
+
+El jerárquico reduce el error de MCO entre 52% y 77%; cobertura del 95% cercana a la nominal.
+
+## ¿Qué explica las diferencias?
+
+- Solo el ingreso (H5) cumple las tres condiciones: $\gamma=-0.12$ por desviación estándar, Holm 0.044
+- Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm
+- Mezcla fósil (H1): nula
+- Las covariables reducen $\tau^2$ en 52%
+- Asociación entre países, no causalidad
+
+## Sensibilidad a la fuente
+
+Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB; el CO2 de consumo da la mayor.
 
 ## Conclusiones
+
+- Desacople relativo común, absoluto raro
+- El ingreso es la única variable robusta
+- Limitaciones: dos etapas con $se_i$ conocido, cribado previo, CO2 territorial
