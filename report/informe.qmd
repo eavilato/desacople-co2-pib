@@ -21,6 +21,9 @@ rob <- t("robustez_reml.csv"); clas <- t("gibbs_clasificacion.csv")
 vred <- t("gibbs_varianza_explicada.csv"); sens <- t("sensibilidad_fuentes.csv")
 sim <- t("simulacion.csv"); diag <- t("gibbs_diagnosticos.csv")
 bien <- t("bienestar_desacople.csv")
+cob <- t("cobertura_fuentes.csv"); cri <- t("cribado_covariables.csv"); mues <- t("paises_muestras.csv")
+mx <- t("extra_mexico.csv"); perm <- t("extra_permutacion.csv"); xcov <- t("extra_covariables.csv")
+niv_p <- t("desacople_niveles.csv"); post <- t("gibbs_beta_paises.csv"); mcob <- t("mco_betas.csv"); varr <- t("varianza_explicada.csv")
 niv <- t("desacople_niveles_resumen.csv"); cruce <- t("desacople_niveles_vs_beta.csv")
 ```
 
@@ -31,6 +34,14 @@ Se pregunta cuánto aumentan las emisiones de CO2 de un país cuando crece su ec
 ## Datos
 
 Panel de 164 países, 2001 a 2022 (tasas como diferencias de logaritmos): CO2 del Global Carbon Budget y PIB de Maddison, vía Our World in Data. Para explicar $\beta_i$ se usan 152 países con las cinco covariables fijadas de antemano (`docs/hipotesis.md`): proporción de fósiles (EIA), rentas de recursos, democracia liberal (V-Dem), servicios % del PIB y log del PIB per cápita PPA (Banco Mundial). Los 79 países del Energy Institute sirven de robustez. Cobertura y diccionario: `output/tables/cobertura_fuentes.csv` y `docs/fuentes-datos.md`.
+
+```{r}
+tibble(Muestra = c("Estimación de la elasticidad", "Explicación (cinco covariables completas)", "Mezcla del Energy Institute (robustez)"),
+       Países = c(nrow(mues), sum(read_csv("../output/tables/covariables_pais.csv", show_col_types = FALSE)$muestra_principal),
+                  sum(mues$muestra_79))) |> knitr::kable(caption = "Muestras del análisis")
+```
+
+Los 164 países son los que tienen CO2 (GCB) y PIB (Maddison) positivos y completos de 2000 a 2022. Las 12 faltas de la muestra de explicación (160 con mezcla de la EIA y 152 con las cinco covariables) se deben a datos faltantes, sin imputación. El Apéndice A resume la cobertura por fuente.
 
 ## Análisis exploratorio
 
@@ -49,6 +60,17 @@ a <- mco[1, ]; m <- mco[2, ]
 La elasticidad agrupada es `r a$estimado` (IC 95% por bootstrap de países completos, `r a$ic_inf` a `r a$ic_sup`, B = `r a$B`), y la mediana de los $\beta_i$ es `r m$estimado` (`r m$ic_inf` a `r m$ic_sup`). Con MCO, 11 de 164 países tienen $\beta_i<0$ y 121 tienen $\beta_i<1$ (elasticidad de corto plazo), pero los errores estándar por país son grandes, por lo que la lectura país por país requiere el modelo jerárquico.
 
 ![Bootstrap por país de la elasticidad agrupada](../output/figures/bootstrap_elasticidad.png){width=80%}
+
+```{r}
+post |> arrange(beta_post) |> slice(c(1:8, (n() - 7):n())) |>
+  transmute(País = pais, `beta MCO` = round(beta_mco, 2), `EE MCO` = round(se, 2), `beta posterior` = round(beta_post, 2),
+            `IC creíble 95%` = sprintf("[%.2f, %.2f]", ic_inf, ic_sup)) |>
+  knitr::kable(caption = "Ocho menores y ocho mayores elasticidades posteriores")
+```
+
+La contracción hacia la media es fuerte: los países con $\beta$ MCO extremos (por ejemplo, de errores estándar grandes) se acercan a la media del grupo. La figura siguiente muestra los 40 extremos con su intervalo creíble.
+
+![Elasticidades posteriores de los 20 países con menor y mayor $\beta_i$](../output/figures/elasticidades_extremos.png){width=75%}
 
 ## Modelo jerárquico y validación
 
@@ -70,6 +92,12 @@ niv |> transmute(Clase = clase_niveles, Países = n, `%` = pct) |> knitr::kable(
 
 Es decir, `r niv$n[niv$clase_niveles=="desacople absoluto"]` de 164 países (`r niv$pct[niv$clase_niveles=="desacople absoluto"]`%) redujeron su CO2 con PIB creciente y `r niv$n[niv$clase_niveles=="desacople relativo"]` lo hicieron de forma relativa; en `r niv$n[niv$clase_niveles=="sin desacople (CO2 crece igual o más)"]` el CO2 creció al menos como el PIB. Las dos medidas son distintas: de los países con desacople absoluto, solo `r cruce$n[cruce$clase_niveles=="desacople absoluto" & cruce$clase_beta=="elasticidad menor a 1"]` tienen $\beta_i<1$ con certeza, y Estados Unidos, que redujo su CO2 cerca de 16%, tiene $\beta_i\approx1.3$: sus emisiones siguen el ciclo económico pero con una tendencia descendente que $\alpha_i$ absorbe. Por eso, para hablar de desacople se usa esta sección y no $\beta_i$.
 
+![Cambio acumulado del CO2 contra elasticidad posterior](../output/figures/niveles_vs_beta.png){width=80%}
+
+```{r}
+cruce |> pivot_wider(names_from = clase_beta, values_from = n, values_fill = 0) |> rename(`Clase en niveles` = clase_niveles) |> knitr::kable(caption = "Clase de desacople en niveles contra clasificación por elasticidad")
+```
+
 ## Explicación de las diferencias entre países
 
 Las pruebas comparan países entre sí, así que son asociaciones y no efectos causales. Antes de fijar las hipótesis se hizo un cribado de 38 variables contra las elasticidades MCO (`output/tables/cribado_covariables.csv`), de modo que los valores p son optimistas; se mitigó con un solo modelo de cinco variables, corrección de Holm y exigencia de robustez de signo.
@@ -80,14 +108,53 @@ tab <- reml |> left_join(select(gam, hipotesis, g_bayes = media, b_inf = ic_inf,
   mutate(cred_ok = case_when(signo_esperado == "+" ~ b_inf > 0, signo_esperado == "-" ~ b_sup < 0,
                              TRUE ~ b_inf > 0 | b_sup < 0),
          apoyada_final = cred_ok & p_holm < 0.05 & robustez_signo >= 3)
-tab |> transmute(Hipótesis = hipotesis, Variable = variable, `γ REML` = round(gamma, 3), p = round(p, 3),
-  `p Holm` = round(p_holm, 3), `γ bayesiano` = round(g_bayes, 3),
-  `IC creíble 95%` = sprintf("[%.3f, %.3f]", b_inf, b_sup), `P(γ>0)` = round(p_pos, 3),
-  `Signo estable (de 4)` = robustez_signo, Apoyada = ifelse(apoyada_final, "Sí", "No")) |>
+tab |> transmute(H = hipotesis, `gamma REML` = round(gamma, 3), p = round(p, 3),
+  `p Holm` = round(p_holm, 3), `gamma bayesiano` = round(g_bayes, 3),
+  `IC 95%` = sprintf("[%.2f, %.2f]", b_inf, b_sup), `P(>0)` = round(p_pos, 3),
+  `Signo (de 4)` = robustez_signo, Apoyada = ifelse(apoyada_final, "Sí", "No")) |>
   knitr::kable()
 ```
 
-La regla fijada de antemano usa el intervalo creíble del modelo bayesiano (condición 1), el valor p de Holm del contraste REML (condición 2) y la estabilidad del signo en las robusteces (condición 3); la tabla reporta ambos. Solo H5 (ingreso) cumple las tres condiciones: $\gamma=$ `r round(reml$gamma[5], 3)` por desviación estándar, valor p de Holm `r round(reml$p_holm[5], 3)`. Es un resultado frágil, no robusto: pasa Holm por poco (0.044) y el valor p crudo de H5 es `r round(rob$p[rob$hipotesis=="H5" & grepl("R2", rob$caso)], 3)` con CO2 de EDGAR y PIB del Banco Mundial y `r round(rob$p[rob$hipotesis=="H5" & grepl("R3", rob$caso)], 3)` sin 2020; el signo se mantiene en las cuatro comprobaciones, pero la significancia no. H2 (rentas) y H3 (democracia) tienen p crudo cercano a 0.04 pero no sobreviven a Holm. H1 (fósiles) es nula: la mezcla energética no se asocia con la elasticidad una vez que se considera el resto. El modelo bayesiano (Gibbs con covariables) y la meta-regresión REML dan resultados casi idénticos. Las cinco covariables reducen $\tau^2$ en `r round(vred$reduccion_pct)`% (IC 95% bayesiano `r round(vred$reduccion_ic_inf)`% a `r round(vred$reduccion_ic_sup)`%).
+H1 es la proporción de fósiles (EIA), H2 las rentas de recursos, H3 la democracia liberal, H4 los servicios y H5 el log del PIB per cápita PPA. La regla fijada de antemano usa el intervalo creíble del modelo bayesiano (condición 1), el valor p de Holm del contraste REML (condición 2) y la estabilidad del signo en las robusteces (condición 3); la tabla reporta ambos. Solo H5 (ingreso) cumple las tres condiciones: $\gamma=$ `r round(reml$gamma[5], 3)` por desviación estándar, valor p de Holm `r round(reml$p_holm[5], 3)`. Es un resultado frágil, no robusto: pasa Holm por poco (0.044) y el valor p crudo de H5 es `r round(rob$p[rob$hipotesis=="H5" & grepl("R2", rob$caso)], 3)` con CO2 de EDGAR y PIB del Banco Mundial y `r round(rob$p[rob$hipotesis=="H5" & grepl("R3", rob$caso)], 3)` sin 2020; el signo se mantiene en las cuatro comprobaciones, pero la significancia no. H2 (rentas) y H3 (democracia) tienen p crudo cercano a 0.04 pero no sobreviven a Holm. H1 (fósiles) es nula: la mezcla energética no se asocia con la elasticidad una vez que se considera el resto. El modelo bayesiano (Gibbs con covariables) y la meta-regresión REML dan resultados casi idénticos. Las cinco covariables reducen $\tau^2$ en `r round(vred$reduccion_pct)`% (IC 95% bayesiano `r round(vred$reduccion_ic_inf)`% a `r round(vred$reduccion_ic_sup)`%).
+
+![Coeficientes de H1 a H5, REML y bayesiano](../output/figures/coeficientes_h1_h5.png){width=85%}
+
+![Robustez de H1 a H5 en las cuatro comprobaciones fijadas](../output/figures/robustez_h1_h5.png)
+
+```{r}
+rob |> transmute(Caso = caso, H = hipotesis, v = sprintf("%.3f (p=%.3f)", gamma, p)) |>
+  pivot_wider(names_from = H, values_from = v) |> knitr::kable(caption = "Robustez: gamma (p crudo) por hipótesis y comprobación")
+```
+
+Con la muestra del Energy Institute (R1) la proporción de fósiles cambia de fuente y el tamaño efectivo baja a 77 países; H1 sigue nula. Con CO2 de EDGAR y PIB del Banco Mundial (R2) H5 queda en el límite de la significancia y las demás se atenúan. Sin 2020 (R3), H2 (rentas) se fortalece (p = `r round(rob$p[rob$hipotesis=="H2" & grepl("R3", rob$caso)], 3)`) mientras H3 y H5 pierden fuerza, y al quitar los 10 países de mayor error estándar (R4) los resultados son casi idénticos a los del modelo principal. La varianza explicada es de `r round(varr$reduccion_pct)`% con REML (R² de la meta-regresión), consistente con la reducción bayesiana de $\tau^2$.
+
+### Análisis exploratorios (no fijados de antemano)
+
+Los siguientes análisis no estaban en `docs/hipotesis.md` y se reportan como **exploratorios**; no se corrigen por pruebas múltiples más allá de lo indicado.
+
+**Extras agregados al modelo principal** (REML con las cinco covariables más una, una por vez):
+
+```{r}
+xcov |> transmute(Extra = recode(extra, importaciones_energia_pct = "Importaciones netas de energía (% del uso)", cambio_pm25 = "Cambio en PM2.5, 2000-02 a 2020-22"),
+  n, gamma = round(gamma, 3), `IC 95%` = sprintf("[%.3f, %.3f]", ic_inf, ic_sup), p = round(p, 3), `p Holm (2)` = round(p_holm, 3),
+  `gamma de H5 con el extra` = round(gamma_H5, 3)) |> knitr::kable()
+```
+
+Las importaciones de energía no se asocian con $\beta_i$ una vez controladas las cinco covariables. El cambio en PM2.5 tiene signo negativo con p crudo de `r round(xcov$p[2], 3)`, que no resiste Holm entre los dos extras (`r round(xcov$p_holm[2], 3)`); H5 se mantiene en ambos casos.
+
+**Pruebas de permutación por grupos** (10 000 permutaciones, diferencia de medias de $\beta_i$):
+
+```{r}
+perm |> transmute(Contraste = contraste, Variable = variable, n1, n0, `Diferencia` = round(dif, 3), p = round(p, 3), `p Holm` = round(p_holm, 3)) |> knitr::kable()
+```
+
+Ni tener precio al carbono (28 países con precio en 2018-22) ni el nivel de ingreso (más de 20 mil dólares PPA) separan a los países por su elasticidad media, aun cuando el ingreso continuo (H5) sí tiene asociación en el modelo de regresión: la dicotomización pierde información.
+
+**México contra países de ingreso similar.** México tiene $\beta_i=$ `r mx$beta_post[1]` (IC creíble `r mx$ic_inf[1]` a `r mx$ic_sup[1]`), prácticamente igual a la mediana de sus diez pares por ingreso (`r round(median(mx$beta_post[-1]), 2)`, rango `r min(mx$beta_post[-1])` a `r max(mx$beta_post[-1])`). En niveles, su CO2 creció `r round(100 * (exp(mx$dlog_co2[1]) - 1))`% con un PIB `r round(100 * (exp(mx$dlog_pib[1]) - 1))`% mayor entre 2000 y 2022, es decir, desacople relativo.
+
+```{r}
+mx |> transmute(Grupo = grupo, País = pais, `beta MCO` = beta_mco, `beta posterior` = beta_post, `dlog CO2` = dlog_co2, `dlog PIB` = dlog_pib) |> knitr::kable(caption = "México y diez pares por ingreso")
+```
 
 ## Desacople y bienestar
 
@@ -96,9 +163,11 @@ Pregunta aparte y descriptiva: ¿los países con $\beta_i$ menor (menor sensibil
 ```{r}
 bien |> transmute(Resultado = recode(resultado, cambio_esperanza_vida = "Cambio en esperanza de vida",
     cambio_log_mortalidad5 = "Cambio en log mortalidad < 5 años", cambio_idh = "Cambio en IDH"),
-  n, `Spearman con β` = round(spearman_beta, 2), `Coef. de β con controles` = round(coef_beta_control, 3),
+  n, `Spearman con beta` = round(spearman_beta, 2), `Coef. de beta con controles` = round(coef_beta_control, 3),
   `p (sin corregir)` = round(p_control, 3)) |> knitr::kable()
 ```
+
+![β_i posterior contra cambio en bienestar](../output/figures/bienestar.png){width=85%}
 
 Sin controles, un $\beta_i$ mayor se asocia con menor ganancia en esperanza de vida ($\rho=$ `r round(bien$spearman_beta[1], 2)`) y en IDH (`r round(bien$spearman_beta[3], 2)`), una asociación moderada cuyo origen no se examinó (la correlación de $\beta_i$ con el ingreso es de apenas -0.05). Al controlar por el nivel inicial de bienestar y el ingreso, el coeficiente de $\beta_i$ es cercano a cero en esperanza de vida e IDH; en mortalidad infantil el valor p sin corregir es `r round(bien$p_control[2], 3)`, que no resiste una corrección por tres pruebas. No hay evidencia robusta de que la elasticidad se asocie con el cambio en bienestar una vez que se considera el punto de partida.
 
@@ -107,6 +176,12 @@ Sin controles, un $\beta_i$ mayor se asocia con menor ganancia en esperanza de v
 ```{r}
 sens |> transmute(Caso = caso, Agrupada = agrupada, Mediana = mediana, Países = paises,
                   `Cor. con base` = cor_base) |> knitr::kable()
+```
+
+![Elasticidad agrupada y mediana por fuente de datos](../output/figures/sensibilidad_fuente.png){width=85%}
+
+```{r}
+sens |> transmute(Caso = caso, `% con beta<0` = round(pct_beta_negativo, 1), `% con beta>=1` = round(pct_beta_mayor_igual_1, 1), `beta de México` = mexico) |> knitr::kable(caption = "Clasificación por elasticidad y México según la fuente (porcentajes sobre los países con datos)")
 ```
 
 La elasticidad agrupada va de `r min(sens$agrupada)` a `r max(sens$agrupada)` según la fuente, y las $\beta_i$ por país correlacionan entre `r min(sens$cor_base[-1])` y `r max(sens$cor_base[-1])` con el caso base. El CO2 de consumo da una elasticidad mayor (`r sens$agrupada[sens$caso=="CO2 de consumo ~ PIB Maddison"]`), como se espera de un indicador que incluye el CO2 incorporado en las importaciones; con esa fuente la mediana de $\beta_i$ es `r sens$mediana[sens$caso=="CO2 de consumo ~ PIB Maddison"]`, es decir, cercana a 1 (en solo `r sens$paises[sens$caso=="CO2 de consumo ~ PIB Maddison"]` países con datos), por lo que la conclusión de elasticidad menor a 1 depende de medir el CO2 territorial.
@@ -126,6 +201,46 @@ La elasticidad agrupada va de `r min(sens$agrupada)` a `r max(sens$agrupada)` se
 7. La simulación valida el método con $\beta_i$ generados del propio modelo y con dos violaciones (colas pesadas y $se$ subestimado), no con datos reales con verdad conocida.
 8. H5 es frágil: pasa Holm por 0.006 y su significancia no se mantiene en dos de las cuatro robusteces.
 9. El análisis de bienestar es descriptivo.
+
+## Apéndices
+
+### Apéndice A. Cobertura de datos
+
+```{r}
+cob |> transmute(Variable = variable, Fuente = fuente, Desde = desde, Hasta = hasta, `Países completos (de 164)` = paises_164) |> knitr::kable()
+```
+
+### Apéndice B. Diagnósticos del muestreador de Gibbs
+
+Cuatro cadenas con semillas distintas, 1 000 iteraciones de calentamiento y 5 000 útiles por cadena.
+
+```{r}
+diag |> transmute(Parámetro = parametro, `Rhat` = round(rhat, 3), ESS = round(ess)) |> knitr::kable(caption = "Diagnósticos de convergencia (modelo con H1 a H5 y modelo sin covariables)")
+```
+
+![Trazas de gamma (H5) y tau cuadrada por cadena](../output/figures/trazas_gamma.png){width=85%}
+
+### Apéndice C. Simulación completa
+
+```{r}
+sim |> transmute(Supuesto = supuesto, tau = tau, Modelo = modelo, `RMSE MCO` = rmse_mco, `RMSE jerárquico` = rmse_jer,
+                 `Mejora %` = round(mejora_pct, 1), `Cobertura 95%` = cobertura_95, `tau estimado` = tau_estimado) |> knitr::kable()
+```
+
+El RMSE de MCO es alto porque los errores estándar de algunos países son muy grandes (series cortas y ruidosas); la mejora del jerárquico viene de pedir prestada información al grupo. Con $se_i$ subestimado por 1.5 la cobertura baja a 0.86-0.92 y $\tau$ se sobreestima.
+
+### Apéndice D. Cribado previo de covariables
+
+Las 38 variables candidatas se contrastaron contra las elasticidades MCO antes de fijar H1 a H5. Las diez primeras por reducción de $\tau^2$:
+
+```{r}
+cri |> arrange(desc(red_tau2)) |> slice(1:10) |> transmute(Variable = variable, Países = paises, `Correlación` = round(cor, 2), `Z` = round(z, 1),
+  `Reducción de tau2 (%)` = round(red_tau2, 1)) |> knitr::kable()
+```
+
+### Apéndice E. Elasticidades por país
+
+Todas las elasticidades (MCO, posterior, intervalo creíble, probabilidades y clase) están en `output/tables/gibbs_beta_paises.csv`, y el desacople en niveles en `output/tables/desacople_niveles.csv`.
 
 ## Declaración de uso de herramientas de IA
 

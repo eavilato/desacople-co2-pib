@@ -1,9 +1,9 @@
 hipotesis,variable,signo_esperado,gamma,ee,ic_inf,ic_sup,p,p_holm,n,tau2,tau2_nulo,caso
-H1,fosil_pct_ei,+,-0.02981,0.04327,-0.1146,0.05499,0.4908,0.6798,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
-H2,rentas_recursos_pct,-,-0.05639,0.05908,-0.1722,0.05941,0.3399,0.6798,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
-H3,democracia_liberal,+,0.1139,0.06153,-0.006704,0.2345,0.06417,0.2567,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
-H4,servicios_pct,?,0.1055,0.06468,-0.02126,0.2323,0.1028,0.3085,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
-H5,log_pib_pc_ppa,-,-0.1153,0.05116,-0.21560000000000001,-0.01505,0.02419,0.1209,77,0.02893,0.07307,"R1: 79 países, fósiles Energy Institute"
+H1,fosil_pct_ei,+,-0.02981,0.04327,-0.1146,0.05499,0.4908,0.6798,77,0.02893,0.07307,R1: Energy Institute (77 de 79 con datos completos)
+H2,rentas_recursos_pct,-,-0.05639,0.05908,-0.1722,0.05941,0.3399,0.6798,77,0.02893,0.07307,R1: Energy Institute (77 de 79 con datos completos)
+H3,democracia_liberal,+,0.1139,0.06153,-0.006704,0.2345,0.06417,0.2567,77,0.02893,0.07307,R1: Energy Institute (77 de 79 con datos completos)
+H4,servicios_pct,?,0.1055,0.06468,-0.02126,0.2323,0.1028,0.3085,77,0.02893,0.07307,R1: Energy Institute (77 de 79 con datos completos)
+H5,log_pib_pc_ppa,-,-0.1153,0.05116,-0.21560000000000001,-0.01505,0.02419,0.1209,77,0.02893,0.07307,R1: Energy Institute (77 de 79 con datos completos)
 H1,fosil_pct_eia,+,-0.02802,0.04353,-0.1133,0.0573,0.5198,0.6694,151,0.06502,0.1041,"R2: CO2 EDGAR, PIB Banco Mundial"
 H2,rentas_recursos_pct,-,-0.06976,0.04353,-0.1551,0.01557,0.1091,0.4363,151,0.06502,0.1041,"R2: CO2 EDGAR, PIB Banco Mundial"
 H3,democracia_liberal,+,0.05257,0.0545,-0.05424,0.1594,0.3347,0.6694,151,0.06502,0.1041,"R2: CO2 EDGAR, PIB Banco Mundial"
