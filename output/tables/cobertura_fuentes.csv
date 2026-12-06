@@ -17,7 +17,7 @@ comercio_pct,Banco Mundial WDI,2000,2022,139
 intensidad_energia,Banco Mundial WDI,2000,2021,161
 rentas_recursos_pct,Banco Mundial WDI,2000,2021,153
 renov_final_pct,Banco Mundial WDI,2000,2021,162
-co2_edgar_wdi,EDGAR v<c3><ad>a Banco Mundial,2000,2022,160
+co2_edgar_wdi,EDGAR vía Banco Mundial,2000,2022,160
 co2_edgar,EDGAR 2026,2000,2022,161
 co2_edgar,EDGAR 2026,2000,2024,161
 gob_efectividad,Banco Mundial WGI,2002,2022,161
@@ -30,8 +30,8 @@ subsidios_fosiles_pct,UNEP (OWID),2010,2022,136
 co2_cw,Climate Watch,2000,2022,162
 sector_electricidad_pct,Climate Watch,2000,2022,159
 servicios_pct,Banco Mundial WDI,2000,2022,146
-importaciones_energia_pct,Banco Mundial WDI (r<c3><a9>plica),2000,2022,118
-pm25,Banco Mundial WDI (r<c3><a9>plica),2000,2022,162
-esperanza_vida,Banco Mundial WDI (r<c3><a9>plica),2000,2022,163
-mortalidad_menores5,Banco Mundial WDI (r<c3><a9>plica),2000,2022,162
-idh,PNUD v<c3><ad>a Gapminder,2000,2022,152
+importaciones_energia_pct,Banco Mundial WDI (réplica),2000,2022,118
+pm25,Banco Mundial WDI (réplica),2000,2022,162
+esperanza_vida,Banco Mundial WDI (réplica),2000,2022,163
+mortalidad_menores5,Banco Mundial WDI (réplica),2000,2022,162
+idh,PNUD vía Gapminder,2000,2022,152
