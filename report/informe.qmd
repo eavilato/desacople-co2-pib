@@ -10,32 +10,86 @@ execute:
   warning: false
 ---
 
+```{r}
+#| include: false
+library(tidyverse)
+t <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FALSE)
+mco <- t("mco_resumen.csv"); gam <- t("gibbs_gamma.csv"); reml <- t("explicacion_reml.csv")
+rob <- t("robustez_reml.csv"); clas <- t("gibbs_clasificacion.csv")
+vred <- t("gibbs_varianza_explicada.csv"); sens <- t("sensibilidad_fuentes.csv")
+sim <- t("simulacion.csv"); diag <- t("gibbs_diagnosticos.csv")
+```
+
 ## Introducción
+
+Se pregunta cuánto aumentan las emisiones de CO2 de un país cuando crece su economía, en cuántos países hay desacople y qué se asocia con las diferencias entre países. La medida es la elasticidad $\beta_i$ de la tasa de crecimiento del CO2 respecto de la del PIB: $\beta_i<1$ indica desacople relativo y $\beta_i<0$, desacople absoluto. Se estima con MCO por país, bootstrap por país y un modelo bayesiano jerárquico con muestreador de Gibbs, y se valida con un estudio de simulación.
 
 ## Datos
 
-<!-- Panel de 164 países 2000-2022 (GCB y Maddison vía OWID); 160 con mezcla de la EIA para explicar; 79 del Energy Institute como robustez. Covariables: Banco Mundial (WDI, WGI), PWT, EDGAR, FMI, Climate Watch, precio del carbono, ERA5, V-Dem. Tabla de cobertura: output/tables/cobertura_fuentes.csv. Diccionario: docs/fuentes-datos.md. -->
+Panel de 164 países, 2001 a 2022 (tasas como diferencias de logaritmos): CO2 del Global Carbon Budget y PIB de Maddison, vía Our World in Data. Para explicar $\beta_i$ se usan 152 países con las cinco covariables fijadas de antemano (`docs/hipotesis.md`): proporción de fósiles (EIA), rentas de recursos, democracia liberal (V-Dem), servicios % del PIB y log del PIB per cápita PPA (Banco Mundial). Los 79 países del Energy Institute sirven de robustez. Cobertura y diccionario: `output/tables/cobertura_fuentes.csv` y `docs/fuentes-datos.md`.
 
 ## Análisis exploratorio
 
+![Distribución del crecimiento del CO2 y del PIB](../output/figures/univariado.png){width=90%}
+
+Las tasas son simétricas con colas pesadas (52 observaciones del CO2 y 60 del PIB a más de 3 desviaciones). El crecimiento del CO2 de GCB y EDGAR tiene correlación mediana por país de 0.81 y con la EIA de 0.52, lo que anticipa la sensibilidad a la fuente.
+
+![CO2 contra PIB, todos los países-año](../output/figures/dispersion.png){width=90%}
+
 ## Elasticidad CO2-PIB
+
+```{r}
+a <- mco[1, ]; m <- mco[2, ]
+```
+
+La elasticidad agrupada es `r a$estimado` (IC 95% por bootstrap de países completos, `r a$ic_inf` a `r a$ic_sup`, B = `r a$B`), y la mediana de los $\beta_i$ es `r m$estimado` (`r m$ic_inf` a `r m$ic_sup`). Con MCO, 11 de 164 países tienen $\beta_i<0$ y 121 tienen $\beta_i<1$, pero los errores estándar por país son grandes, por lo que la lectura país por país requiere el modelo jerárquico.
+
+![Bootstrap por país de la elasticidad agrupada](../output/figures/bootstrap_elasticidad.png){width=80%}
 
 ## Modelo jerárquico y validación
 
+El modelo es $\hat\beta_i\sim N(\beta_i, se_i^2)$ y $\beta_i\sim N(z_i'\gamma,\tau^2)$, con prior normal difusa para $\gamma$ y half-Cauchy(1) para $\tau$; $se_i$ de MCO se toma como conocido, de modo que la incertidumbre de la primera etapa no se propaga más allá de $se_i$. Se corrieron 4 cadenas de 5 000 iteraciones útiles; $\hat R\le$ `r signif(max(diag$rhat), 4)` y ESS mínimo `r round(min(diag$ess))`.
+
+Sin covariables, $\mu\approx0.74$ y $\tau\approx0.30$. Con probabilidad posterior mayor a 0.9, `r clas$n[clas$clase=="relativo"]` países muestran desacople relativo, `r clas$n[clas$clase=="acoplado"]` está acoplado, `r clas$n[clas$clase=="incierto"]` son inciertos y ninguno muestra desacople absoluto.
+
+![Contracción hacia la media](../output/figures/contraccion.png){width=70%}
+
+En la simulación ($\beta_i$ conocidos, 100 réplicas), el modelo jerárquico reduce el error cuadrático medio de MCO entre `r round(min(sim$mejora_pct))`% y `r round(max(sim$mejora_pct))`%, con cobertura de los intervalos creíbles entre `r min(sim$cobertura_95)` y `r max(sim$cobertura_95)`.
+
 ## Explicación de las diferencias entre países
 
-<!-- H1 a H5 fijadas en docs/hipotesis.md: fósiles (EIA), rentas de recursos, democracia liberal, servicios, ingreso. Declarar el cribado previo (output/tables/cribado_covariables.csv), Holm y robustez. Redactar como asociación entre países, no como efecto causal. -->
+Las pruebas comparan países entre sí, así que son asociaciones y no efectos causales. Antes de fijar las hipótesis se hizo un cribado de 38 variables contra las elasticidades MCO (`output/tables/cribado_covariables.csv`), de modo que los valores p son optimistas; se mitigó con un solo modelo de cinco variables, corrección de Holm y exigencia de robustez de signo.
+
+```{r}
+reml |> transmute(Hipótesis = hipotesis, Variable = variable, `γ REML` = round(gamma, 3),
+  `IC 95%` = sprintf("[%.3f, %.3f]", ic_inf, ic_sup), p = round(p, 3), `p Holm` = round(p_holm, 3),
+  `Signo estable (de 4)` = robustez_signo, Apoyada = ifelse(apoyada, "Sí", "No")) |>
+  knitr::kable()
+```
+
+Solo H5 (ingreso) cumple las tres condiciones: $\gamma=$ `r round(reml$gamma[5], 3)` por desviación estándar, valor p de Holm `r round(reml$p_holm[5], 3)`. H2 (rentas) y H3 (democracia) tienen p crudo cercano a 0.04 pero no sobreviven a Holm. H1 (fósiles) es nula: la mezcla energética no se asocia con la elasticidad una vez que se considera el resto. El modelo bayesiano da los mismos resultados (por ejemplo, $P(\gamma_{H5}>0)=$ `r round(gam$p_mayor_0[gam$hipotesis=="H5"], 3)`). Las cinco covariables reducen $\tau^2$ en `r round(vred$reduccion_pct)`% (IC 95% bayesiano `r round(vred$reduccion_ic_inf)`% a `r round(vred$reduccion_ic_sup)`%).
 
 ## Desacople y bienestar
 
-<!-- Pregunta aparte y descriptiva: probabilidad de desacople contra cambio en esperanza de vida, mortalidad de menores de 5 e IDH (2000-02 a 2020-22). -->
+<!-- Pendiente: pregunta aparte y descriptiva. Probabilidad de desacople (gibbs_beta_paises.csv) contra cambio en esperanza de vida, mortalidad de menores de 5 e IDH (covariables_pais.csv). -->
 
 ## Sensibilidad a la fuente de datos
 
-<!-- output/tables/sensibilidad_fuentes.csv: elasticidad con CO2 de EDGAR y EIA, PIB del Banco Mundial, PWT y FMI, periodo a 2024 y CO2 de consumo. -->
+```{r}
+sens |> transmute(Caso = caso, Agrupada = agrupada, Mediana = mediana, Países = paises,
+                  `Cor. con base` = cor_base) |> knitr::kable()
+```
+
+La elasticidad agrupada va de `r min(sens$agrupada)` a `r max(sens$agrupada)` según la fuente, y las $\beta_i$ por país correlacionan entre `r min(sens$cor_base[-1])` y `r max(sens$cor_base[-1])` con el caso base. El CO2 de consumo da una elasticidad mayor (`r sens$agrupada[sens$caso=="CO2 de consumo ~ PIB Maddison"]`), como se espera de un indicador que incluye el CO2 incorporado en las importaciones.
 
 ## Conclusiones y limitaciones
 
+<!-- Redactar al terminar: elasticidad ~0.64-0.73, desacople relativo generalizado y absoluto raro; solo el ingreso se asocia con beta_i de forma robusta; limitaciones: dos etapas con se conocido, asociación entre países, cribado previo, CO2 territorial, tasas anuales ruidosas. -->
+
 ## Declaración de uso de herramientas de IA
 
+Ver `USO-IA.md`.
+
 ## Referencias
+
+<!-- Pendiente: Our World in Data (Global Carbon Budget, Maddison, Energy Institute), EIA, Banco Mundial (WDI), V-Dem, Chihara y Hesterberg. -->
