@@ -1,0 +1,68 @@
+---
+title: "¿Se desacopla el CO2 del crecimiento económico?"
+subtitle: "Panel de 164 países, 2000 a 2022"
+author: "Enrique Avila Torres"
+date: 2026-12-11
+date-format: "D [de] MMMM [de] YYYY"
+lang: es
+format:
+  revealjs:
+    slide-number: true
+    footer: "Estadística Aplicada, Maestría en Ciencias Computacionales"
+---
+
+## Pregunta
+
+- Los países buscan crecer y reducir emisiones (Acuerdo de París, crecimiento verde, el caso de México)
+- ¿En cuántos países el CO2 **bajó** mientras el PIB crecía? (desacople absoluto)
+- ¿Cuánto sube el CO2 por cada 1% de crecimiento? (elasticidad $\beta$)
+- ¿Se relaciona con ingreso, educación, mezcla de energía y bienestar?
+
+## Datos
+
+- 164 países, 2000 a 2022: CO2 (Global Carbon Budget), PIB (Maddison)
+- Educación: capital humano (Penn World Table); salud: esperanza de vida, mortalidad, IDH
+- Bienestar percibido: escalera de Cantril (World Happiness Report)
+- Fuente común: Our World in Data y Banco Mundial
+
+## Desacople en niveles
+
+![](../output/figures/simpl_desacople.png){fig-align="center" width="70%"}
+
+- Absoluto: **42 de 164 (26%)**; relativo: 81 (49%); sin desacople: 35 (21%)
+- Termina en 2019: 33 absoluto. Con CO2 de consumo: 24 de 118
+
+## Elasticidad con bootstrap
+
+![](../output/figures/simpl_bootstrap.png){fig-align="center" width="60%"}
+
+- Agrupada 0.64 (IC bootstrap 0.54 a 0.77); mediana por país 0.73
+- Sin 2020: 0.57 y 0.62
+
+## Modelo jerárquico
+
+$\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(\mu,\tau^2)$
+
+![](../output/figures/simpl_contraccion.png){fig-align="center" width="52%"}
+
+Gibbs: $\mu=0.73$, $\tau=0.30$; coincide con máxima verosimilitud
+
+## Convergencia
+
+![](../output/figures/simpl_trazas.png){fig-align="center" width="85%"}
+
+Cuatro cadenas independientes que se mezclan bien
+
+## Relaciones entre países
+
+![](../output/figures/simpl_bivariadas.png){fig-align="center"}
+
+- $\beta$ casi no se relaciona con ingreso, educación ni bienestar
+- Ricos y educados redujeron más su intensidad de carbono ($\rho\approx-0.7$, permutación $p<0.001$)
+
+## Conclusiones
+
+- Desacople absoluto en 1 de cada 4 países; relativo en 1 de cada 2
+- 1% más de PIB va con 0.6 a 0.7% más de CO2 en un año típico
+- Los países con más ingreso, educación y bienestar redujeron más su intensidad de carbono
+- Limitaciones: depende de fechas y de CO2 territorial o de consumo; 22 años por país; asociación, no causalidad

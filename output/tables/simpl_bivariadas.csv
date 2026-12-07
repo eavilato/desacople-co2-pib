@@ -1,0 +1,17 @@
+x,y,n,rho,p_perm,ic_inf,ic_sup,x_lab,y_lab
+log_pib_pc_ppa,beta_post,159,-0.048,0.549,-0.209,0.106,Ingreso (log PIB per cápita PPA),Elasticidad β (posterior)
+log_pib_pc_ppa,dlog_int,159,-0.701,0,-0.777,-0.607,Ingreso (log PIB per cápita PPA),Cambio en intensidad de carbono
+educacion_hc,beta_post,138,0.119,0.164,-0.048,0.281,"Educación (capital humano, PWT)",Elasticidad β (posterior)
+educacion_hc,dlog_int,138,-0.635,0,-0.747,-0.509,"Educación (capital humano, PWT)",Cambio en intensidad de carbono
+fosil_pct,beta_post,163,-0.319,0,-0.455,-0.172,Fósiles en la energía (%),Elasticidad β (posterior)
+fosil_pct,dlog_int,163,-0.024,0.769,-0.186,0.135,Fósiles en la energía (%),Cambio en intensidad de carbono
+esperanza_vida,beta_post,163,0.065,0.412,-0.089,0.216,Esperanza de vida 2020-22,Elasticidad β (posterior)
+esperanza_vida,dlog_int,163,-0.557,0,-0.659,-0.433,Esperanza de vida 2020-22,Cambio en intensidad de carbono
+idh,beta_post,162,0.03,0.707,-0.125,0.184,IDH 2020-22,Elasticidad β (posterior)
+idh,dlog_int,162,-0.672,0,-0.753,-0.569,IDH 2020-22,Cambio en intensidad de carbono
+cantril,beta_post,153,0.064,0.429,-0.102,0.229,Escalera de Cantril 2015-24,Elasticidad β (posterior)
+cantril,dlog_int,153,-0.549,0,-0.649,-0.429,Escalera de Cantril 2015-24,Cambio en intensidad de carbono
+cambio_esperanza_vida,beta_post,163,-0.21,0.006,-0.356,-0.054,Cambio en esperanza de vida,Elasticidad β (posterior)
+cambio_esperanza_vida,dlog_int,163,0.223,0.005,0.059,0.373,Cambio en esperanza de vida,Cambio en intensidad de carbono
+cambio_idh,beta_post,153,-0.168,0.042,-0.321,-0.001,Cambio en IDH,Elasticidad β (posterior)
+cambio_idh,dlog_int,153,0.198,0.013,0.025,0.362,Cambio en IDH,Cambio en intensidad de carbono

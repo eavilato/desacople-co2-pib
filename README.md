@@ -12,7 +12,7 @@ Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias C
 data/raw/          Datos crudos de 11 fuentes (copia del 27 y 28 nov 2026)
 data/processed/    Panel limpio (se regenera, no se versiona)
 R/                 Funciones reutilizables (Gibbs, bootstrap)
-scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles, 09 extras exploratorios, 10 figuras
+scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles, 09 extras exploratorios, 10 figuras, 11 y 12 versión simplificada
 output/            Figuras y tablas (se regeneran)
 report/            Informe en Quarto (4 a 6 páginas)
 slides/            Presentación en Quarto revealjs (20 min)
@@ -32,8 +32,9 @@ for (s in sort(list.files("scripts", "^0[1-9]|^10.*\\.R$", full.names = TRUE))) 
 ```
 
 ```bash
-quarto render report/informe.qmd
-quarto render slides/presentacion.qmd
+quarto render report/informe-simplificado.qmd   # versión simplificada (la entrega)
+quarto render report/informe.qmd                # versión ampliada (REML, Holm, simulación, extras)
+quarto render slides/presentacion-simplificada.qmd
 ```
 
 ## Datos y citas

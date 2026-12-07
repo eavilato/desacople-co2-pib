@@ -155,6 +155,12 @@ if (falta("owid-grapher-politica-clima.csv")) {
     write_csv(ruta("owid-grapher-politica-clima.csv"))
 }
 
+# 7b. OWID: escalera de Cantril (satisfacción con la vida; World Happiness Report / Gallup World Poll)
+if (falta("owid-cantril-ladder.csv")) {
+  read_csv("https://ourworldindata.org/grapher/happiness-cantril-ladder.csv?v=1&csvType=full&useColumnShortNames=true",
+           show_col_types = FALSE) |> write_csv(ruta("owid-cantril-ladder.csv"))
+}
+
 # 8. Climate Watch: emisiones por sector y contenido de las NDC ------------------
 if (falta("climatewatch-emisiones-sector.csv")) {
   base <- "https://www.climatewatchdata.org/api/v1/data/historical_emissions?source_ids[]=274&per_page=1000&page="
