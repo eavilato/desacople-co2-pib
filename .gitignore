@@ -25,3 +25,6 @@ output/**/*.rds
 # Sistema
 .DS_Store
 .obsidian/
+# Secretos
+.env
+.env.*
