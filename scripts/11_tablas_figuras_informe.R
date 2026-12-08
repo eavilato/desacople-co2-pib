@@ -1,6 +1,6 @@
-# Análisis de la versión simplificada (descriptivo, desacople en niveles, bootstrap,
+# Tablas y figuras principales del informe final (report/informe.qmd): descriptivo, desacople en niveles, bootstrap,
 # Gibbs sin covariables con máxima verosimilitud como comparación, relaciones bivariadas
-# con permutación y bootstrap). Educación (capital humano de PWT), bienestar (esperanza de
+# con permutación y bootstrap. Educación (capital humano de PWT), bienestar (esperanza de
 # vida, mortalidad < 5, IDH) y escalera de Cantril son EXPLORATORIOS.
 # Entrada: panel.rds, covariables_pais.csv, gibbs_beta_paises.csv, owid-cantril-ladder.csv.
 # Salida: output/tables/simpl_*.csv, output/figures/simpl_*.png

@@ -12,14 +12,18 @@ Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias C
 data/raw/          Datos crudos de 11 fuentes (copia del 27 y 28 nov 2026)
 data/processed/    Panel limpio (se regenera, no se versiona)
 R/                 Funciones reutilizables (Gibbs, bootstrap)
-scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles, 09 extras exploratorios, 10 figuras, 11 y 12 versión simplificada
+scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles, 09 extras exploratorios, 10 figuras, 11 tablas y figuras principales del informe, 12 años influyentes
 output/            Figuras y tablas (se regeneran)
-report/            Informe en Quarto (4 a 6 páginas)
-slides/            Presentación en Quarto revealjs (20 min)
+report/            Informe final en Quarto (informe.qmd)
+slides/            Presentación en Quarto revealjs (20 min, presentacion.qmd)
 docs/              Propuesta, diseño, hipótesis fijadas (hipotesis.md) y diccionario de datos (fuentes-datos.md)
 PLAN.md            Plan día a día
 USO-IA.md          Registro de uso de herramientas de IA
 ```
+
+## Informe final
+
+`report/informe.qmd` sigue la estructura de la versión simplificada del 7 de diciembre (introducción y contexto, datos y variables, métodos, resultados, conclusiones y limitaciones, declaración de IA, referencias y apéndices) e incorpora el contenido de la versión ampliada: hipótesis H1 a H5 con REML, Holm y robustez, simulación, sensibilidad a la fuente y análisis exploratorios. Los detalles largos (cobertura, diagnósticos, simulación completa, cribado, robustez y código) van en los apéndices. La presentación sigue el mismo esquema.
 
 ## Cómo reproducir
 
@@ -28,13 +32,12 @@ Requisitos: R 4.4 o más reciente y Quarto.
 ```r
 install.packages("renv")
 renv::restore()                       # instala las versiones de renv.lock
-for (s in sort(list.files("scripts", "^0[1-9]|^10.*\\.R$", full.names = TRUE))) source(s)
+for (s in sort(list.files("scripts", "^(0[1-9]|1[0-2])_.*\\.R$", full.names = TRUE))) source(s)   # 01 a 12, en orden
 ```
 
 ```bash
-quarto render report/informe-simplificado.qmd   # versión simplificada (la entrega)
-quarto render report/informe.qmd                # versión ampliada (REML, Holm, simulación, extras)
-quarto render slides/presentacion-simplificada.qmd
+quarto render report/informe.qmd        # informe final (PDF y HTML)
+quarto render slides/presentacion.qmd
 ```
 
 ## Datos y citas

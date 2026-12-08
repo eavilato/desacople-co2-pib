@@ -1,60 +1,90 @@
 ---
-title: "Desacople CO2-PIB"
-subtitle: "Panel de 164 países, 2001 a 2022"
+title: "¿Se desacopla el CO2 del crecimiento económico?"
+subtitle: "Panel de 164 países, 2000 a 2022"
 author: "Enrique Avila Torres"
+date: 2026-12-11
+date-format: "D [de] MMMM [de] YYYY"
 lang: es
-format: revealjs
+format:
+  revealjs:
+    slide-number: true
+    footer: "Estadística Aplicada, Maestría en Ciencias Computacionales"
 ---
 
 ## Pregunta
 
-- ¿Cuánto aumenta el CO2 de un país cuando crece su PIB?
-- ¿En cuántos países hay desacople en niveles (CO2 baja con PIB creciente = absoluto; crece menos que el PIB = relativo)?
-- ¿Qué se asocia con las diferencias entre países?
+- Los países buscan crecer y reducir emisiones (Acuerdo de París, crecimiento verde, el caso de México)
+- ¿En cuántos países el CO2 **bajó** mientras el PIB crecía? (desacople absoluto)
+- ¿Cuánto sube el CO2 por cada 1% de crecimiento? (elasticidad $\beta$)
+- ¿Se relaciona con ingreso, educación, mezcla de energía y bienestar?
 
 ## Datos
 
-- 164 países, tasas de crecimiento 2001-2022: CO2 (Global Carbon Budget) y PIB (Maddison)
-- 152 países con cinco covariables fijadas de antemano (H1 a H5)
-- 11 fuentes; sensibilidad a la fuente de datos
+- 164 países, 2000 a 2022: CO2 (Global Carbon Budget), PIB (Maddison)
+- Educación: capital humano (Penn World Table); salud: esperanza de vida, mortalidad, IDH
+- Bienestar percibido: escalera de Cantril (World Happiness Report)
+- Fuente común: Our World in Data y Banco Mundial
 
-## Elasticidad agrupada
+## Desacople en niveles
 
-![](../output/figures/bootstrap_elasticidad.png){fig-align="center" width="60%"}
+![](../output/figures/simpl_desacople.png){fig-align="center" width="70%"}
 
-Elasticidad de corto plazo (CO2 contra PIB, año a año). Agrupada 0.64 (IC bootstrap por país 0.54 a 0.76); mediana de $\beta_i$ 0.73
+- Absoluto: **42 de 164 (26%)**; relativo: 81 (49%); sin desacople: 35 (21%)
+- Termina en 2019: 33 absoluto. Con CO2 de consumo: 24 de 118
+
+## Elasticidad con bootstrap
+
+![](../output/figures/simpl_bootstrap.png){fig-align="center" width="60%"}
+
+- Agrupada 0.64 (IC bootstrap 0.54 a 0.77); mediana por país 0.73
+- Sin 2020: 0.57 y 0.62
 
 ## Modelo jerárquico
 
-$\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(z_i'\gamma,\tau^2)$, Gibbs con 4 cadenas ($\hat R\le1.012$)
+$\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(\mu,\tau^2)$
 
-![](../output/figures/contraccion.png){fig-align="center" width="55%"}
+![](../output/figures/simpl_contraccion.png){fig-align="center" width="52%"}
+
+Gibbs: $\mu=0.73$, $\tau=0.30$; coincide con máxima verosimilitud
+
+## Convergencia
+
+![](../output/figures/simpl_trazas.png){fig-align="center" width="85%"}
+
+Cuatro cadenas independientes que se mezclan bien ($\hat R\le1.012$)
 
 ## Simulación
 
-El jerárquico reduce el error de MCO entre 52% y 77% con el modelo correcto y cobertura cercana al 95%. Si el error estándar de MCO está subestimado en 50%, la cobertura baja a 0.86-0.92.
+- Con $\beta_i$ conocidos, el jerárquico reduce el error de MCO entre 52% y 77%, con cobertura cercana al 95%
+- Colas pesadas: casi sin cambio
+- Si el error estándar de MCO está subestimado en 50%, la cobertura baja a 0.86-0.92
 
-## ¿Qué explica las diferencias?
+## Relaciones entre países
 
-- Solo el ingreso (H5) cumple la regla: $\gamma=-0.12$ por desviación estándar, Holm 0.044; resultado frágil (p>0.05 en 2 de 4 robusteces)
-- Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm
-- Mezcla fósil (H1): nula
+![](../output/figures/simpl_bivariadas.png){fig-align="center"}
+
+- $\beta$ casi no se relaciona con ingreso, educación ni bienestar
+- Ricos y educados redujeron más su intensidad de carbono ($\rho\approx-0.7$, permutación $p<0.001$)
+
+## Hipótesis fijadas de antemano (H1 a H5)
+
+![](../output/figures/simpl_coeficientes.png){fig-align="center" width="70%"}
+
+- Solo el ingreso (H5) cumple la regla: $\gamma=-0.12$ por desviación estándar, Holm 0.044; frágil (p>0.05 en 2 de 4 robusteces)
+- Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm; mezcla fósil (H1): nula
 - Las covariables reducen $\tau^2$ en 52%
-- Asociación entre países, no causalidad
-
-## Desacople en niveles, 2000 a 2022
-
-- Absoluto (CO2 baja, PIB crece): 42 países (26%)
-- Relativo: 81 (49%)
-- Sin desacople: 35 (21%); PIB no crece: 6
-- $\beta_i$ no mide esto: EE. UU. baja su CO2 16% y tiene $\beta\approx1.3$
 
 ## Sensibilidad a la fuente
 
-Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB. Con CO2 de consumo la mediana de $\beta_i$ pasa a 1.08.
+![](../output/figures/sensibilidad_fuente.png){fig-align="center" width="65%"}
+
+- Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB
+- Con CO2 de consumo la mediana de $\beta_i$ pasa a 1.08
 
 ## Conclusiones
 
-- Desacople en niveles frecuente: absoluto en 1 de cada 4 países, relativo en 1 de cada 2
-- El ingreso es la única variable que cumple la regla, de forma frágil
-- Limitaciones: dos etapas con $se_i$ conocido, cribado previo, CO2 territorial
+- Desacople absoluto en 1 de cada 4 países; relativo en 1 de cada 2
+- 1% más de PIB va con 0.6 a 0.7% más de CO2 en un año típico
+- Al controlar por las demás variables, solo el ingreso se asocia (débilmente) con una elasticidad menor
+- Los países con más ingreso, educación y bienestar redujeron más su intensidad de carbono
+- Limitaciones: depende de fechas y de CO2 territorial o de consumo; 22 años por país; $se_i$ tomado como conocido; cribado previo; asociación, no causalidad
