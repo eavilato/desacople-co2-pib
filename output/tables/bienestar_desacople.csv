@@ -1,4 +1,4 @@
-resultado,n,spearman_beta,spearman_p_relativo,coef_beta_control,ee_control,p_control
-cambio_esperanza_vida,159,-0.2402,0.09428,-1.992,1.205,0.1004
-cambio_log_mortalidad5,158,0.1326,-0.09485,0.3053,0.1535,0.04844
-cambio_idh,150,-0.1849,0.04237,-0.01091,0.01388,0.433
+resultado,n_spearman,n,spearman_beta,spearman_p_relativo,coef_beta_control,ee_control,p_control
+cambio_esperanza_vida,162,158,-0.1948,0.04803,-0.2933,1.006,0.771
+cambio_log_mortalidad5,161,157,0.08572,-0.0439,0.2157,0.1523,0.1587
+cambio_idh,152,149,-0.1527,0.01506,-0.00317,0.01372,0.8177
