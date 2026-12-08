@@ -4,6 +4,8 @@ Recalendarizado el 6 de diciembre: el proyecto va atrasado y la meta pasa a ser 
 
 Para recuperar tiempo, H1 a H5 se corren primero con la meta-regresión REML (la holgura que ya preveía el plan) y la versión bayesiana se agrega en cuanto el Gibbs esté listo.
 
+**Decisión del 8 de diciembre:** la versión simplificada del informe (7 dic) es la plantilla del informe final. `report/informe.qmd` y `slides/presentacion.qmd` ya siguen su estructura e incorporan el contenido de la versión ampliada (H1 a H5, simulación, sensibilidad, extras); los archivos `*-simplificado/a.qmd` se eliminaron. Falta: renderizar en la Mac, revisar la extensión (el cuerpo supera las 6 páginas si se cuentan las tablas; recortar si la rúbrica lo exige), ensayar y etiquetar `v1.0` el jueves 10.
+
 Cada día termina con un commit. Las tareas marcadas con **(clave)** son las que no deben recortarse.
 
 | Día | Tarea | Entregable |
