@@ -3,7 +3,7 @@
 Diseño, 2026-11-27; actualizado el 2026-11-28 con las fuentes nuevas y las covariables elegidas. Estado: **opción elegida por Enrique el 2026-11-27; panel decidido el 28 nov; Enrique pidió incorporar las fuentes de prioridad A y B el 28 nov**. Comparativo en `comparativo.md`; diccionario de datos en `docs/fuentes-datos.md`; **hipótesis fijadas de antemano en `docs/hipotesis.md`**.
 
 ## Intención y por qué
-Mismo curso y rúbrica que la opción 1 (informe de 4 a 6 páginas, entrega el 11 de dic., trabajo individual). Enrique quiere que el proyecto siga siendo de energía (petróleo y gas, renovables, emisiones de CO2) y que la prioridad sea tener los mejores datos posibles.
+Mismo curso y rúbrica que la opción 1 (informe de 4 a 6 páginas, entrega el 10 de dic., trabajo individual). Enrique quiere que el proyecto siga siendo de energía (petróleo y gas, renovables, emisiones de CO2) y que la prioridad sea tener los mejores datos posibles.
 
 Pregunta: **¿cuánto crecen las emisiones de CO2 cuando crece la economía de un país, y en cuántos países ya hay desacople?** Se mide con la elasticidad del CO2 respecto al PIB, país por país, y se explica con la mezcla energética (proporción de fósiles, petróleo, gas, carbón).
 

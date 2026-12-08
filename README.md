@@ -1,6 +1,6 @@
 # ¿Se desacopla el CO2 del crecimiento económico? Panel de países, 2000 a 2022
 
-Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias Computacionales. Autor: Enrique Avila Torres. Entrega: 11 de diciembre de 2026.
+Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias Computacionales. Autor: Enrique Avila Torres. Entrega: 10 de diciembre de 2026.
 
 **Pregunta:** ¿cuánto aumentan las emisiones de CO2 de un país cuando crece su economía, en cuántos países hay desacople y qué lo explica?
 

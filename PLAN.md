@@ -1,6 +1,6 @@
 # Plan de trabajo, 28 de noviembre a 10 de diciembre de 2026
 
-Recalendarizado el 6 de diciembre: el proyecto va atrasado y la meta pasa a ser **terminar el jueves 10 de diciembre**, un día antes de la entrega del 11. Al 6 de diciembre están hechos la descarga de las 11 fuentes, el panel (`01_limpieza.R`), las covariables por país, el cribado y las hipótesis fijadas (`docs/hipotesis.md`) y el prototipo de sensibilidad a la fuente (`07_sensibilidad_fuentes.R`). Falta todo el análisis (02 a 06), el informe y la presentación.
+Recalendarizado el 6 de diciembre: el proyecto va atrasado y la meta pasa a ser **terminar el jueves 10 de diciembre**, día de la entrega. Al 6 de diciembre están hechos la descarga de las 11 fuentes, el panel (`01_limpieza.R`), las covariables por país, el cribado y las hipótesis fijadas (`docs/hipotesis.md`) y el prototipo de sensibilidad a la fuente (`07_sensibilidad_fuentes.R`). Falta todo el análisis (02 a 06), el informe y la presentación.
 
 Para recuperar tiempo, H1 a H5 se corren primero con la meta-regresión REML (la holgura que ya preveía el plan) y la versión bayesiana se agrega en cuanto el Gibbs esté listo.
 

@@ -2,7 +2,7 @@
 title: "¿Se desacopla el CO2 del crecimiento económico?"
 subtitle: "Panel de 164 países, 2000 a 2022"
 author: "Enrique Avila Torres"
-date: 2026-12-11
+date: 2026-12-10
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 abstract: |
