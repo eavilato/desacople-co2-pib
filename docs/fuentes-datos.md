@@ -27,6 +27,9 @@ La lista de países de cada muestra se guarda en `output/tables/paises_muestras.
 | `climatewatch-emisiones-sector.csv` | Climate Watch (WRI), emisiones históricas, fuente 274 | CC BY 4.0 | 1990-2023 | Participación de sectores en el CO2 |
 | `climatewatch-ndc.csv` | Climate Watch, contenido de las NDC | CC BY 4.0 | Corte 2026 | Tipo y año de la meta climática (grupos) |
 | `extras-bienestar.csv` | WDI (réplica de open-numbers en GitHub, 18 oct 2026): `EG.IMP.CONS.ZS`, `EN.ATM.PM25.MC.M3`, `SP.DYN.LE00.IN`, `SH.DYN.MORT`; IDH del PNUD (réplica de Gapminder) | CC BY 4.0 | 1990-2024 | Extras exploratorios y pregunta de bienestar |
+| `cribado-wdi.csv` | WDI (réplica de open-numbers en GitHub, descargada el 8 dic 2026): `EG.ELC.RNEW.ZS`, `SP.POP.65UP.TO.ZS`, `EN.POP.DNST`, `EG.CFT.ACCS.ZS`, `SH.XPD.CHEX.PC.CD`, `SI.POV.GINI`, `EN.GHG.CH4.MT.CE.AR5`, `EN.GHG.ALL.MT.CE.AR5`, `AG.LND.FRST.ZS` | CC BY 4.0 | 2000-2022 | Solo el cribado de covariables (`scripts/13_cribado_covariables.R`) |
+
+**Control de calidad.** La esperanza de vida de República Centroafricana en la réplica tiene saltos imposibles (14.7 años en 2009, 18.8 en 2022); `scripts/01_limpieza.R` descarta para ese país la esperanza de vida, la mortalidad de menores de 5 años y el IDH (regla: tres o más años a más de 10 años de la mediana de sus vecinos).
 
 ## Diccionario del panel (`data/processed/panel.rds`)
 

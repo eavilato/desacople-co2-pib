@@ -18,7 +18,7 @@ betas <- betas_mco(panel)
 N_CAD <- 4; N_ITER <- 6000; BURN <- 1000
 
 correr <- function(d, Z) {
-  cadenas <- map(seq_len(N_CAD), \(s) gibbs_jerarquico(d$beta, d$se, Z, N_ITER, BURN, semilla = s))
+  cadenas <- map(seq_len(N_CAD), \(s) gibbs_jerarquico(d$beta, d$se, Z, N_ITER, BURN, semilla = s, disperso = TRUE))
   list(cadenas = cadenas,
        gamma = as.mcmc.list(map(cadenas, \(c) as.mcmc(cbind(c$gamma, tau2 = c$tau2)))),
        beta = do.call(rbind, map(cadenas, "beta")),

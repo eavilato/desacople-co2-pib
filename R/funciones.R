@@ -44,7 +44,7 @@ estandarizar <- function(d, vars) {
 # Devuelve una lista con arreglos de iteraciones: gamma (iter x p), tau2, beta (iter x n).
 gibbs_jerarquico <- function(b_hat, se, Z = matrix(1, length(b_hat), 1),
                              n_iter = 6000, burn = 1000, sd_gamma = 100,
-                             escala_tau = 1, semilla = NULL) {
+                             escala_tau = 1, semilla = NULL, disperso = FALSE) {
   # semilla = NULL no toca el generador (para simulaciones con una semilla global)
   if (!is.null(semilla)) set.seed(semilla)
   n <- length(b_hat); p <- ncol(Z)
@@ -52,6 +52,14 @@ gibbs_jerarquico <- function(b_hat, se, Z = matrix(1, length(b_hat), 1),
   gam <- solve(crossprod(Z), crossprod(Z, b_hat)) |> drop()
   tau2 <- var(b_hat - drop(Z %*% gam)); a <- 1
   beta <- b_hat
+  # disperso = TRUE: inicios dispersos alrededor de MCO (para que R-hat compare cadenas que
+  # arrancan en puntos distintos): gamma +/- 0.5, tau2 multiplicado por un factor lognormal
+  # y beta_i con ruido del tamaño de su error estándar.
+  if (disperso) {
+    gam <- gam + rnorm(p, 0, 0.5)
+    tau2 <- tau2 * exp(rnorm(1, 0, 1))
+    beta <- b_hat + rnorm(n, 0, se)
+  }
   K <- n_iter - burn
   out_g <- matrix(NA_real_, K, p, dimnames = list(NULL, colnames(Z)))
   out_t <- numeric(K); out_b <- matrix(NA_real_, K, n)
@@ -64,7 +72,7 @@ gibbs_jerarquico <- function(b_hat, se, Z = matrix(1, length(b_hat), 1),
     # gamma | resto
     P <- crossprod(Z) / tau2 + diag(1 / sd_gamma^2, p)
     Sig <- solve(P)
-    gam <- drop(Sig %*% crossprod(Z, beta) / tau2) + drop(t(chol(Sig)) %*% rnorm(p))
+    gam <- drop(Sig %*% crossprod(Z, beta) / tau2) + drop(base::t(chol(Sig)) %*% rnorm(p))
     # tau2 y variable auxiliar a
     SS <- sum((beta - drop(Z %*% gam))^2)
     tau2 <- rinvgamma((n + 1) / 2, SS / 2 + 1 / a)

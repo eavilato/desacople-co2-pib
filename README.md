@@ -12,7 +12,7 @@ Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias C
 data/raw/          Datos crudos de 11 fuentes (copia del 27 y 28 nov 2026)
 data/processed/    Panel limpio (se regenera, no se versiona)
 R/                 Funciones reutilizables (Gibbs, bootstrap)
-scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles, 09 extras exploratorios, 10 figuras, 11 tablas y figuras principales del informe, 12 años influyentes
+scripts/           Análisis en orden: 00 descarga ... 06 explicación, 07 sensibilidad, 08 desacople en niveles, 09 extras exploratorios, 10 figuras, 11 tablas y figuras principales del informe, 12 años influyentes y diagnóstico de residuos, 13 cribado de covariables
 output/            Figuras y tablas (se regeneran)
 report/            Informe final en Quarto (informe.qmd)
 slides/            Presentación en Quarto revealjs (20 min, presentacion.qmd)
@@ -27,12 +27,13 @@ USO-IA.md          Registro de uso de herramientas de IA
 
 ## Cómo reproducir
 
-Requisitos: R 4.4 o más reciente y Quarto.
+Requisitos: R 4.3.3 (la versión fijada en `renv.lock`; con versiones más recientes también corre) y Quarto.
 
 ```r
 install.packages("renv")
 renv::restore()                       # instala las versiones de renv.lock
-for (s in sort(list.files("scripts", "^(0[1-9]|1[0-2])_.*\\.R$", full.names = TRUE))) source(s)   # 01 a 12, en orden
+# 01 a 13, en orden; cada script corre en su propio entorno para que ningún objeto de uno tape a otro
+for (s in sort(list.files("scripts", "^(0[1-9]|1[0-3])_.*\\.R$", full.names = TRUE))) source(s, local = new.env())
 ```
 
 ```bash

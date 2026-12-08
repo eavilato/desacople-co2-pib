@@ -136,6 +136,24 @@ extras <- leer("extras-bienestar.csv") |>
     "hdi_human_development_index" = "idh")) |>
   pivot_wider(names_from = serie, values_from = value)
 
+# Control de calidad de la esperanza de vida. La réplica de los WDI trae series con saltos
+# imposibles (República Centroafricana: 49.9 años en 2008, 14.7 en 2009, 46.9 en 2010; 18.8
+# en 2022). Un año es "salto" si se aleja más de 10 años de la mediana de sus vecinos (±2 años).
+# Una crisis real (Haití 2010, Somalia 2011) da un salto aislado; una serie con 3 o más saltos
+# se considera corrupta y se descartan, para ese país, la esperanza de vida, la mortalidad de
+# menores de 5 años (con los mismos saltos) y el IDH (que se calcula con la esperanza de vida).
+# Con los datos del 28 nov 2026 solo cae República Centroafricana (CAF).
+saltos_vida <- extras |>
+  filter(!is.na(esperanza_vida)) |> arrange(iso3c, year) |> group_by(iso3c) |>
+  mutate(vecinos = map_dbl(year, \(y) median(esperanza_vida[abs(year - y) <= 2 & year != y])),
+         salto = abs(esperanza_vida - vecinos) > 10) |>
+  summarise(n_saltos = sum(salto, na.rm = TRUE), .groups = "drop")
+series_corruptas <- saltos_vida$iso3c[saltos_vida$n_saltos >= 3]
+message("Esperanza de vida, mortalidad < 5 e IDH descartados por saltos imposibles: ",
+        paste(series_corruptas, collapse = ", "))
+extras <- extras |>
+  mutate(across(c(esperanza_vida, mortalidad_menores5, idh), \(v) ifelse(iso3c %in% series_corruptas, NA_real_, v)))
+
 # NDC (una fila por país; se usa en la explicación como agrupación)
 ndc <- leer("climatewatch-ndc.csv") |>
   select(iso3c, indicador, valor) |>
