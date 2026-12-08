@@ -25,7 +25,9 @@ if (!file.exists(f_extra)) {
 }
 extra <- read_csv(f_extra, show_col_types = FALSE) |> pivot_wider(names_from = serie, values_from = value)
 
-p <- readRDS("data/processed/panel.rds") |> filter(muestra_164, between(year, 2000, 2022))
+# Como en el cribado original, el panel completo (2000-2024): las candidatas que no son
+# cambios 2000-02 a 2020-22 promedian todos los años disponibles.
+p <- readRDS("data/processed/panel.rds") |> filter(muestra_164)
 pp <- p |> left_join(extra, by = c("iso3c", "year"))
 
 # 2. Elasticidad MCO y su error estándar por país (caso base) ---------------------------

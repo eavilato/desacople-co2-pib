@@ -36,6 +36,8 @@ renv::restore()                       # instala las versiones de renv.lock
 for (s in sort(list.files("scripts", "^(0[1-9]|1[0-3])_.*\\.R$", full.names = TRUE))) source(s, local = new.env())
 ```
 
+Corre R desde una terminal en UTF-8 (por ejemplo `LANG=en_US.UTF-8`); con el idioma "C" las tablas salen con los acentos rotos.
+
 ```bash
 quarto render report/informe.qmd        # informe final (PDF y HTML)
 quarto render slides/presentacion.qmd
