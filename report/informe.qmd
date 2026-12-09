@@ -1,12 +1,12 @@
 ---
-title: "¿Se desacopla el CO2 del crecimiento económico?"
+title: "¿Se desacopla el CO~2~ del crecimiento económico?"
 subtitle: "Panel de 164 países, 2000 a 2022"
 author: "Enrique Avila Torres"
 date: 2026-12-10
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 abstract: |
-  **Curso:** Estadística Aplicada, Maestría en Ciencias Computacionales. **Fuente de los datos:** Global Carbon Budget y Maddison Project (CO2, PIB y población), vía Our World in Data; U.S. Energy Information Administration (mezcla de energía); Banco Mundial (PIB per cápita); Penn World Table 11.0 (educación); PNUD y Banco Mundial (salud, IDH); World Happiness Report (bienestar). **Métodos:** estadística descriptiva, bootstrap, máxima verosimilitud, modelo bayesiano con muestreador de Gibbs y pruebas de permutación. Código R en el Apéndice.
+  **Curso:** Estadística Aplicada, Maestría en Ciencias Computacionales. **Fuente de los datos:** Global Carbon Budget y Maddison Project (CO~2~, PIB y población), vía Our World in Data; U.S. Energy Information Administration (mezcla de energía); Banco Mundial (PIB per cápita); Penn World Table 11.0 (educación); PNUD y Banco Mundial (salud, IDH); World Happiness Report (bienestar). **Métodos:** estadística descriptiva, bootstrap, máxima verosimilitud, modelo bayesiano con muestreador de Gibbs y pruebas de permutación. Código R en el Apéndice.
 format:
   pdf:
     pdf-engine: xelatex
@@ -31,43 +31,44 @@ seis <- t_("elasticidad_seis_paises.csv"); mv <- t_("mv_vs_gibbs.csv"); rel <- t
 gp <- t_("gibbs_paises.csv"); rh <- t_("gibbs_rhat.csv"); mu <- t_("muestra.csv"); ep <- t_("elasticidad_paises.csv")
 d_ <- \(v, s = "mediana") desc[[s]][str_detect(desc$variable, fixed(v))]
 n_ <- \(v, c) niv$n[niv$variante == v & niv$clase == c]
+tot <- \(v) sum(niv$n[niv$variante == v])
 r_ <- \(x, y = "beta_post", s = "rho") rel[[s]][rel$x == x & rel$y == y]
 pp <- \(p) ifelse(p < 0.001, "< 0.001", sprintf("%.3f", p))
 ```
 
 # Introducción y objetivos
 
-Bajo el Acuerdo de París (2015), casi todos los países se comprometen a reducir sus emisiones mientras buscan que su economía crezca. La idea de *crecimiento verde* dice que ambas metas son compatibles si la economía se **desacopla** de las emisiones. Para países como México, que tiene metas de reducción y necesita crecer, importa saber cuánto CO2 adicional implica crecer y qué países ya lograron separar ambas variables.
+Bajo el Acuerdo de París (2015), casi todos los países se comprometen a reducir sus emisiones mientras buscan que su economía crezca. La idea de *crecimiento verde* dice que ambas metas son compatibles si la economía se **desacopla** de las emisiones. Para países como México, que tiene metas de reducción y necesita crecer, importa saber cuánto CO~2~ adicional implica crecer y qué países ya lograron separar ambas variables.
 
 Este trabajo usa datos de `r nrow(read_csv("../output/tables/paises.csv", show_col_types = FALSE))` países entre 2000 y 2022 para responder tres preguntas:
 
-1. ¿En cuántos países el CO2 bajó mientras el PIB crecía (desacople absoluto) o creció menos que el PIB (desacople relativo)?
-2. ¿Cuánto crece el CO2 de un país cuando su PIB crece 1%? Se llama *elasticidad* $\beta$, y se estima por país.
+1. ¿En cuántos países el CO~2~ bajó mientras el PIB crecía (desacople absoluto) o creció menos que el PIB (desacople relativo)?
+2. ¿Cuánto crece el CO~2~ de un país cuando su PIB crece 1%? Se llama *elasticidad* $\beta$, y se estima por país.
 3. ¿Se relaciona el desacople con el ingreso, la educación, la mezcla de energía fósil y el bienestar (salud y satisfacción con la vida)?
 
-Las hipótesis de la pregunta 3 se fijaron antes de ver los resultados: se esperaba que los países con más ingreso, educación y bienestar se desacoplaran más, y que más energía fósil implicara menos desacople.
+Los signos esperados para la pregunta 3 vienen de la propuesta: que los países con más ingreso, educación y bienestar se desacoplaran más, y que más energía fósil implicara menos desacople. Versiones previas del análisis ya habían calculado algunas de estas correlaciones, así que las pruebas son exploratorias.
 
 # Datos y variables
 
-Cada país es una observación. Los países son los que tienen CO2 territorial (Global Carbon Budget) y PIB (Maddison Project) positivos y completos de 2000 a 2022. El crecimiento anual se mide como diferencia de logaritmos (aproximadamente, el cambio porcentual). La **educación** es el índice de capital humano de la Penn World Table (años de escolaridad y rendimientos de la educación). La **salud** es la esperanza de vida, la mortalidad de menores de 5 años y el IDH. El **bienestar percibido** es la escalera de Cantril, la calificación de 0 a 10 que la gente da a su vida en la encuesta Gallup, publicada en el World Happiness Report.
+Cada país es una observación. Los países son los que tienen CO~2~ territorial (Global Carbon Budget) y PIB (Maddison Project) positivos y completos de 2000 a 2022. El crecimiento anual se mide como diferencia de logaritmos (aproximadamente, el cambio porcentual). La **educación** es el índice de capital humano de la Penn World Table (años de escolaridad y rendimientos de la educación). La **salud** es la esperanza de vida, la mortalidad de menores de 5 años y el IDH. El **bienestar percibido** es la escalera de Cantril, la calificación de 0 a 10 que la gente da a su vida en la encuesta Gallup, publicada en el World Happiness Report.
 
-**Limpieza.** La réplica de los indicadores del Banco Mundial trae para República Centroafricana una esperanza de vida imposible (49.9 años en 2008, 14.7 en 2009 y 46.9 en 2010). Se marcó como "salto" todo año que se aleja más de 10 años de la mediana de sus vecinos; una crisis real (Haití 2010) produce un salto aislado, pero ese país tiene varios, así que se descartaron para él las tres series de salud (`scripts/01_limpieza.R`). Ningún otro país cumple la regla. Las demás faltas de datos no se imputan: cada análisis usa los países con dato.
+**Limpieza.** La réplica de los indicadores del Banco Mundial trae para República Centroafricana una esperanza de vida imposible (49.9 años en 2008, 14.7 en 2009 y 46.9 en 2010). De 2000 en adelante se marcó como "salto" todo año que se aleja más de 10 años de la mediana de sus vecinos; una crisis real (Haití 2010) produce un salto aislado, pero República Centroafricana tiene varios y es el único país con tres o más, así que se descartaron para él las tres series de salud (`scripts/01_limpieza.R`). En la EIA, "renovables y otros" incluye el comercio neto de electricidad, negativo en los exportadores; con el total de la EIA como denominador la proporción de fósiles pasaba de 100% (Polonia, Israel), así que se calcula sobre la suma de fósiles, nuclear y la parte positiva de renovables. Las demás faltas de datos no se imputan: cada análisis usa los países con dato.
 
 ```{r}
 fmt <- \(x) ifelse(abs(x) >= 100, format(round(x), big.mark = ",", scientific = FALSE),
                    ifelse(abs(x) >= 10, sprintf("%.1f", x), sprintf("%.2f", x)))
-desc |> transmute(Variable = variable, n, Media = fmt(media), `D. e.` = fmt(sd), Mín = fmt(min),
+desc |> transmute(Variable = str_replace_all(variable, "CO₂", "CO~2~"), n, Media = fmt(media), `D. e.` = fmt(sd), Mín = fmt(min),
                   Q1 = fmt(q1), Mediana = fmt(mediana), Q3 = fmt(q3), Máx = fmt(max)) |>
   knitr::kable(caption = "Variables por país: medidas descriptivas", align = "lrrrrrrr")
 ```
 
 # Análisis descriptivo
 
-El CO2 total y el PIB per cápita son muy asimétricos: la media del CO2 de 2022 (`r round(d_("CO2 total", "media"))` Mt) es varias veces su mediana (`r round(d_("CO2 total"), 1)` Mt) porque unos pocos países grandes concentran las emisiones, así que se describe al país típico con la mediana y se grafican en escala logarítmica. El CO2 per cápita tiene mediana de `r round(d_("CO2 per cápita"), 1)` toneladas y va de `r signif(d_("CO2 per cápita", "min"), 2)` a `r round(d_("CO2 per cápita", "max"), 1)`; el PIB per cápita va de `r format(round(d_("PIB per cápita", "min"), -1), big.mark = ",")` a `r format(round(d_("PIB per cápita", "max"), -3), big.mark = ",")` dólares PPA.
+El CO~2~ total y el PIB per cápita son muy asimétricos: la media del CO~2~ de 2022 (`r round(d_("CO₂ total", "media"))` Mt) es varias veces su mediana (`r round(d_("CO₂ total"), 1)` Mt) porque unos pocos países grandes concentran las emisiones, así que se describe al país típico con la mediana y se grafican en escala logarítmica. El CO~2~ per cápita tiene mediana de `r round(d_("CO₂ per cápita"), 1)` toneladas y va de `r signif(d_("CO₂ per cápita", "min"), 2)` a `r round(d_("CO₂ per cápita", "max"), 1)`; el PIB per cápita va de `r format(round(d_("PIB per cápita", "min"), -1), big.mark = ",")` a `r format(round(d_("PIB per cápita", "max"), -3), big.mark = ",")` dólares PPA.
 
-Entre 2000 y 2022 el país mediano multiplicó su PIB por `r sprintf("%.1f", exp(d_("Cambio log del PIB")))` y su CO2 por `r sprintf("%.1f", exp(d_("Cambio log del CO2")))`: el CO2 creció, pero menos que la economía. La dispersión del cambio del CO2 (desviación estándar `r round(d_("Cambio log del CO2", "sd"), 2)` en logaritmos) es mayor que la del PIB (`r round(d_("Cambio log del PIB", "sd"), 2)`): los países se parecen más en cuánto crecieron que en qué pasó con sus emisiones. La energía sigue siendo fósil en la mayoría de los países (mediana `r round(d_("Fósiles"))`%). La esperanza de vida mediana es `r round(d_("Esperanza de vida"), 1)` años, con un rango de `r round(d_("Esperanza de vida", "min"), 1)` a `r round(d_("Esperanza de vida", "max"), 1)`, y la mortalidad de menores de 5 años tiene una media (`r round(d_("Mortalidad", "media"))` por mil) mayor que su mediana (`r round(d_("Mortalidad"))`), señal de un grupo de países con mortalidad muy alta.
+Entre 2000 y 2022 el país mediano multiplicó su PIB por `r sprintf("%.1f", exp(d_("Cambio log del PIB")))` y su CO~2~ por `r sprintf("%.1f", exp(d_("Cambio log del CO₂")))`: el CO~2~ creció, pero menos que la economía. La dispersión del cambio del CO~2~ (desviación estándar `r round(d_("Cambio log del CO₂", "sd"), 2)` en logaritmos) es mayor que la del PIB (`r round(d_("Cambio log del PIB", "sd"), 2)`): los países se parecen más en cuánto crecieron que en qué pasó con sus emisiones. La energía sigue siendo fósil en la mayoría de los países (mediana `r round(d_("Fósiles"))`%). La esperanza de vida mediana es `r round(d_("Esperanza de vida"), 1)` años, con un rango de `r round(d_("Esperanza de vida", "min"), 1)` a `r round(d_("Esperanza de vida", "max"), 1)`, y la mortalidad de menores de 5 años tiene una media (`r round(d_("Mortalidad", "media"))` por mil) mayor que su mediana (`r round(d_("Mortalidad"))`), señal de un grupo de países con mortalidad muy alta.
 
-![Distribución de las variables principales entre países](../output/figures/fig1_histogramas.png){width=60%}
+![Distribución de las variables principales entre países. CO~2~ y PIB per cápita en escala log~10~](../output/figures/fig1_histogramas.png){width=91%}
 
 # Métodos
 
@@ -75,36 +76,36 @@ Se usan las herramientas del curso. El **bootstrap** remuestrea con reemplazo (a
 
 $$\hat\beta_i \mid \beta_i \sim N(\beta_i,\ s_i^2), \qquad \beta_i \sim N(\mu,\ \tau^2),$$
 
-donde $\hat\beta_i$ es la elasticidad estimada del país $i$ y $s_i$ su error estándar bootstrap, que se toma como conocido. Se estima con un **muestreador de Gibbs**, que simula por turnos cada $\beta_i$, $\mu$ y $\tau^2$ dado el valor actual de los demás (con distribución a priori plana para $\mu$ y $\tau$), y por máxima verosimilitud, maximizando $\prod_i N(\hat\beta_i;\mu,s_i^2+\tau^2)$. Las **pruebas de permutación** contrastan si una correlación de Spearman podría deberse al azar: se reordena al azar una variable 10 000 veces y el valor $p$ es la fracción de correlaciones permutadas al menos tan grandes, en valor absoluto, como la observada. Las hipótesis se fijaron de antemano; se reportan todas las correlaciones calculadas, sin reglas de aprobado o reprobado.
+donde $\hat\beta_i$ es la elasticidad estimada del país $i$ y $s_i$ su error estándar bootstrap, que se toma como conocido. Se estima con un **muestreador de Gibbs**, que simula por turnos cada $\beta_i$, $\mu$ y $\tau^2$ dado el valor actual de los demás (con distribución a priori plana para $\mu$ y $\tau$), y por máxima verosimilitud, maximizando $\prod_i N(\hat\beta_i;\mu,s_i^2+\tau^2)$. Las **pruebas de permutación** contrastan si una correlación de Spearman podría deberse al azar: se reordena al azar una variable 10 000 veces y el valor $p$ es la fracción de correlaciones permutadas al menos tan grandes, en valor absoluto, como la observada. Se reportan las 12 correlaciones calculadas (6 variables por 2 medidas); son pruebas exploratorias y sus valores $p$ no se ajustaron por multiplicidad.
 
 # Resultados
 
 ## Desacople en niveles
 
 ```{r}
-tibble(Clase = c("Desacople absoluto (el CO2 bajó)", "Desacople relativo (creció menos que el PIB)", "Sin desacople (creció igual o más)", "El PIB no creció"),
+celda <- \(v, x) { k <- n_(v, x); if (length(k) == 0) k <- 0L; sprintf("%d (%.0f%%)", k, 100 * k / tot(v)) }
+tibble(Clase = c("Desacople absoluto (el CO~2~ bajó)", "Desacople relativo (creció menos que el PIB)", "Sin desacople (creció igual o más)", "El PIB no creció"),
        c = c("absoluto", "relativo", "sin desacople", "PIB no crece")) |>
-  mutate(`2000-2022` = map_chr(c, \(x) sprintf("%d (%.0f%%)", n_("base", x), 100 * n_("base", x) / sum(niv$n[niv$variante == "base"]))),
-         `Hasta 2019` = map_chr(c, \(x) sprintf("%d (%.0f%%)", n_("hasta_2019", x), 100 * n_("hasta_2019", x) / sum(niv$n[niv$variante == "hasta_2019"]))),
-         `CO2 de consumo` = map_chr(c, \(x) sprintf("%d (%.0f%%)", n_("consumo", x), 100 * n_("consumo", x) / sum(niv$n[niv$variante == "consumo"])))) |>
-  select(-c) |> knitr::kable(caption = "Países por tipo de desacople, con tres variantes de medición")
+  mutate(`2000-2022` = map_chr(c, \(x) celda("base", x)),
+         `Hasta 2019` = map_chr(c, \(x) celda("hasta_2019", x)),
+         `Territorial, mismos países` = map_chr(c, \(x) celda("base_mismos_consumo", x)),
+         `CO~2~ de consumo` = map_chr(c, \(x) celda("consumo", x))) |>
+  select(-c) |> knitr::kable(caption = "Países por tipo de desacople, con tres variantes de medición. La tercera columna es el CO~2~ territorial en los países que tienen CO~2~ de consumo")
 ```
 
-De 2000 a 2022, **`r n_("base", "absoluto")` de `r sum(niv$n[niv$variante == "base"])` países redujeron su CO2 mientras su PIB crecía**, y `r n_("base", "relativo")` más lo hicieron de forma relativa. El resultado depende de cómo se mida. Si el periodo termina en 2019, antes de la pandemia, los casos de desacople absoluto bajan a `r n_("hasta_2019", "absoluto")`, porque parte del desacople hasta 2022 refleja la caída del CO2 en 2020. Con el CO2 de consumo, que incluye el emitido al producir lo que el país importa, bajan a `r n_("consumo", "absoluto")` de `r sum(niv$n[niv$variante == "consumo"])` países con dato: parte de la reducción territorial es CO2 trasladado a otros países. México aparece con desacople relativo.
+De 2000 a 2022, **`r n_("base", "absoluto")` de `r tot("base")` países redujeron su CO~2~ mientras su PIB crecía**, y `r n_("base", "relativo")` más lo hicieron de forma relativa. El conteo depende de cómo se mida. Si el periodo termina en 2019, los casos de desacople absoluto son `r n_("hasta_2019", "absoluto")`: el resultado depende del año final, y aquí no se separa la tendencia de la caída de 2020 y su recuperación incompleta. El CO~2~ de consumo, que incluye el emitido al producir lo que el país importa, solo existe para `r tot("consumo")` países; en esos mismos países el desacople absoluto pasa de `r n_("base_mismos_consumo", "absoluto")` con CO~2~ territorial a `r n_("consumo", "absoluto")` con CO~2~ de consumo. Esto es compatible con que parte de la reducción territorial se traslade a otros países por el comercio, pero no lo prueba. México aparece con desacople relativo.
 
-![Cambio acumulado del CO2 contra el del PIB, 2000-2022. Bajo el eje horizontal el CO2 bajó; bajo la línea punteada creció menos que el PIB](../output/figures/fig2_desacople.png){width=44%}
+![Cambio acumulado del CO~2~ contra el del PIB, 2000-2022. Bajo el eje horizontal el CO~2~ bajó; bajo la línea punteada creció menos que el PIB](../output/figures/fig2_desacople.png){width=61%}
 
-## Elasticidad CO2-PIB con bootstrap
+## Elasticidad CO~2~-PIB con bootstrap
 
 ```{r}
 agr |> transmute(Caso = caso, Estadístico = recode(estadistico, agrupada = "Elasticidad agrupada", mediana = "Mediana de los países"),
                  Estimado = round(estimado, 2), `Error est. bootstrap` = round(ee, 3), `IC 95%` = sprintf("[%.2f, %.2f]", ic_inf, ic_sup)) |>
-  knitr::kable(caption = "Elasticidad CO2-PIB: bootstrap de 2 000 remuestras de países")
+  knitr::kable(caption = "Elasticidad CO~2~-PIB: bootstrap de 2 000 remuestras de países")
 ```
 
-Cuando el PIB de un país crece 1% en un año, su CO2 crece en promedio `r sprintf("%.2f", agr$estimado[1])`% ese año (intervalo bootstrap `r sprintf("%.2f a %.2f", agr$ic_inf[1], agr$ic_sup[1])`); la mediana de los países es `r sprintf("%.2f", agr$estimado[2])`. **Sin 2020**, año en que la pandemia hizo caer a la vez PIB y CO2, la elasticidad agrupada baja a `r sprintf("%.2f", agr$estimado[3])` y la mediana a `r sprintf("%.2f", agr$estimado[4])`: parte de la elasticidad promedio viene de ese año extraordinario, aunque los intervalos se traslapan.
-
-![Distribución bootstrap de la elasticidad agrupada, con y sin 2020](../output/figures/fig3_bootstrap.png){width=50%}
+Cuando el PIB de un país crece 1% en un año, su CO~2~ crece en promedio `r sprintf("%.2f", agr$estimado[1])`% ese año (intervalo bootstrap `r sprintf("%.2f a %.2f", agr$ic_inf[1], agr$ic_sup[1])`); la mediana de los países es `r sprintf("%.2f", agr$estimado[2])`. **Sin 2020**, año en que la pandemia hizo caer a la vez PIB y CO~2~, la elasticidad agrupada baja a `r sprintf("%.2f", agr$estimado[3])` y la mediana a `r sprintf("%.2f", agr$estimado[4])`: parte de la elasticidad promedio viene de ese año extraordinario, aunque los intervalos se traslapan (Figura 3).
 
 Cada elasticidad por país se estima con solo 22 años y su intervalo es ancho: por ejemplo, México tiene `r sprintf("%.2f", seis$beta[seis$iso3c == "MEX" & seis$caso == "todos"])` con intervalo bootstrap `r sprintf("[%.2f, %.2f]", seis$ic_inf[seis$iso3c == "MEX" & seis$caso == "todos"], seis$ic_sup[seis$iso3c == "MEX" & seis$caso == "todos"])`. De los `r nrow(ep[ep$caso == "todos", ])` países, `r sum(ep$beta[ep$caso == "todos"] < 1)` tienen una elasticidad estimada menor que 1. La tabla de seis países está en `output/tables/elasticidad_seis_paises.csv`.
 
@@ -119,13 +120,17 @@ mv |> transmute(Parámetro = parametro, `Máx. verosimilitud` = round(max_verosi
 
 La elasticidad media es de `r sprintf("%.2f", mv$media_posterior[1])` y la variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`) es grande: aproximadamente dos tercios de los países tendrían elasticidades entre `r sprintf("%.1f", mv$media_posterior[1] - mv$media_posterior[2])` y `r sprintf("%.1f", mv$media_posterior[1] + mv$media_posterior[2])`. Se corrieron cuatro cadenas con inicios dispersos; el $\hat R$ de Gelman-Rubin es `r sprintf("%.3f", rh$rhat[1])` para $\mu$ y `r sprintf("%.3f", rh$rhat[2])` para $\tau$, y las trazas se mezclan (Apéndice A). Cada país recorre una fracción $s_i^2/(s_i^2+\tau^2)$ de la distancia a la media; la mediana es `r round(median(gp$contraccion), 2)`. Con probabilidad posterior mayor a 0.9, `r sum(gp$p_menor_1 > 0.9)` países tienen elasticidad menor a 1 y `r sum(gp$p_menor_1 < 0.1)` mayor a 1; el resto queda incierto.
 
-![Contracción: elasticidad directa contra media posterior. Los países con mayor error estándar se mueven más hacia la media](../output/figures/fig4_contraccion.png){width=48%}
+::: {layout-ncol=2}
+![Distribución bootstrap de la elasticidad agrupada, con y sin 2020](../output/figures/fig3_bootstrap.png)
 
-La elasticidad no es lo mismo que el desacople en niveles: mide cómo se mueve el CO2 con el ciclo económico de un año a otro, no si bajó en 22 años. Estados Unidos redujo su CO2 y aun así tiene una elasticidad anual mayor a 1.
+![Contracción: elasticidad directa contra media posterior. Los países con mayor error estándar se mueven más hacia la media](../output/figures/fig4_contraccion.png)
+:::
+
+La elasticidad no es lo mismo que el desacople en niveles: mide cómo se mueve el CO~2~ con el ciclo económico de un año a otro, no si bajó en 22 años. Estados Unidos redujo su CO~2~ y aun así tiene una elasticidad anual mayor a 1.
 
 ## Relaciones con ingreso, educación, mezcla fósil y bienestar
 
-Se calculó la correlación de Spearman (por rangos, menos sensible a valores extremos) entre cada variable y dos medidas de desacople: la elasticidad (media posterior) y el **cambio en la intensidad de carbono** (cambio log del CO2 menos cambio log del PIB; más negativo, más desacople).
+Se calculó la correlación de Spearman (por rangos, menos sensible a valores extremos) entre cada variable y dos medidas de desacople: la elasticidad (media posterior) y el **cambio en la intensidad de carbono** (cambio log del CO~2~ menos cambio log del PIB; más negativo, más desacople).
 
 ```{r}
 rel |> transmute(Variable = x_lab, Medida = ifelse(y == "beta_post", "Elasticidad", "Cambio en intensidad de carbono"), n, Spearman = round(rho, 2), `p (permutación)` = pp(p_perm),
@@ -133,19 +138,19 @@ rel |> transmute(Variable = x_lab, Medida = ifelse(y == "beta_post", "Elasticida
   knitr::kable(caption = "Correlaciones de Spearman con prueba de permutación e intervalo bootstrap")
 ```
 
-![Elasticidad y cambio en la intensidad de carbono contra ingreso y educación, con ajuste local (loess)](../output/figures/fig5_relaciones.png){width=46%}
+![Elasticidad y cambio en la intensidad de carbono contra ingreso y educación, con ajuste local (loess, sin banda de incertidumbre; la prueba es la de Spearman)](../output/figures/fig5_relaciones.png){width=66%}
 
-Hay dos resultados distintos. **La elasticidad casi no se relaciona** con el ingreso ($\rho=$ `r sprintf("%.2f", r_("log_pib_pc_ppa"))`), la esperanza de vida (`r sprintf("%.2f", r_("esperanza_vida"))`), el IDH (`r sprintf("%.2f", r_("idh"))`) ni la escalera de Cantril (`r sprintf("%.2f", r_("cantril"))`): sus intervalos bootstrap incluyen el cero. La educación tiene una asociación positiva débil (`r sprintf("%.2f", r_("capital_humano"))`, $p$ `r pp(r_("capital_humano", s = "p_perm"))`, intervalo `r sprintf("[%.2f, %.2f]", r_("capital_humano", s = "ic_inf"), r_("capital_humano", s = "ic_sup"))`), contraria a lo esperado. La proporción de fósiles se asocia con la elasticidad ($\rho=$ `r sprintf("%.2f", r_("fosil_pct"))`, $p$ `r pp(r_("fosil_pct", s = "p_perm"))`) pero con signo contrario al esperado: más energía fósil va con una elasticidad *menor*. Una posible explicación es que los países con mucha energía fósil son exportadores de materias primas cuyo PIB se mueve con los precios y no con el uso de energía; esto no se probó aquí.
+Hay dos resultados distintos. **La elasticidad casi no se relaciona** con el ingreso ($\rho=$ `r sprintf("%.2f", r_("log_pib_pc_ppa"))`), la esperanza de vida (`r sprintf("%.2f", r_("esperanza_vida"))`), el IDH (`r sprintf("%.2f", r_("idh"))`) ni la escalera de Cantril (`r sprintf("%.2f", r_("cantril"))`): sus intervalos bootstrap incluyen el cero. Con la educación $\rho=$ `r sprintf("%.2f", r_("capital_humano"))` ($p$ `r pp(r_("capital_humano", s = "p_perm"))`); con 12 pruebas exploratorias, un valor así puede deberse al azar y no se toma como evidencia. La proporción de fósiles se asocia con la elasticidad ($\rho=$ `r sprintf("%.2f", r_("fosil_pct"))`, $p$ `r pp(r_("fosil_pct", s = "p_perm"))`) pero con signo contrario al esperado: más energía fósil va con una elasticidad *menor*. Una posible explicación es que los países con mucha energía fósil son exportadores de materias primas cuyo PIB se mueve con los precios y no con el uso de energía; esto no se probó aquí.
 
 En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con el nivel de desarrollo: los países con más ingreso (`r sprintf("%.2f", r_("log_pib_pc_ppa", "dlog_intensidad"))`), educación (`r sprintf("%.2f", r_("capital_humano", "dlog_intensidad"))`), esperanza de vida (`r sprintf("%.2f", r_("esperanza_vida", "dlog_intensidad"))`), IDH (`r sprintf("%.2f", r_("idh", "dlog_intensidad"))`) y satisfacción con la vida (`r sprintf("%.2f", r_("cantril", "dlog_intensidad"))`) redujeron más su intensidad de carbono, con intervalos lejos del cero y $p$ de permutación menor que 0.001. La mezcla fósil no se asocia con el cambio en la intensidad ($\rho=$ `r sprintf("%.2f", r_("fosil_pct", "dlog_intensidad"))`). Ingreso, educación y bienestar están muy correlacionados entre sí, así que sus asociaciones no son independientes.
 
 # Conclusiones y reflexiones
 
-1. Entre 2000 y 2022, `r n_("base", "absoluto")` de `r sum(niv$n[niv$variante == "base"])` países redujeron su CO2 con PIB creciente, y `r n_("base", "relativo")` lo hicieron de forma relativa. El desacople absoluto es menos común con CO2 de consumo (`r n_("consumo", "absoluto")` de `r sum(niv$n[niv$variante == "consumo"])`) y si se excluye la pandemia (`r n_("hasta_2019", "absoluto")`).
-2. En un año típico, 1% más de PIB va con `r sprintf("%.2f", agr$estimado[3])` a `r sprintf("%.2f", agr$estimado[1])`% más de CO2 (sin y con 2020), con mucha variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`). El modelo bayesiano y la máxima verosimilitud coinciden.
-3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual, en cambio, casi no cambia con el ingreso, la salud ni el bienestar; solo tiene asociaciones débiles con la educación (positiva) y con la proporción de fósiles (negativa). El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
+1. Entre 2000 y 2022, `r n_("base", "absoluto")` de `r tot("base")` países redujeron su CO~2~ con PIB creciente, y `r n_("base", "relativo")` lo hicieron de forma relativa. El desacople absoluto es menos común con CO~2~ de consumo (`r n_("consumo", "absoluto")` de `r tot("consumo")`, contra `r n_("base_mismos_consumo", "absoluto")` con CO~2~ territorial en los mismos países) y si el periodo termina en 2019 (`r n_("hasta_2019", "absoluto")`).
+2. En un año típico, 1% más de PIB va con `r sprintf("%.2f", agr$estimado[3])` a `r sprintf("%.2f", agr$estimado[1])`% más de CO~2~ (sin y con 2020), con mucha variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`). El modelo bayesiano y la máxima verosimilitud coinciden.
+3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual, en cambio, casi no cambia con el ingreso, la educación, la salud ni el bienestar; solo se asocia con la proporción de fósiles, con signo contrario al esperado. El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
 
-**Limitaciones.** Son asociaciones entre países, no efectos causales: los países ricos pueden haber trasladado producción contaminante a otros países, como sugiere el CO2 de consumo. Cada elasticidad usa 22 observaciones, y el modelo de dos niveles toma el error estándar bootstrap como conocido y supone una normal común. El desacople depende de las fechas y de si el CO2 se mide por producción o por consumo. La escalera de Cantril es un promedio de 2015-24, y un país sin dato de una variable queda fuera de esa correlación.
+**Limitaciones.** Son asociaciones entre países, no efectos causales: los países ricos pueden haber trasladado producción contaminante a otros países, lo que el CO~2~ de consumo permite sospechar pero no probar. Cada elasticidad usa 22 observaciones; el bootstrap remuestrea años como si fueran independientes, la elasticidad agrupada no separa la variación dentro de cada país de la variación entre países, y el modelo de dos niveles toma el error estándar bootstrap como conocido y supone una normal común. Las 12 correlaciones son exploratorias y no se ajustaron por multiplicidad. El desacople depende de las fechas y de si el CO~2~ se mide por producción o por consumo. La escalera de Cantril es un promedio de 2015-24, y un país sin dato de una variable queda fuera de esa correlación.
 
 # Declaración de uso de herramientas de IA {.unnumbered}
 

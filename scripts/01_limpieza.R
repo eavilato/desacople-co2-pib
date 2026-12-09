@@ -16,10 +16,17 @@ co2 <- leer("owid-co2-data.csv") |>
             pib = gdp, co2 = co2, co2_consumo = consumption_co2)
 
 # 2. Proporción de fósiles en la energía primaria (EIA) --------------------------------
+# En la EIA, "renewables and other" incluye el comercio neto de electricidad, que es negativo
+# en los exportadores netos (Polonia 2010: los fósiles suman 4.18 quad Btu y el total 4.08).
+# Con el total de la EIA como denominador, 193 países-año daban más de 100 %. El denominador
+# es la suma de fósiles, nuclear y la parte positiva de "renovables y otros"; el resultado
+# queda entre 0 y 100 (pmin solo absorbe el redondeo en países con energía 100 % fósil).
 eia <- leer("eia-intl-energia.csv") |>
   filter(between(year, 2000, 2022)) |>
-  transmute(iso3c = iso_code, year,
-            fosil_pct = pct_seguro(carbon_qbtu + gas_qbtu + petroleo_qbtu, energia_total_qbtu))
+  mutate(fosil = carbon_qbtu + gas_qbtu + petroleo_qbtu,
+         primaria = fosil + nuclear_qbtu + pmax(renovables_qbtu, 0)) |>
+  transmute(iso3c = iso_code, year, fosil_pct = pmin(100, pct_seguro(fosil, primaria)))
+stopifnot(all(is.na(eia$fosil_pct) | between(eia$fosil_pct, 0, 100)))
 
 # 3. Ingreso, educación, salud y bienestar ------------------------------------------------
 ingreso <- leer("wb-pib-pc-ppa.csv")
@@ -38,9 +45,11 @@ cantril <- leer("owid-cantril-ladder.csv") |>
 # Una crisis real (Haití 2010, Somalia 2011) da un salto aislado; una serie con 3 o más saltos
 # se considera corrupta y se descartan, para ese país, la esperanza de vida, la mortalidad de
 # menores de 5 años (con los mismos saltos) y el IDH (que se calcula con la esperanza de vida).
-# Con los datos del 28 nov 2026 solo cae República Centroafricana (CAF).
+# La regla se aplica desde 2000, el periodo del análisis: desde 1990 también marcaba guerras y
+# hambrunas reales (Bosnia 1992-93, Somalia 1991-92). Con los datos del 28 nov 2026 solo cae
+# República Centroafricana (CAF); Haití, Somalia y Sudán del Sur tienen un salto aislado.
 saltos <- salud |>
-  filter(!is.na(esperanza_vida), year >= 1990) |> arrange(iso3c, year) |> group_by(iso3c) |>
+  filter(!is.na(esperanza_vida), year >= 2000) |> arrange(iso3c, year) |> group_by(iso3c) |>
   mutate(vecinos = map_dbl(year, \(y) median(esperanza_vida[abs(year - y) <= 2 & year != y])),
          salto = abs(esperanza_vida - vecinos) > 10) |>
   summarise(n_saltos = sum(salto, na.rm = TRUE), .groups = "drop")

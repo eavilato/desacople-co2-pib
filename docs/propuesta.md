@@ -1,5 +1,5 @@
 ---
-title: "Propuesta de proyecto: ¿se desacopla el CO2 del crecimiento económico?"
+title: "Propuesta de proyecto: ¿se desacopla el CO₂ del crecimiento económico?"
 author: "Enrique Avila Torres"
 lang: es
 ---
@@ -8,21 +8,21 @@ lang: es
 
 ## Motivación
 
-Bajo el Acuerdo de París los países se comprometen a reducir emisiones mientras buscan crecer. La idea de crecimiento verde supone que la economía puede *desacoplarse* de las emisiones. Para México, con metas de reducción y necesidad de crecer, importa saber cuánto CO2 adicional implica crecer y qué países ya lograron separar ambas variables. El proyecto analiza relaciones entre ingreso, educación, salud y bienestar, como pide el profesor, con el CO2 como medida ambiental.
+Bajo el Acuerdo de París los países se comprometen a reducir emisiones mientras buscan crecer. La idea de crecimiento verde supone que la economía puede *desacoplarse* de las emisiones. Para México, con metas de reducción y necesidad de crecer, importa saber cuánto CO₂ adicional implica crecer y qué países ya lograron separar ambas variables. El proyecto analiza relaciones entre ingreso, educación, salud y bienestar, como pide el profesor, con el CO₂ como medida ambiental.
 
 ## Alcance y preguntas
 
 Panel de países, 2000 a 2022 (unos 160 con datos completos):
 
-1. ¿En cuántos países el CO2 bajó mientras el PIB crecía (desacople absoluto) o creció menos que el PIB (relativo)?
-2. ¿Cuánto crece el CO2 cuando el PIB crece 1%? (elasticidad por país).
+1. ¿En cuántos países el CO₂ bajó mientras el PIB crecía (desacople absoluto) o creció menos que el PIB (relativo)?
+2. ¿Cuánto crece el CO₂ cuando el PIB crece 1%? (elasticidad por país).
 3. ¿Se relaciona el desacople con el ingreso, la educación, la mezcla de energía fósil y el bienestar?
 
-**Hipótesis fijadas antes de ver los resultados:** los países con más ingreso, educación y bienestar se desacoplan más; más energía fósil implica menos desacople.
+**Signos esperados:** los países con más ingreso, educación y bienestar se desacoplan más; más energía fósil implica menos desacople. Las pruebas se tratan como exploratorias (ver `docs/hipotesis.md`).
 
 ## Datos
 
-CO2 territorial, PIB (Maddison) y población: Global Carbon Budget vía Our World in Data. Mezcla de energía: U.S. Energy Information Administration. PIB per cápita PPA y salud: Banco Mundial. Educación: Penn World Table 11.0. IDH: PNUD. Satisfacción con la vida: World Happiness Report. Detalle en `docs/fuentes-datos.md`.
+CO₂ territorial, PIB (Maddison) y población: Global Carbon Budget vía Our World in Data. Mezcla de energía: U.S. Energy Information Administration. PIB per cápita PPA y salud: Banco Mundial. Educación: Penn World Table 11.0. IDH: PNUD. Satisfacción con la vida: World Happiness Report. Detalle en `docs/fuentes-datos.md`.
 
 ## Metodología (temario del curso)
 
@@ -33,7 +33,7 @@ CO2 territorial, PIB (Maddison) y población: Global Carbon Budget vía Our Worl
 
 ## Actividades y resultados esperados
 
-Limpieza de datos y tabla de variables; desacople en niveles con sensibilidad a la fecha final y al CO2 de consumo; elasticidades con intervalos; modelo bayesiano; relaciones entre variables. Entregables: informe de 4 a 6 páginas con 3 a 5 figuras y código R en apéndice, y una presentación de 20 minutos.
+Limpieza de datos y tabla de variables; desacople en niveles con sensibilidad a la fecha final y al CO₂ de consumo; elasticidades con intervalos; modelo bayesiano; relaciones entre variables. Entregables: informe de 4 a 6 páginas con 3 a 5 figuras y código R en apéndice, y una presentación de 20 minutos.
 
 ## Cronograma
 

@@ -7,11 +7,13 @@ suppressPackageStartupMessages(library(tidyverse))
 dir.create("output/figures", showWarnings = FALSE, recursive = TRUE)
 panel <- readRDS("data/processed/panel.rds")
 paises <- read_csv("output/tables/paises.csv", show_col_types = FALSE)
-tema <- theme_minimal(base_size = 12)
+# Las figuras se guardan al tamaño en que se imprimen en el informe (pulgadas), con letra de
+# 9 pt, para que el texto se lea igual que el cuerpo. CO2 se escribe con subíndice (plotmath).
+tema <- theme_minimal(base_size = 9)
 
 # 1. Tabla de variables con medidas descriptivas ---------------------------------------
-vars <- c(co2_2022 = "CO2 total 2022 (Mt)",
-          co2_pc_2022 = "CO2 per cápita 2022 (t)",
+vars <- c(co2_2022 = "CO₂ total 2022 (Mt)",
+          co2_pc_2022 = "CO₂ per cápita 2022 (t)",
           pib_pc_ppa = "PIB per cápita PPA (USD 2021, prom. 2000-22)",
           capital_humano = "Capital humano, PWT (índice 1-4, prom. 2000-22)",
           fosil_pct = "Fósiles en la energía primaria (%, prom. 2000-22)",
@@ -20,7 +22,7 @@ vars <- c(co2_2022 = "CO2 total 2022 (Mt)",
           idh = "IDH (0-1, 2020-22)",
           cantril = "Escalera de Cantril (0-10, 2015-24)",
           dlog_pib = "Cambio log del PIB, 2000-22",
-          dlog_co2 = "Cambio log del CO2, 2000-22")
+          dlog_co2 = "Cambio log del CO₂, 2000-22")
 desc <- paises |> select(all_of(names(vars))) |>
   pivot_longer(everything(), names_to = "v") |> group_by(v) |>
   summarise(n = sum(is.finite(value)), media = mean(value, na.rm = TRUE),
@@ -31,23 +33,25 @@ desc <- paises |> select(all_of(names(vars))) |>
 write_csv(desc, "output/tables/descriptivas.csv")
 print(desc, width = 200)
 
-# Figura 1: histogramas (CO2 y PIB per cápita en escala logarítmica por su asimetría)
-h <- paises |>
-  transmute(`CO2 per cápita 2022 (t, escala log)` = co2_pc_2022,
-            `PIB per cápita PPA (USD, escala log)` = pib_pc_ppa,
-            `Capital humano (PWT)` = capital_humano,
-            `Fósiles en la energía (%)` = fosil_pct,
-            `Esperanza de vida 2020-22 (años)` = esperanza_vida,
-            `Escalera de Cantril (0-10)` = cantril) |>
+# Figura 1: histogramas (CO2 y PIB per cápita en escala logarítmica por su asimetría).
+# Las etiquetas de los paneles son expresiones plotmath y el orden de los paneles es fijo.
+paneles <- c(co2_pc_2022 = 'CO[2]~"per cápita 2022 (t, log"[10]*")"',
+             pib_pc_ppa = '"PIB per cápita PPA (USD, log"[10]*")"',
+             capital_humano = '"Capital humano (PWT)"',
+             fosil_pct = '"Fósiles en la energía (%)"',
+             esperanza_vida = '"Esperanza de vida 2020-22 (años)"',
+             cantril = '"Escalera de Cantril (0-10)"')
+h <- paises |> select(all_of(names(paneles))) |>
   pivot_longer(everything()) |> filter(is.finite(value)) |>
-  mutate(value = ifelse(grepl("escala log", name), log10(value), value))
+  mutate(value = ifelse(name %in% c("co2_pc_2022", "pib_pc_ppa"), log10(value), value),
+         name = factor(paneles[name], levels = paneles))
 p <- ggplot(h, aes(value)) +
   geom_histogram(bins = 25, fill = "grey55", color = "white") +
-  facet_wrap(~name, scales = "free", ncol = 3) +
-  labs(x = "Valor (en las dos primeras, log10)", y = "Número de países") + tema
-ggsave("output/figures/fig1_histogramas.png", p, width = 9, height = 5, dpi = 200)
+  facet_wrap(~name, scales = "free", ncol = 3, labeller = label_parsed) +
+  labs(x = NULL, y = "Número de países") + tema
+ggsave("output/figures/fig1_histogramas.png", p, width = 6.3, height = 3.1, dpi = 300)
 
-# 2. Desacople en niveles: base y dos variantes de sensibilidad -----------------------------
+# 2. Desacople en niveles: base y tres variantes de sensibilidad ----------------------------
 clasificar <- function(dlog_co2, dlog_pib) {
   case_when(dlog_pib <= 0 ~ "PIB no crece", dlog_co2 < 0 ~ "absoluto",
             dlog_co2 < dlog_pib ~ "relativo", TRUE ~ "sin desacople")
@@ -62,22 +66,36 @@ niveles <- function(variable, fin, nombre) {
 niv <- bind_rows(niveles("co2", 2022, "base"),
                  niveles("co2", 2019, "hasta_2019"),
                  niveles("co2_consumo", 2022, "consumo"))
+# Para comparar territorial y consumo con los mismos países: territorial en la submuestra
+# con CO2 de consumo.
+con_consumo <- niv$iso3c[niv$variante == "consumo"]
+niv <- bind_rows(niv, niveles("co2", 2022, "base_mismos_consumo") |> filter(iso3c %in% con_consumo))
 resumen <- niv |> count(variante, clase) |> group_by(variante) |>
   mutate(total = sum(n), pct = 100 * n / total) |> ungroup()
 write_csv(resumen, "output/tables/desacople_niveles.csv")
 print(resumen)
 
 # Figura 2: cambio acumulado del CO2 contra el del PIB
+orden <- c("absoluto", "relativo", "sin desacople", "PIB no crece")
 dest <- c("USA", "CHN", "IND", "MEX", "DEU", "BRA", "GBR", "IDN", "JPN")
-p <- ggplot(paises, aes(dlog_pib, dlog_co2, color = clase)) +
+etiquetas <- if (requireNamespace("ggrepel", quietly = TRUE)) {
+  ggrepel::geom_text_repel(data = filter(paises, iso3c %in% dest), aes(label = iso3c),
+                           color = "black", size = 2.6, min.segment.length = 0,
+                           segment.color = "grey40", segment.size = .25, seed = 1)
+} else {
+  geom_text(data = filter(paises, iso3c %in% dest), aes(label = iso3c),
+            color = "black", size = 2.6, vjust = -.7, check_overlap = TRUE)
+}
+p <- ggplot(mutate(paises, clase = factor(clase, levels = orden)), aes(dlog_pib, dlog_co2)) +
   geom_abline(slope = 1, intercept = 0, linetype = 2, color = "grey50") +
   geom_hline(yintercept = 0, color = "grey70") +
-  geom_point(alpha = .75, size = 2) +
-  geom_text(data = filter(paises, iso3c %in% dest), aes(label = iso3c),
-            vjust = -.8, size = 3.2, show.legend = FALSE) +
+  geom_point(aes(color = clase), alpha = .75, size = 1.3) +
+  etiquetas +
   scale_color_manual(values = c(absoluto = "#1b7837", relativo = "#7fbf7b",
-                                `sin desacople` = "#d6604d", `PIB no crece` = "grey50")) +
-  labs(x = "Cambio acumulado del PIB, 2000-2022 (diferencia de logaritmos)",
-       y = "Cambio acumulado del CO2 (diferencia de logaritmos)", color = "Desacople") +
-  tema + theme(legend.position = "bottom")
-ggsave("output/figures/fig2_desacople.png", p, width = 7.5, height = 5.5, dpi = 200)
+                                `sin desacople` = "#d6604d", `PIB no crece` = "grey50"),
+                     breaks = orden) +
+  labs(x = "Cambio log del PIB, 2000-2022",
+       y = expression("Cambio log del " * CO[2] * ", 2000-2022"), color = NULL) +
+  tema + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0)) +
+  guides(color = guide_legend(nrow = 1, override.aes = list(size = 2)))
+ggsave("output/figures/fig2_desacople.png", p, width = 4.2, height = 3.1, dpi = 300)

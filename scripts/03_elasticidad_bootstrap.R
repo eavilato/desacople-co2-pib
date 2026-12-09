@@ -10,7 +10,7 @@ dir.create("output/figures", showWarnings = FALSE, recursive = TRUE)
 B <- 2000
 panel <- readRDS("data/processed/panel.rds") |>
   filter(between(year, 2001, 2022), is.finite(crec_co2), is.finite(crec_pib))
-tema <- theme_minimal(base_size = 12)
+tema <- theme_minimal(base_size = 9)   # figura al tamaño impreso
 
 # 1. Elasticidad de cada país y su error estándar bootstrap (remuestreo de años) -----------
 por_pais <- function(d) {
@@ -56,7 +56,7 @@ p <- ggplot(bh, aes(agrupada, fill = caso)) +
   scale_color_manual(values = c("grey20", "firebrick4")) +
   labs(x = "Elasticidad agrupada (réplicas bootstrap de países)", y = "Frecuencia", fill = NULL) +
   tema + theme(legend.position = "bottom")
-ggsave("output/figures/fig3_bootstrap.png", p, width = 7, height = 4.2, dpi = 200)
+ggsave("output/figures/fig3_bootstrap.png", p, width = 3.4, height = 2.4, dpi = 300)
 
 # 3. Seis países: elasticidad con intervalo bootstrap (todos los años y sin 2020) ----------
 sel <- c("MEX", "USA", "CHN", "IND", "DEU", "BRA")

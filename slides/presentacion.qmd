@@ -1,5 +1,5 @@
 ---
-title: "¿Se desacopla el CO2 del crecimiento económico?"
+title: "¿Se desacopla el CO~2~ del crecimiento económico?"
 subtitle: "Panel de países, 2000 a 2022"
 author: "Enrique Avila Torres"
 date: 2026-12-10
@@ -27,13 +27,13 @@ r_ <- \(x, y, s = "rho") rel[[s]][rel$x == x & rel$y == y]
 ## Pregunta
 
 - Los países buscan crecer y reducir emisiones (Acuerdo de París, el caso de México)
-- ¿En cuántos países el CO2 **bajó** mientras el PIB crecía?
-- ¿Cuánto sube el CO2 por cada 1% de crecimiento? (elasticidad)
+- ¿En cuántos países el CO~2~ **bajó** mientras el PIB crecía?
+- ¿Cuánto sube el CO~2~ por cada 1% de crecimiento? (elasticidad)
 - ¿Se relaciona con ingreso, educación, mezcla fósil y bienestar?
 
 ## Datos
 
-- Países con CO2 y PIB completos, 2000 a 2022 (Global Carbon Budget, Maddison)
+- Países con CO~2~ y PIB completos, 2000 a 2022 (Global Carbon Budget, Maddison)
 - Educación: capital humano (Penn World Table)
 - Salud: esperanza de vida, mortalidad, IDH; bienestar: escalera de Cantril
 - Mezcla de energía: EIA
@@ -47,7 +47,8 @@ r_ <- \(x, y, s = "rho") rel[[s]][rel$x == x & rel$y == y]
 ![](../output/figures/fig2_desacople.png){fig-align="center" width="65%"}
 
 - Absoluto: **`r n_("base", "absoluto")` de `r tot("base")`**; relativo: `r n_("base", "relativo")`
-- Hasta 2019: `r n_("hasta_2019", "absoluto")`. Con CO2 de consumo: `r n_("consumo", "absoluto")` de `r tot("consumo")`
+- Si el periodo termina en 2019: `r n_("hasta_2019", "absoluto")`
+- En los `r tot("consumo")` países con CO~2~ de consumo: `r n_("base_mismos_consumo", "absoluto")` territorial contra `r n_("consumo", "absoluto")` de consumo (compatible con traslado por comercio, no probado)
 
 ## Elasticidad con bootstrap
 
@@ -69,11 +70,12 @@ Gibbs: $\mu=$ `r sprintf("%.2f", mv$media_posterior[1])`, $\tau=$ `r sprintf("%.
 ![](../output/figures/fig5_relaciones.png){fig-align="center" width="62%"}
 
 - Elasticidad con ingreso: $\rho=$ `r sprintf("%.2f", r_("log_pib_pc_ppa", "beta_post"))`; con cambio en intensidad: `r sprintf("%.2f", r_("log_pib_pc_ppa", "dlog_intensidad"))`
-- Educación: `r sprintf("%.2f", r_("capital_humano", "beta_post"))` y `r sprintf("%.2f", r_("capital_humano", "dlog_intensidad"))` (permutación)
+- Intensidad con educación: `r sprintf("%.2f", r_("capital_humano", "dlog_intensidad"))`; con la elasticidad, nada claro
+- 12 pruebas exploratorias, sin ajuste por multiplicidad
 
 ## Conclusiones
 
-- El desacople absoluto existe, pero es menos común con CO2 de consumo y sin pandemia
-- 1% más de PIB va con menos de 1% más de CO2, con mucha variación entre países
+- El desacople absoluto existe, pero es menos común con CO~2~ de consumo y si el periodo termina en 2019
+- 1% más de PIB va con menos de 1% más de CO~2~, con mucha variación entre países
 - Más ingreso, educación y bienestar van con más desacople de largo plazo
 - Asociaciones entre países, no causalidad
