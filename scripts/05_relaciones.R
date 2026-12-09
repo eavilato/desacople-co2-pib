@@ -35,6 +35,6 @@ p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = 1.5, na.rm = TRUE) 
   geom_smooth(method = "loess", se = FALSE, color = "firebrick", linewidth = .9,
               formula = y ~ x, na.rm = TRUE) +
   facet_grid(y ~ x, scales = "free", switch = "both") +
-  labs(x = NULL, y = NULL) + theme_minimal(base_size = 12) +
+  labs(x = NULL, y = NULL) + theme_minimal(base_size = 15) +
   theme(strip.placement = "outside", strip.text = element_text(face = "bold"))
 ggsave("output/figures/fig5_relaciones.png", p, width = 8, height = 6, dpi = 200)
