@@ -5,7 +5,8 @@
 # estas correlaciones: las 12 pruebas (6 variables x 2 medidas) son exploratorias y sus
 # valores p no se ajustan por multiplicidad.
 # Entrada: output/tables/paises.csv, gibbs_paises.csv.
-# Salida: output/tables/relaciones.csv, output/figures/fig5_relaciones.png
+# Salida: output/tables/relaciones.csv, output/figures/fig5_relaciones.png,
+#         output/tables/correlaciones_desarrollo.csv
 
 suppressPackageStartupMessages(library(tidyverse))
 source("R/funciones.R")
@@ -44,3 +45,15 @@ p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = .9, na.rm = TRUE) +
   theme(strip.placement = "outside", strip.text = element_text(face = "bold"),
         axis.text = element_text(size = 8))
 ggsave("output/figures/fig5_relaciones.png", p, width = 4.4, height = 2.8, dpi = 300)
+
+# Correlaciones entre las variables de desarrollo (ingreso, educación, salud y bienestar),
+# que pide la descripción del proyecto. Se calculan al final para no cambiar la secuencia
+# aleatoria de las 12 pruebas anteriores. Spearman con todos los países que tienen el par.
+v_des <- c(log_pib_pc_ppa = "Ingreso (log PIB pc PPA)", capital_humano = "Educación (capital humano)",
+           esperanza_vida = "Esperanza de vida", mortalidad_5 = "Mortalidad de menores de 5",
+           cantril = "Escalera de Cantril")
+des <- combn(names(v_des), 2, simplify = FALSE) |>
+  map(\(v) tibble(x = v[1], y = v[2], cor_permutacion(paises[[v[1]]], paises[[v[2]]]))) |>
+  list_rbind() |> mutate(x_lab = v_des[x], y_lab = v_des[y])
+write_csv(des, "output/tables/correlaciones_desarrollo.csv")
+print(des |> select(x_lab, y_lab, n, rho, p_perm, ic_inf, ic_sup), width = 200)
