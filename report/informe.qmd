@@ -156,10 +156,6 @@ En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con e
 
 **Limitaciones.** Son asociaciones entre países, no efectos causales. El bootstrap remuestrea los 22 años de cada país como si fueran independientes; la elasticidad agrupada mezcla variación dentro y entre países; el modelo de dos niveles toma el error estándar como conocido. Las 12 correlaciones son exploratorias, sin ajuste por multiplicidad. El desacople depende del año final y de si el CO~2~ se mide por producción o por consumo.
 
-# Declaración de uso de herramientas de IA {.unnumbered}
-
-Se usó Claude (Anthropic) como asistente para programar y revisar los scripts de R, redactar borradores del informe y sugerir verificaciones estadísticas. Las decisiones sobre la pregunta, las variables y los métodos, la revisión de los resultados y la redacción final son del autor. El registro detallado está en `USO-IA.md` del repositorio.
-
 # Referencias {.unnumbered}
 
 - Wasserman, L. (2004). *All of Statistics*. Springer. (Cap. 8, bootstrap; cap. 10, permutación; cap. 24, MCMC y muestreo de Gibbs.)
@@ -213,7 +209,7 @@ bind_cols(izq, der, .name_repair = "minimal") |>
 
 # Apéndice C. Código R {.unnumbered}
 
-El código y los datos están en github.com/eavilato/desacople-co2-pib.
+El código y los datos están en github.com/eavilato/desacople-co2-pib. Se usó Claude (Anthropic) como apoyo para programar y revisar el código; las decisiones de análisis son del autor.
 
 ```{r}
 #| file: ../R/funciones.R
