@@ -54,9 +54,11 @@ Cada país es una observación. Los países son los que tienen CO2 territorial (
 **Limpieza.** La réplica de los indicadores del Banco Mundial trae para República Centroafricana una esperanza de vida imposible (49.9 años en 2008, 14.7 en 2009 y 46.9 en 2010). Se marcó como "salto" todo año que se aleja más de 10 años de la mediana de sus vecinos; una crisis real (Haití 2010) produce un salto aislado, pero ese país tiene varios, así que se descartaron para él las tres series de salud (`scripts/01_limpieza.R`). Ningún otro país cumple la regla. Las demás faltas de datos no se imputan: cada análisis usa los países con dato.
 
 ```{r}
-desc |> transmute(Variable = variable, n, Media = signif(media, 3), `Desv. est.` = signif(sd, 3), Mín = signif(min, 3),
-                  Q1 = signif(q1, 3), Mediana = signif(mediana, 3), Q3 = signif(q3, 3), Máx = signif(max, 3)) |>
-  knitr::kable(caption = "Variables por país: medidas descriptivas", format.args = list(big.mark = ","))
+fmt <- \(x) ifelse(abs(x) >= 100, format(round(x), big.mark = ",", scientific = FALSE),
+                   ifelse(abs(x) >= 10, sprintf("%.1f", x), sprintf("%.2f", x)))
+desc |> transmute(Variable = variable, n, Media = fmt(media), `D. e.` = fmt(sd), Mín = fmt(min),
+                  Q1 = fmt(q1), Mediana = fmt(mediana), Q3 = fmt(q3), Máx = fmt(max)) |>
+  knitr::kable(caption = "Variables por país: medidas descriptivas", align = "lrrrrrrr")
 ```
 
 # Análisis descriptivo
@@ -65,7 +67,7 @@ El CO2 total y el PIB per cápita son muy asimétricos: la media del CO2 de 2022
 
 Entre 2000 y 2022 el país mediano multiplicó su PIB por `r sprintf("%.1f", exp(d_("Cambio log del PIB")))` y su CO2 por `r sprintf("%.1f", exp(d_("Cambio log del CO2")))`: el CO2 creció, pero menos que la economía. La dispersión del cambio del CO2 (desviación estándar `r round(d_("Cambio log del CO2", "sd"), 2)` en logaritmos) es mayor que la del PIB (`r round(d_("Cambio log del PIB", "sd"), 2)`): los países se parecen más en cuánto crecieron que en qué pasó con sus emisiones. La energía sigue siendo fósil en la mayoría de los países (mediana `r round(d_("Fósiles"))`%). La esperanza de vida mediana es `r round(d_("Esperanza de vida"), 1)` años, con un rango de `r round(d_("Esperanza de vida", "min"), 1)` a `r round(d_("Esperanza de vida", "max"), 1)`, y la mortalidad de menores de 5 años tiene una media (`r round(d_("Mortalidad", "media"))` por mil) mayor que su mediana (`r round(d_("Mortalidad"))`), señal de un grupo de países con mortalidad muy alta.
 
-![Distribución de las variables principales entre países](../output/figures/fig1_histogramas.png){width=70%}
+![Distribución de las variables principales entre países](../output/figures/fig1_histogramas.png){width=60%}
 
 # Métodos
 
