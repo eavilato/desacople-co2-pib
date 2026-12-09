@@ -13,7 +13,8 @@ data/raw/          Datos crudos (copia del 27 y 28 nov 2026)
 data/processed/    Panel limpio (se regenera, no se versiona)
 R/funciones.R      Bootstrap, permutación, máxima verosimilitud y Gibbs
 scripts/           00 descarga, 01 limpieza, 02 descriptivos y desacople, 03 elasticidad con bootstrap,
-                   04 modelo bayesiano (Gibbs), 05 relaciones entre variables
+                   04 modelo bayesiano (Gibbs), 05 relaciones entre variables,
+                   06 sensibilidad: bootstrap por bloques (Apéndice C del informe)
 output/            Tablas (versionadas) y figuras (se regeneran)
 report/            Informe final en Quarto (informe.qmd)
 slides/            Presentación en Quarto revealjs (presentacion.qmd)
@@ -28,7 +29,7 @@ Requisitos: R (4.3 o posterior) y Quarto. Paquetes: `tidyverse` y `ggrepel` (eti
 
 ```r
 # desde la raíz del repositorio; cada script corre en su propio entorno
-for (s in sort(list.files("scripts", "^0[1-5]_.*\\.R$", full.names = TRUE))) source(s, local = new.env())
+for (s in sort(list.files("scripts", "^0[1-6]_.*\\.R$", full.names = TRUE))) source(s, local = new.env())
 ```
 
 Corre R en UTF-8 (por ejemplo `LANG=en_US.UTF-8`); con el idioma "C" los acentos salen rotos.

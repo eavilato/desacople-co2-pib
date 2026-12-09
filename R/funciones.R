@@ -27,6 +27,31 @@ bootstrap_pendiente <- function(x, y, B = 2000) {
     ic_inf = unname(quantile(reps, .025)), ic_sup = unname(quantile(reps, .975)))
 }
 
+# Bootstrap por bloques móviles de la pendiente de un país (Künsch, 1989). Es el mismo
+# bootstrap de arriba, pero la unidad que se remuestrea es un bloque de l años consecutivos:
+# se eligen con reemplazo ceiling(n/l) bloques entre los n - l + 1 posibles, se pegan y se
+# recorta a n años. Así cada remuestra conserva la dependencia entre años vecinos.
+# Con l = 1 es exactamente el bootstrap de años independientes.
+bootstrap_pendiente_bloques <- function(x, y, l = 3, B = 2000) {
+  n <- length(x); k <- ceiling(n / l); inicios <- seq_len(n - l + 1)
+  # Fila b = remuestra b: inicio de cada bloque, repetido l veces, más 0, 1, ..., l - 1
+  S <- matrix(inicios[sample.int(length(inicios), B * k, replace = TRUE)], B, k)
+  I <- (S[, rep(seq_len(k), each = l), drop = FALSE] +
+          matrix(rep(0:(l - 1), k), B, k * l, byrow = TRUE))[, seq_len(n), drop = FALSE]
+  X <- matrix(x[I], B); Y <- matrix(y[I], B)
+  X <- X - rowMeans(X); Y <- Y - rowMeans(Y)
+  reps <- rowSums(X * Y) / rowSums(X^2)   # pendiente() de cada remuestra, todas a la vez
+  reps <- reps[is.finite(reps)]
+  c(beta = pendiente(x, y), ee = sd(reps),
+    ic_inf = unname(quantile(reps, .025)), ic_sup = unname(quantile(reps, .975)))
+}
+
+# Autocorrelación de orden h de una serie (estimador por sustitución, como acf() de R).
+autocor <- function(e, h = 1) {
+  e <- e - mean(e); n <- length(e)
+  sum(e[(1 + h):n] * e[1:(n - h)]) / sum(e^2)
+}
+
 # Correlación de Spearman con prueba de permutación (bilateral) e intervalo bootstrap.
 # p = (1 + #{|rho*| >= |rho|}) / (B + 1), donde rho* se calcula con y permutada al azar.
 cor_permutacion <- function(x, y, B_perm = 10000, B_boot = 2000) {
