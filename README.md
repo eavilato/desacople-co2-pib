@@ -14,9 +14,9 @@ data/processed/    Panel limpio (se regenera, no se versiona)
 R/funciones.R      Bootstrap, permutación, máxima verosimilitud y Gibbs
 scripts/           00 descarga, 01 limpieza, 02 descriptivos y desacople, 03 elasticidad con bootstrap,
                    04 modelo bayesiano (Gibbs), 05 relaciones entre variables,
-                   06 sensibilidad: bootstrap por bloques (Apéndice C del informe)
+                   06 sensibilidad: bootstrap por bloques (sección C de report/complemento.qmd)
 output/            Tablas (versionadas) y figuras (se regeneran)
-report/            Informe final en Quarto (informe.qmd)
+report/            Informe final (informe.qmd) y material complementario (complemento.qmd) en Quarto
 slides/            Presentación en Quarto revealjs (presentacion.qmd)
 docs/              Propuesta, signos esperados (pruebas exploratorias) y diccionario de datos
 PLAN.md            Plan y estado
