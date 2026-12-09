@@ -1,6 +1,7 @@
 # Limpieza: panel país-año 2000-2022 y tabla con una fila por país.
 # Entrada: data/raw/. Salida: data/processed/panel.rds, output/tables/paises.csv,
-# output/tables/muestra.csv (qué países entran y por qué salen los demás).
+# output/tables/muestra.csv (cuántos países entran), excluidos.csv (qué países salen y por qué)
+# e incluidos_vs_excluidos.csv (medidas descriptivas de los dos grupos).
 
 suppressPackageStartupMessages(library(tidyverse))
 source("R/funciones.R")
@@ -35,8 +36,9 @@ salud <- leer("bienestar-wdi-idh.csv") |>
   mutate(serie = recode(serie, sp_dyn_le00_in = "esperanza_vida",
                         sh_dyn_mort = "mortalidad_5", hdi_human_development_index = "idh")) |>
   pivot_wider(names_from = serie, values_from = value)
+# Bienestar: promedio 2015-2022, dentro del periodo del desenlace (que termina en 2022).
 cantril <- leer("owid-cantril-ladder.csv") |>
-  filter(between(year, 2015, 2024)) |>
+  filter(between(year, 2015, 2022)) |>
   group_by(iso3c = code) |> summarise(cantril = mean(cantril_ladder_score), .groups = "drop")
 
 # Control de calidad de la esperanza de vida. La réplica de los WDI trae series con saltos
@@ -75,6 +77,50 @@ completos <- panel |> group_by(iso3c) |>
 muestra <- completos$iso3c[completos$ok]
 panel <- filter(panel, iso3c %in% muestra)
 saveRDS(panel, "data/processed/panel.rds")
+
+# Países que quedan fuera, con su razón, y comparación descriptiva de incluidos y excluidos.
+# El ingreso es el PIB per cápita PPA del Banco Mundial (promedio 2000-22), que existe para
+# algunos países sin PIB de Maddison. Población y CO2 son los de OWID en 2022.
+pib_pc_wb <- ingreso |> filter(between(year, 2000, 2022)) |>
+  group_by(iso3c) |> summarise(pib_pc_ppa = prom(pib_pc_ppa), .groups = "drop")
+todos <- co2 |> group_by(iso3c, pais) |>
+  summarise(anios_co2 = sum(is.finite(co2) & co2 > 0), anios_pib = sum(is.finite(pib) & pib > 0),
+            poblacion_2022 = poblacion[year == 2022][1], co2_2022 = co2[year == 2022][1],
+            .groups = "drop") |>
+  left_join(pib_pc_wb, by = "iso3c") |>
+  mutate(incluido = iso3c %in% muestra, co2_pc_2022 = 1e6 * co2_2022 / poblacion_2022)
+excluidos <- todos |> filter(!incluido) |>
+  mutate(razon = case_when(
+    anios_pib == 0 & anios_co2 == 0 ~ "Sin PIB ni CO2",
+    anios_pib == 0 & anios_co2 < 23 ~ "Sin PIB; CO2 incompleto",
+    anios_pib == 0 ~ "Sin PIB",
+    anios_pib < 23 & anios_co2 < 23 ~ "PIB y CO2 incompletos",
+    anios_pib < 23 ~ "PIB incompleto",
+    TRUE ~ "CO2 incompleto")) |>
+  select(iso3c, pais, razon, anios_co2, anios_pib, poblacion_2022, co2_pc_2022, pib_pc_ppa) |>
+  arrange(pais)
+stopifnot(nrow(excluidos) + length(muestra) == n_distinct(co2$iso3c))
+write_csv(excluidos, "output/tables/excluidos.csv")
+print(count(excluidos, razon))
+q <- \(x, p) unname(quantile(x, p, na.rm = TRUE))
+comparacion <- todos |> mutate(grupo = ifelse(incluido, "Incluidos", "Excluidos")) |>
+  group_by(grupo) |>
+  summarise(paises = n(),
+            n_poblacion = sum(is.finite(poblacion_2022)),
+            poblacion_mediana = median(poblacion_2022, na.rm = TRUE),
+            poblacion_q1 = q(poblacion_2022, .25), poblacion_q3 = q(poblacion_2022, .75),
+            pct_poblacion = 100 * sum(poblacion_2022, na.rm = TRUE) / sum(todos$poblacion_2022, na.rm = TRUE),
+            pct_co2 = 100 * sum(co2_2022, na.rm = TRUE) / sum(todos$co2_2022, na.rm = TRUE),
+            n_co2_pc = sum(is.finite(co2_pc_2022)),
+            co2_pc_mediana = median(co2_pc_2022, na.rm = TRUE),
+            co2_pc_q1 = q(co2_pc_2022, .25), co2_pc_q3 = q(co2_pc_2022, .75),
+            n_ingreso = sum(is.finite(pib_pc_ppa)),
+            ingreso_mediana = median(pib_pc_ppa, na.rm = TRUE),
+            ingreso_q1 = q(pib_pc_ppa, .25), ingreso_q3 = q(pib_pc_ppa, .75),
+            .groups = "drop") |>
+  arrange(desc(grupo))
+write_csv(comparacion, "output/tables/incluidos_vs_excluidos.csv")
+print(comparacion, width = 200)
 write_csv(tibble(paises_en_owid = n_distinct(co2$iso3c), con_co2_y_pib_completos = length(muestra),
                  salud_descartada = paste(corruptas, collapse = " ")),
           "output/tables/muestra.csv")

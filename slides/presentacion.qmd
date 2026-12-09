@@ -22,6 +22,7 @@ niv <- t_("desacople_niveles.csv"); agr <- t_("elasticidad_agrupada.csv"); mv <-
 n_ <- \(v, c) niv$n[niv$variante == v & niv$clase == c]
 tot <- \(v) sum(niv$n[niv$variante == v])
 r_ <- \(x, y, s = "rho") rel[[s]][rel$x == x & rel$y == y]
+mu <- t_("muestra.csv"); cmp <- t_("incluidos_vs_excluidos.csv")
 ```
 
 ## Pregunta
@@ -34,8 +35,9 @@ r_ <- \(x, y, s = "rho") rel[[s]][rel$x == x & rel$y == y]
 ## Datos
 
 - Países con CO~2~ y PIB completos, 2000 a 2022 (Global Carbon Budget, Maddison)
+- Quedan `r mu$con_co2_y_pib_completos` de `r mu$paises_en_owid`; los `r mu$paises_en_owid - mu$con_co2_y_pib_completos` excluidos (sin PIB de Maddison) son territorios pequeños: `r sprintf("%.1f", cmp$pct_poblacion[cmp$grupo == "Excluidos"])`% de la población
 - Educación: capital humano (Penn World Table)
-- Salud: esperanza de vida, mortalidad, IDH; bienestar: escalera de Cantril
+- Salud: esperanza de vida, mortalidad, IDH; bienestar: escalera de Cantril (2015-2022)
 - Mezcla de energía: EIA
 
 ## Variables

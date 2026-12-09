@@ -19,7 +19,7 @@ x_vars <- c(log_pib_pc_ppa = "Ingreso (log PIB per cápita PPA)",
             fosil_pct = "Mezcla fósil (% de la energía)",
             esperanza_vida = "Esperanza de vida 2020-22",
             idh = "IDH 2020-22",
-            cantril = "Escalera de Cantril 2015-24")
+            cantril = "Escalera de Cantril 2015-22")
 y_vars <- c(beta_post = "Elasticidad", dlog_intensidad = "Cambio en intensidad de carbono")
 
 rel <- expand_grid(x = names(x_vars), y = names(y_vars)) |>
