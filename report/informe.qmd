@@ -39,7 +39,7 @@ pq <- \(p) ifelse(p < 0.001, "< 0.001", sprintf("= %.3f", p))   # para el texto
 
 # Introducción y objetivos
 
-Bajo el Acuerdo de París (2015), casi todos los países se comprometen a reducir sus emisiones mientras buscan que su economía crezca. La idea de *crecimiento verde* dice que ambas metas son compatibles si la economía se **desacopla** de las emisiones. Para países como México, que tiene metas de reducción y necesita crecer, importa saber cuánto CO~2~ adicional implica crecer y qué países ya lograron separar ambas variables.
+Bajo el Acuerdo de París (2015), casi todos los países se comprometen a reducir sus emisiones mientras buscan que su economía crezca. El *crecimiento verde* supone que la economía puede **desacoplarse** de las emisiones. Para países como México, que tiene metas de reducción y necesita crecer, importa saber cuánto CO~2~ adicional implica crecer y qué países ya lograron separar ambas variables.
 
 Este trabajo usa datos de `r nrow(read_csv("../output/tables/paises.csv", show_col_types = FALSE))` países entre 2000 y 2022 para responder tres preguntas:
 
@@ -51,7 +51,7 @@ Los signos esperados para la pregunta 3 vienen de la propuesta: que los países 
 
 # Datos y variables
 
-Cada país es una observación. Los países son los que tienen CO~2~ territorial (Global Carbon Budget) y PIB (Maddison Project) positivos y completos de 2000 a 2022. El crecimiento anual se mide como diferencia de logaritmos (aproximadamente, el cambio porcentual). La **educación** es el índice de capital humano de la Penn World Table (años de escolaridad y rendimientos de la educación). La **salud** es la esperanza de vida, la mortalidad de menores de 5 años y el IDH. El **bienestar percibido** es la escalera de Cantril, la calificación de 0 a 10 que la gente da a su vida en la encuesta Gallup, publicada en el World Happiness Report.
+Cada país es una observación. Los países son los que tienen CO~2~ territorial (Global Carbon Budget) y PIB (Maddison Project) positivos y completos de 2000 a 2022. El crecimiento anual se mide como diferencia de logaritmos (aproximadamente, el cambio porcentual). La **educación** es el índice de capital humano de la Penn World Table (años de escolaridad y rendimientos de la educación). La **salud** es la esperanza de vida, la mortalidad de menores de 5 años y el IDH. El **bienestar percibido** es la escalera de Cantril (0 a 10, encuesta Gallup del World Happiness Report).
 
 **Limpieza.** La réplica de los indicadores del Banco Mundial trae para República Centroafricana una esperanza de vida imposible (49.9 años en 2008, 14.7 en 2009 y 46.9 en 2010). De 2000 en adelante se marcó como "salto" todo año que se aleja más de 10 años de la mediana de sus vecinos; una crisis real (Haití 2010) produce un salto aislado, pero República Centroafricana tiene varios y es el único país con tres o más, así que se descartaron para él las tres series de salud (`scripts/01_limpieza.R`). La proporción de fósiles se calcula sobre fósiles, nuclear y la parte positiva de "renovables y otros", que en la EIA incluye el saldo neto de electricidad (negativo en exportadores, lo que daba proporciones mayores a 100%). Las demás faltas de datos no se imputan: cada análisis usa los países con dato.
 
@@ -121,10 +121,10 @@ mv |> transmute(Parámetro = parametro, `Máx. verosimilitud` = round(max_verosi
 
 La elasticidad media es de `r sprintf("%.2f", mv$media_posterior[1])` y la variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`) es grande: aproximadamente dos tercios de los países tendrían elasticidades entre `r sprintf("%.1f", mv$media_posterior[1] - mv$media_posterior[2])` y `r sprintf("%.1f", mv$media_posterior[1] + mv$media_posterior[2])`. Se corrieron cuatro cadenas con inicios dispersos; el $\hat R$ de Gelman-Rubin es `r sprintf("%.3f", rh$rhat[1])` para $\mu$ y `r sprintf("%.3f", rh$rhat[2])` para $\tau$, y las trazas se mezclan (Apéndice A). Cada país recorre una fracción $s_i^2/(s_i^2+\tau^2)$ de la distancia a la media; la mediana es `r round(median(gp$contraccion), 2)`. Con probabilidad posterior mayor a 0.9, `r sum(gp$p_menor_1 > 0.9)` países tienen elasticidad menor a 1 y `r sum(gp$p_menor_1 < 0.1)` mayor a 1; el resto queda incierto.
 
-::: {layout-ncol=2}
-![Distribución bootstrap de la elasticidad agrupada, con y sin 2020](../output/figures/fig3_bootstrap.png){#fig-bootstrap}
+::: {layout="[[47,-6,47]]"}
+![Bootstrap de la elasticidad agrupada, con y sin 2020](../output/figures/fig3_bootstrap.png){#fig-bootstrap}
 
-![Contracción: elasticidad directa contra media posterior. Los países con mayor error estándar se mueven más hacia la media](../output/figures/fig4_contraccion.png){#fig-contraccion}
+![Contracción hacia la media: más en países con mayor error estándar](../output/figures/fig4_contraccion.png){#fig-contraccion}
 :::
 
 La elasticidad no es lo mismo que el desacople en niveles: mide cómo se mueve el CO~2~ con el ciclo económico de un año a otro, no si bajó en 22 años. Estados Unidos redujo su CO~2~ y aun así tiene una elasticidad anual mayor a 1.
@@ -151,7 +151,7 @@ En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con e
 2. En un año típico, 1% más de PIB va con `r sprintf("%.2f", agr$estimado[3])` a `r sprintf("%.2f", agr$estimado[1])`% más de CO~2~ (sin y con 2020), con mucha variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`). El modelo bayesiano y la máxima verosimilitud coinciden.
 3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual, en cambio, casi no cambia con el ingreso, la educación, la salud ni el bienestar; solo se asocia con la proporción de fósiles, con signo contrario al esperado. El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
 
-**Limitaciones.** Son asociaciones entre países, no efectos causales: los países ricos pueden haber trasladado producción contaminante a otros países, lo que el CO~2~ de consumo permite sospechar pero no probar. Cada elasticidad usa 22 observaciones; el bootstrap remuestrea años como si fueran independientes, la elasticidad agrupada no separa la variación dentro de cada país de la variación entre países, y el modelo de dos niveles toma el error estándar bootstrap como conocido y supone una normal común. Las 12 correlaciones son exploratorias y no se ajustaron por multiplicidad. El desacople depende de las fechas y de si el CO~2~ se mide por producción o por consumo. La escalera de Cantril es un promedio de 2015-24, y un país sin dato de una variable queda fuera de esa correlación.
+**Limitaciones.** Son asociaciones entre países, no efectos causales. El bootstrap remuestrea los 22 años de cada país como si fueran independientes; la elasticidad agrupada mezcla variación dentro y entre países; el modelo de dos niveles toma el error estándar como conocido. Las 12 correlaciones son exploratorias, sin ajuste por multiplicidad. El desacople depende del año final y de si el CO~2~ se mide por producción o por consumo.
 
 # Declaración de uso de herramientas de IA {.unnumbered}
 

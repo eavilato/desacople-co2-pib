@@ -98,4 +98,4 @@ p <- ggplot(mutate(paises, clase = factor(clase, levels = orden)), aes(dlog_pib,
        y = expression("Cambio log del " * CO[2] * ", 2000-2022"), color = NULL) +
   tema + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0)) +
   guides(color = guide_legend(nrow = 1, override.aes = list(size = 2)))
-ggsave("output/figures/fig2_desacople.png", p, width = 4.0, height = 2.9, dpi = 300)
+ggsave("output/figures/fig2_desacople.png", p, width = 4.0, height = 2.7, dpi = 300)
