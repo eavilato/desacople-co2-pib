@@ -39,7 +39,7 @@ Quedaron fuera, por no ser del temario: la meta-regresión por REML con las cinc
 
 ## Resultados entregados
 
-Informe de 6 páginas con tabla de variables, 5 figuras interpretadas, conclusiones y código R en el Apéndice C; scripts reproducibles `01` a `05` con sus tablas en `output/tables`; y una presentación de 20 minutos.
+Informe de 6 páginas con tabla de variables, 5 figuras interpretadas, conclusiones y código R en el Apéndice D; scripts reproducibles `01` a `05` con sus tablas en `output/tables`; y una presentación de 20 minutos.
 
 ## Cronograma real
 

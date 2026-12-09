@@ -1,0 +1,9 @@
+medida,valor
+r1 media de los residuos,-0.10479146239422688
+r1 media esperada sin dependencia (permutación),-0.04502368060735888
+"p de permutación bilateral, r1 media",4.997501249375312e-4
+r2 media de los residuos,-0.055436607016440514
+países con r1 > 2/sqrt(n),2
+países con r1 < -2/sqrt(n),6
+r1 media del crecimiento del PIB,0.16391966114394077
+países,164
