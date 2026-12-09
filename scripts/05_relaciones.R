@@ -1,7 +1,9 @@
 # Relaciones entre variables: correlación de Spearman con prueba de permutación e intervalo
 # bootstrap. Dos medidas de desacople: la elasticidad (media posterior) y el cambio en la
-# intensidad de carbono (cambio log del CO2 menos cambio log del PIB). Las hipótesis
-# (ingreso, educación, mezcla fósil y bienestar) se fijaron antes de ver los resultados.
+# intensidad de carbono (cambio log del CO2 menos cambio log del PIB). Los signos esperados
+# vienen de la propuesta, pero versiones previas del análisis ya habían calculado algunas de
+# estas correlaciones: las 12 pruebas (6 variables x 2 medidas) son exploratorias y sus
+# valores p no se ajustan por multiplicidad.
 # Entrada: output/tables/paises.csv, gibbs_paises.csv.
 # Salida: output/tables/relaciones.csv, output/figures/fig5_relaciones.png
 
@@ -26,15 +28,19 @@ rel <- expand_grid(x = names(x_vars), y = names(y_vars)) |>
 write_csv(rel, "output/tables/relaciones.csv")
 print(rel |> select(x_lab, y_lab, n, rho, p_perm, ic_inf, ic_sup), n = 20, width = 200)
 
-# Figura 5: dos variables clave (ingreso y educación) contra las dos medidas de desacople
+# Figura 5: dos variables clave (ingreso y educación) contra las dos medidas de desacople.
+# Etiquetas cortas para que quepan en los paneles; figura al tamaño impreso con letra de 9 pt.
+cortas_x <- c(log_pib_pc_ppa = "Ingreso (log PIB pc PPA)", capital_humano = "Educación (capital humano)")
+cortas_y <- c(beta_post = "Elasticidad", dlog_intensidad = "Cambio en intensidad")
 pl <- paises |> select(iso3c, beta_post, dlog_intensidad, log_pib_pc_ppa, capital_humano) |>
   pivot_longer(c(log_pib_pc_ppa, capital_humano), names_to = "x", values_to = "xv") |>
   pivot_longer(c(beta_post, dlog_intensidad), names_to = "y", values_to = "yv") |>
-  mutate(x = x_vars[x], y = y_vars[y])
-p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = 1.5, na.rm = TRUE) +
-  geom_smooth(method = "loess", se = FALSE, color = "firebrick", linewidth = .9,
+  mutate(x = factor(cortas_x[x], levels = cortas_x), y = factor(cortas_y[y], levels = cortas_y))
+p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = .9, na.rm = TRUE) +
+  geom_smooth(method = "loess", se = FALSE, color = "firebrick", linewidth = .7,
               formula = y ~ x, na.rm = TRUE) +
   facet_grid(y ~ x, scales = "free", switch = "both") +
-  labs(x = NULL, y = NULL) + theme_minimal(base_size = 15) +
-  theme(strip.placement = "outside", strip.text = element_text(face = "bold"))
-ggsave("output/figures/fig5_relaciones.png", p, width = 8, height = 6, dpi = 200)
+  labs(x = NULL, y = NULL) + theme_minimal(base_size = 9) +
+  theme(strip.placement = "outside", strip.text = element_text(face = "bold"),
+        axis.text = element_text(size = 8))
+ggsave("output/figures/fig5_relaciones.png", p, width = 4.4, height = 2.8, dpi = 300)

@@ -1,8 +1,8 @@
-# ¿Se desacopla el CO2 del crecimiento económico? Panel de países, 2000 a 2022
+# ¿Se desacopla el CO₂ del crecimiento económico? Panel de países, 2000 a 2022
 
 Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias Computacionales. Autor: Enrique Avila Torres. Entrega: 10 de diciembre de 2026.
 
-**Preguntas:** ¿en cuántos países el CO2 bajó con PIB creciente? ¿Cuánto crece el CO2 cuando crece el PIB? ¿Se relaciona el desacople con ingreso, educación, mezcla fósil y bienestar?
+**Preguntas:** ¿en cuántos países el CO₂ bajó con PIB creciente? ¿Cuánto crece el CO₂ cuando crece el PIB? ¿Se relaciona el desacople con ingreso, educación, mezcla fósil y bienestar?
 
 **Métodos (todos del temario):** estadística descriptiva, bootstrap, máxima verosimilitud, modelo bayesiano de dos niveles con muestreador de Gibbs, y correlaciones con pruebas de permutación. Libros: Wasserman, *All of Statistics*; Chihara y Hesterberg, *Mathematical Statistics with Resampling and R*.
 
@@ -17,14 +17,14 @@ scripts/           00 descarga, 01 limpieza, 02 descriptivos y desacople, 03 ela
 output/            Tablas (versionadas) y figuras (se regeneran)
 report/            Informe final en Quarto (informe.qmd)
 slides/            Presentación en Quarto revealjs (presentacion.qmd)
-docs/              Propuesta, hipótesis fijadas de antemano y diccionario de datos
+docs/              Propuesta, signos esperados (pruebas exploratorias) y diccionario de datos
 PLAN.md            Plan y estado
 USO-IA.md          Registro de uso de herramientas de IA
 ```
 
 ## Cómo reproducir
 
-Requisitos: R (4.3 o posterior) y Quarto. Paquetes: `tidyverse` (y `jsonlite`, `readxl` solo para volver a descargar los datos).
+Requisitos: R (4.3 o posterior) y Quarto. Paquetes: `tidyverse` y `ggrepel` (etiquetas de la figura 2; sin él se usan etiquetas simples), y `jsonlite`, `readxl` solo para volver a descargar los datos.
 
 ```r
 # desde la raíz del repositorio; cada script corre en su propio entorno
@@ -38,4 +38,4 @@ quarto render report/informe.qmd        # informe final (PDF y HTML)
 quarto render slides/presentacion.qmd
 ```
 
-`scripts/00_descargar_datos.R` solo hace falta para actualizar los datos crudos. El diccionario y las licencias están en [`docs/fuentes-datos.md`](docs/fuentes-datos.md) y las hipótesis en [`docs/hipotesis.md`](docs/hipotesis.md). Los resultados son asociaciones entre países, no efectos causales.
+`scripts/00_descargar_datos.R` solo hace falta para actualizar los datos crudos. El diccionario y las licencias están en [`docs/fuentes-datos.md`](docs/fuentes-datos.md) y los signos esperados en [`docs/hipotesis.md`](docs/hipotesis.md). Los resultados son asociaciones entre países, no efectos causales.

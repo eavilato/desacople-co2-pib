@@ -11,7 +11,7 @@ source("R/funciones.R")
 set.seed(1105)
 d <- read_csv("output/tables/elasticidad_paises.csv", show_col_types = FALSE) |>
   filter(caso == "todos", is.finite(beta), is.finite(ee), ee > 0)
-tema <- theme_minimal(base_size = 12)
+tema <- theme_minimal(base_size = 9) + theme(axis.text = element_text(size = 8))   # figuras al tamaño impreso
 
 # 1. Máxima verosimilitud ---------------------------------------------------------------
 mv <- mv_normal(d$beta, d$ee)
@@ -48,15 +48,16 @@ write_csv(post, "output/tables/gibbs_paises.csv")
 
 p <- ggplot(post, aes(beta, beta_post, color = ee)) +
   geom_abline(color = "grey60") + geom_hline(yintercept = mean(mu_s), linetype = 3) +
-  geom_point(size = 2) +
-  scale_color_viridis_c(option = "plasma", end = .9, name = "Error estándar\nbootstrap") +
+  geom_point(size = 1.2) +
+  scale_color_viridis_c(option = "plasma", end = .9, name = "Error est.\nbootstrap") +
   coord_cartesian(xlim = c(-1, 3)) +
-  labs(x = "Elasticidad del país (estimador directo)", y = "Media posterior (modelo de dos niveles)") + tema
-ggsave("output/figures/fig4_contraccion.png", p, width = 7, height = 4.8, dpi = 200)
+  labs(x = "Elasticidad directa del país", y = "Media posterior") + tema
+ggsave("output/figures/fig4_contraccion.png", p, width = 3.4, height = 2.2, dpi = 300)
 
 tr <- map_dfr(seq_along(cad), \(i) tibble(it = seq_along(cad[[i]]$mu), cadena = factor(i),
                                           mu = cad[[i]]$mu, tau = cad[[i]]$tau)) |>
   pivot_longer(c(mu, tau), names_to = "parametro", values_to = "valor")
 p <- ggplot(tr, aes(it, valor, color = cadena)) + geom_line(linewidth = .2, alpha = .8) +
-  facet_wrap(~parametro, scales = "free_y") + labs(x = "Iteración", y = NULL, color = "Cadena") + tema
-ggsave("output/figures/trazas_gibbs.png", p, width = 8, height = 3.4, dpi = 200)
+  facet_wrap(~parametro, scales = "free_y", labeller = label_parsed) +   # muestra μ y τ
+  labs(x = "Iteración", y = NULL, color = "Cadena") + tema
+ggsave("output/figures/trazas_gibbs.png", p, width = 6.3, height = 2.4, dpi = 300)
