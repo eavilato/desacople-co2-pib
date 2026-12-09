@@ -20,7 +20,7 @@ vars <- c(co2_2022 = "CO₂ total 2022 (Mt)",
           esperanza_vida = "Esperanza de vida (años, 2020-22)",
           mortalidad_5 = "Mortalidad de menores de 5 (por mil, 2020-22)",
           idh = "IDH (0-1, 2020-22)",
-          cantril = "Escalera de Cantril (0-10, 2015-24)",
+          cantril = "Escalera de Cantril (0-10, 2015-22)",
           dlog_pib = "Cambio log del PIB, 2000-22",
           dlog_co2 = "Cambio log del CO₂, 2000-22")
 desc <- paises |> select(all_of(names(vars))) |>

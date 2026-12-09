@@ -6,7 +6,7 @@ date: 2026-12-10
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 abstract: |
-  **Curso:** Estadística Aplicada, Maestría en Ciencias Computacionales. **Fuente de los datos:** Global Carbon Budget y Maddison Project (CO~2~, PIB y población), vía Our World in Data; U.S. Energy Information Administration (mezcla de energía); Banco Mundial (PIB per cápita); Penn World Table 11.0 (educación); PNUD y Banco Mundial (salud, IDH); World Happiness Report (bienestar). **Métodos:** estadística descriptiva, bootstrap, máxima verosimilitud, modelo bayesiano con muestreador de Gibbs y pruebas de permutación. Código R en el Apéndice.
+  **Curso:** Estadística Aplicada, Maestría en Ciencias Computacionales. **Fuente de los datos:** Global Carbon Budget y Maddison Project (CO~2~, PIB y población), vía Our World in Data; U.S. Energy Information Administration (mezcla de energía); Banco Mundial (PIB per cápita); Penn World Table 11.0 (educación); PNUD y Banco Mundial (salud, IDH); World Happiness Report (bienestar). **Métodos:** estadística descriptiva, bootstrap, máxima verosimilitud, modelo bayesiano con muestreador de Gibbs y pruebas de permutación. Código R en el Apéndice C.
 format:
   pdf:
     pdf-engine: xelatex
@@ -29,6 +29,9 @@ t_ <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FAL
 desc <- t_("descriptivas.csv"); niv <- t_("desacople_niveles.csv"); agr <- t_("elasticidad_agrupada.csv")
 seis <- t_("elasticidad_seis_paises.csv"); mv <- t_("mv_vs_gibbs.csv"); rel <- t_("relaciones.csv")
 gp <- t_("gibbs_paises.csv"); rh <- t_("gibbs_rhat.csv"); mu <- t_("muestra.csv"); ep <- t_("elasticidad_paises.csv")
+exc <- t_("excluidos.csv"); cmp <- t_("incluidos_vs_excluidos.csv")
+cm_ <- \(g, v) cmp[[v]][cmp$grupo == g]
+miles <- \(x) format(round(x), big.mark = ",", scientific = FALSE)
 d_ <- \(v, s = "mediana") desc[[s]][str_detect(desc$variable, fixed(v))]
 n_ <- \(v, c) niv$n[niv$variante == v & niv$clase == c]
 tot <- \(v) sum(niv$n[niv$variante == v])
@@ -51,9 +54,9 @@ Los signos esperados para la pregunta 3 vienen de la propuesta: que los países 
 
 # Datos y variables
 
-Cada país es una observación. Los países son los que tienen CO~2~ territorial (Global Carbon Budget) y PIB (Maddison Project) positivos y completos de 2000 a 2022. El crecimiento anual se mide como diferencia de logaritmos (aproximadamente, el cambio porcentual). La **educación** es el índice de capital humano de la Penn World Table (años de escolaridad y rendimientos de la educación). La **salud** es la esperanza de vida, la mortalidad de menores de 5 años y el IDH. El **bienestar percibido** es la escalera de Cantril (0 a 10, encuesta Gallup del World Happiness Report).
+Cada país es una observación. Los países son los que tienen CO~2~ territorial (Global Carbon Budget) y PIB (Maddison Project) positivos y completos de 2000 a 2022. De los `r mu$paises_en_owid` países y territorios de OWID quedan `r mu$con_co2_y_pib_completos`; los `r nrow(exc)` excluidos no tienen PIB de Maddison y son sobre todo islas y microestados (población mediana de `r round(cm_("Excluidos", "poblacion_mediana") / 1e3)` mil habitantes contra `r sprintf("%.1f", cm_("Incluidos", "poblacion_mediana") / 1e6)` millones), con `r sprintf("%.1f", cm_("Excluidos", "pct_poblacion"))`% de la población y `r sprintf("%.1f", cm_("Excluidos", "pct_co2"))`% del CO~2~ de 2022 (Apéndice B). El crecimiento anual se mide como diferencia de logaritmos (aproximadamente, el cambio porcentual). La **educación** es el índice de capital humano de la Penn World Table (años de escolaridad y rendimientos de la educación). La **salud** es la esperanza de vida, la mortalidad de menores de 5 años y el IDH. El **bienestar percibido** es la escalera de Cantril (0 a 10, promedio 2015-2022, encuesta Gallup del World Happiness Report).
 
-**Limpieza.** La réplica de los indicadores del Banco Mundial trae para República Centroafricana una esperanza de vida imposible (49.9 años en 2008, 14.7 en 2009 y 46.9 en 2010). De 2000 en adelante se marcó como "salto" todo año que se aleja más de 10 años de la mediana de sus vecinos; una crisis real (Haití 2010) produce un salto aislado, pero República Centroafricana tiene varios y es el único país con tres o más, así que se descartaron para él las tres series de salud (`scripts/01_limpieza.R`). La proporción de fósiles se calcula sobre fósiles, nuclear y la parte positiva de "renovables y otros", que en la EIA incluye el saldo neto de electricidad (negativo en exportadores, lo que daba proporciones mayores a 100%). Las demás faltas de datos no se imputan: cada análisis usa los países con dato.
+**Limpieza.** La réplica de los indicadores del Banco Mundial trae para República Centroafricana una esperanza de vida imposible (14.7 años en 2009, entre 49.9 y 46.9); es el único país con tres o más años que se alejan más de 10 años de la mediana de sus vecinos desde 2000, y se descartaron sus tres series de salud. La proporción de fósiles se calcula sobre fósiles, nuclear y la parte positiva de "renovables y otros" de la EIA, que incluye el saldo neto de electricidad. Las faltas de datos no se imputan.
 
 ```{r}
 fmt <- \(x) ifelse(abs(x) >= 100, format(round(x), big.mark = ",", scientific = FALSE),
@@ -147,9 +150,9 @@ En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con e
 
 # Conclusiones y reflexiones
 
-1. Entre 2000 y 2022, `r n_("base", "absoluto")` de `r tot("base")` países redujeron su CO~2~ con PIB creciente, y `r n_("base", "relativo")` lo hicieron de forma relativa. El desacople absoluto es menos común con CO~2~ de consumo (`r n_("consumo", "absoluto")` de `r tot("consumo")`, contra `r n_("base_mismos_consumo", "absoluto")` con CO~2~ territorial en los mismos países) y si el periodo termina en 2019 (`r n_("hasta_2019", "absoluto")`).
+1. Entre 2000 y 2022, `r n_("base", "absoluto")` de `r tot("base")` países redujeron su CO~2~ con PIB creciente y `r n_("base", "relativo")` lo hicieron de forma relativa; el desacople absoluto es menos común con CO~2~ de consumo y si el periodo termina en 2019.
 2. En un año típico, 1% más de PIB va con `r sprintf("%.2f", agr$estimado[3])` a `r sprintf("%.2f", agr$estimado[1])`% más de CO~2~ (sin y con 2020), con mucha variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`). El modelo bayesiano y la máxima verosimilitud coinciden.
-3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual, en cambio, casi no cambia con el ingreso, la educación, la salud ni el bienestar; solo se asocia con la proporción de fósiles, con signo contrario al esperado. El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
+3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual casi no se relaciona con esas variables, salvo con la proporción de fósiles y con signo contrario al esperado. El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
 
 **Limitaciones.** Son asociaciones entre países, no efectos causales. El bootstrap remuestrea los 22 años de cada país como si fueran independientes; la elasticidad agrupada mezcla variación dentro y entre países; el modelo de dos niveles toma el error estándar como conocido. Las 12 correlaciones son exploratorias, sin ajuste por multiplicidad. El desacople depende del año final y de si el CO~2~ se mide por producción o por consumo.
 
@@ -176,7 +179,39 @@ Se usó Claude (Anthropic) como asistente para programar y revisar los scripts d
 
 ![Trazas de $\mu$ y $\tau$ para cuatro cadenas con inicios dispersos](../output/figures/trazas_gibbs.png){width=90%}
 
-# Apéndice B. Código R {.unnumbered}
+# Apéndice B. Países excluidos {.unnumbered}
+
+```{r}
+fila <- \(m, a, b, g) c(m, ifelse(is.na(cm_("Incluidos", a)), "", g(cm_("Incluidos", a), cm_("Incluidos", b))),
+                       ifelse(is.na(cm_("Excluidos", a)), "", g(cm_("Excluidos", a), cm_("Excluidos", b))))
+riq <- \(f) \(g, v) sprintf("%s (%s a %s)", f(cm_(g, paste0(v, "_mediana"))), f(cm_(g, paste0(v, "_q1"))), f(cm_(g, paste0(v, "_q3"))))
+ftab <- \(v, f) c(riq(f)("Incluidos", v), riq(f)("Excluidos", v))
+tibble(Medida = c("Países", "Población 2022, miles: mediana (Q1 a Q3)", "Porcentaje de la población de 2022",
+                  "Porcentaje del CO~2~ de 2022", "CO~2~ per cápita 2022, t: mediana (Q1 a Q3)",
+                  "PIB per cápita PPA 2000-22, USD: mediana (Q1 a Q3)", "Países con PIB per cápita del Banco Mundial")) |>
+  bind_cols(as_tibble(rbind(
+    c(cm_("Incluidos", "paises"), cm_("Excluidos", "paises")),
+    ftab("poblacion", \(x) miles(x / 1e3)),
+    sprintf("%.1f", c(cm_("Incluidos", "pct_poblacion"), cm_("Excluidos", "pct_poblacion"))),
+    sprintf("%.1f", c(cm_("Incluidos", "pct_co2"), cm_("Excluidos", "pct_co2"))),
+    ftab("co2_pc", \(x) sprintf("%.1f", x)),
+    ftab("ingreso", miles),
+    c(cm_("Incluidos", "n_ingreso"), cm_("Excluidos", "n_ingreso"))), .name_repair = \(x) c("Incluidos", "Excluidos"))) |>
+  knitr::kable(caption = "Países incluidos y excluidos: medidas descriptivas (Q1 y Q3 son los cuartiles)", align = "lrr")
+```
+
+```{r}
+ex <- exc |> transmute(País = pais, `Población 2022 (miles)` = ifelse(is.na(poblacion_2022), "", miles(poblacion_2022 / 1e3)),
+                       Razón = str_replace_all(razon, "CO2", "CO~2~"))
+k <- ceiling(nrow(ex) / 2)
+izq <- ex[1:k, ]; der <- ex[(k + 1):nrow(ex), ]
+der <- bind_rows(der, tibble(País = rep("", k - nrow(der)), `Población 2022 (miles)` = "", Razón = ""))
+bind_cols(izq, der, .name_repair = "minimal") |>
+  knitr::kable(caption = "Países y territorios de OWID excluidos de la muestra. \"Sin PIB\": sin PIB de Maddison en 2000-2022; los nombres son los de OWID",
+               align = "lrllrl")
+```
+
+# Apéndice C. Código R {.unnumbered}
 
 El código y los datos están en github.com/eavilato/desacople-co2-pib.
 
