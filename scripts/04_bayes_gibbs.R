@@ -27,8 +27,12 @@ rhat <- function(lista) {
   W <- mean(map_dbl(lista, var)); Bn <- n * var(map_dbl(lista, mean))
   sqrt(((n - 1) / n * W + Bn / n) / W)
 }
+# Tamaño efectivo de muestra (ESS) de las cuatro cadenas juntas, con el paquete coda
+ess <- \(lista) unname(coda::effectiveSize(coda::mcmc.list(map(lista, coda::mcmc))))
 write_csv(tibble(parametro = c("mu", "tau"),
-                 rhat = c(rhat(map(cad, "mu")), rhat(map(cad, "tau")))), "output/tables/gibbs_rhat.csv")
+                 rhat = c(rhat(map(cad, "mu")), rhat(map(cad, "tau"))),
+                 ess = c(ess(map(cad, "mu")), ess(map(cad, "tau"))),
+                 iteraciones = length(mu_s)), "output/tables/gibbs_rhat.csv")
 
 comp <- tibble(parametro = c("mu (elasticidad media)", "tau (desviación entre países)"),
                max_verosimilitud = unname(mv), media_posterior = c(mean(mu_s), mean(tau_s)),

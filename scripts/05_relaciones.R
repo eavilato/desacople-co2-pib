@@ -44,7 +44,7 @@ p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = .9, na.rm = TRUE) +
   labs(x = NULL, y = NULL) + theme_minimal(base_size = 9) +
   theme(strip.placement = "outside", strip.text = element_text(face = "bold"),
         axis.text = element_text(size = 8))
-ggsave("output/figures/fig5_relaciones.png", p, width = 4.4, height = 2.8, dpi = 300)
+ggsave("output/figures/fig5_relaciones.png", p, width = 3.3, height = 2.6, dpi = 300)   # ancho impreso
 
 # Correlaciones entre las variables de desarrollo (ingreso, educación, salud y bienestar),
 # que pide la descripción del proyecto. Se calculan al final para no cambiar la secuencia

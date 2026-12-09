@@ -6,7 +6,7 @@ date: 2026-12-10
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 abstract: |
-  Diagnósticos y análisis de sensibilidad que acompañan al informe y quedan fuera de sus 6 páginas: (A) trazas del muestreador de Gibbs, (B) países excluidos de la muestra y (C) bootstrap por bloques. Las secciones citadas (5.2, 5.3) son las del informe. El código R que produce todo esto está en el apéndice del informe y en github.com/eavilato/desacople-co2-pib.
+  Diagnósticos y análisis de sensibilidad que acompañan al informe y quedan fuera de sus 6 páginas: (A) trazas del muestreador de Gibbs, (B) países excluidos de la muestra y (C) bootstrap por bloques. Las secciones citadas (5.2, 5.3) son las del informe. El código R que produce todo esto está en el documento aparte *Código R* (codigo.pdf) y en github.com/eavilato/desacople-co2-pib.
 format:
   pdf:
     pdf-engine: xelatex
@@ -51,7 +51,7 @@ fuertes <- rel |> filter(p_perm < 0.001)
 
 # A. Trazas del muestreador de Gibbs
 
-Trazas de $\mu$ (izquierda) y $\tau$ (derecha) para las cuatro cadenas con inicios dispersos del modelo de dos niveles (sección 5.3 del informe); es una gráfica de diagnóstico y no se numera entre las figuras del informe.
+Trazas de $\mu$ (izquierda) y $\tau$ (derecha) para las cuatro cadenas con inicios dispersos del modelo de dos niveles (sección 5.3 del informe); es una gráfica de diagnóstico y no se numera entre las figuras del informe. El $\hat R$ de Gelman-Rubin es `r sprintf("%.3f", rh$rhat[1])` para $\mu$ y `r sprintf("%.3f", rh$rhat[2])` para $\tau$, y el tamaño efectivo de muestra (paquete coda, las cuatro cadenas juntas) es `r miles(rh$ess[1])` y `r miles(rh$ess[2])` de `r miles(rh$iteraciones[1])` iteraciones: la cadena de $\tau$ está más autocorrelacionada, pero su tamaño efectivo basta para la media y el intervalo de la Tabla 4 del informe.
 
 ![](../output/figures/trazas_gibbs.png){width=90%}
 
