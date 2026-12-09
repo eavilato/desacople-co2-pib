@@ -35,8 +35,6 @@ r_ <- \(x, y = "beta_post", s = "rho") rel[[s]][rel$x == x & rel$y == y]
 pp <- \(p) ifelse(p < 0.001, "< 0.001", sprintf("%.3f", p))
 ```
 
-\newpage
-
 # Introducción y objetivos
 
 Bajo el Acuerdo de París (2015), casi todos los países se comprometen a reducir sus emisiones mientras buscan que su economía crezca. La idea de *crecimiento verde* dice que ambas metas son compatibles si la economía se **desacopla** de las emisiones. Para países como México, que tiene metas de reducción y necesita crecer, importa saber cuánto CO2 adicional implica crecer y qué países ya lograron separar ambas variables.
