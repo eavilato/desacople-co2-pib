@@ -1,0 +1,11 @@
+x,y,n,rho,p_perm,ic_inf,ic_sup,x_lab,y_lab
+log_pib_pc_ppa,capital_humano,135,0.8101307189542485,9.999000099990002e-5,0.725657918326289,0.8681835654392014,Ingreso (log PIB pc PPA),Educación (capital humano)
+log_pib_pc_ppa,esperanza_vida,158,0.8685619273486785,9.999000099990002e-5,0.8181856355734918,0.9017188038833537,Ingreso (log PIB pc PPA),Esperanza de vida
+log_pib_pc_ppa,mortalidad_5,157,-0.865019664374239,9.999000099990002e-5,-0.8986788027489667,-0.8111473934157518,Ingreso (log PIB pc PPA),Mortalidad de menores de 5
+log_pib_pc_ppa,cantril,149,0.8400544168329402,9.999000099990002e-5,0.7763860230178021,0.8806576342012379,Ingreso (log PIB pc PPA),Escalera de Cantril
+capital_humano,esperanza_vida,136,0.7751013787510136,9.999000099990002e-5,0.700340243853387,0.8273872475712917,Educación (capital humano),Esperanza de vida
+capital_humano,mortalidad_5,135,-0.8517440018081198,9.999000099990002e-5,-0.8870970532804893,-0.7963163717343904,Educación (capital humano),Mortalidad de menores de 5
+capital_humano,cantril,137,0.7468170702111373,9.999000099990002e-5,0.6665856147175896,0.8147960615044532,Educación (capital humano),Escalera de Cantril
+esperanza_vida,mortalidad_5,161,-0.9223889975219978,9.999000099990002e-5,-0.9479285463750601,-0.8815446540627819,Esperanza de vida,Mortalidad de menores de 5
+esperanza_vida,cantril,150,0.7874252188986178,9.999000099990002e-5,0.7132614600744884,0.8398346676421182,Esperanza de vida,Escalera de Cantril
+mortalidad_5,cantril,149,-0.7909119272580939,9.999000099990002e-5,-0.8331253286783913,-0.7311685414358671,Mortalidad de menores de 5,Escalera de Cantril

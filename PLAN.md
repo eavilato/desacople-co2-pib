@@ -13,5 +13,6 @@ El 8 de diciembre el proyecto se rehízo desde cero usando solo métodos del tem
 | Relaciones entre variables (`05`) | Hecho |
 | Correr los scripts 01 a 05 en la Mac y renderizar informe y diapositivas | Hecho (8 dic) |
 | Auditorías del 8 dic (Vera y Codex) y primer corte de correcciones: fósiles > 100 %, regla de salud, educación y multiplicidad, comparación de consumo, figuras, CO₂ | Hecho (9 dic) |
+| Correlaciones entre ingreso, educación, salud y bienestar; propuesta actualizada; retoques de texto | Hecho (9 dic) |
 | Revisar el texto contra las cifras, ensayar la presentación de 20 minutos | Pendiente |
 | Entrega (10 de diciembre) | |
