@@ -65,3 +65,10 @@ seis <- bind_rows(el_todos, el_sin20) |> filter(iso3c %in% sel) |>
 write_csv(seis, "output/tables/elasticidad_seis_paises.csv")
 print(seis)
 message(sprintf("Países con elasticidad < 1: %d de %d", sum(el_todos$beta < 1), nrow(el_todos)))
+
+# 4. Comprobación: elasticidad con efectos fijos de país (solo variación dentro de cada país)
+fe <- \(d) coef(lm(crec_co2 ~ crec_pib + factor(iso3c), data = d))[["crec_pib"]]
+ef <- tibble(caso = c("Todos los años (2001-2022)", "Sin 2020"),
+             efectos_fijos = c(fe(panel), fe(filter(panel, year != 2020))))
+write_csv(ef, "output/tables/elasticidad_efectos_fijos.csv")
+print(ef)
