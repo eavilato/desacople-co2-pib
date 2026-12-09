@@ -121,7 +121,7 @@ print(bp)
 
 # 5. Gibbs sin covariables y máxima verosimilitud --------------------------------------
 dd <- paises |> drop_na(beta_mco, se)
-cad <- map(1:4, \(s) gibbs_jerarquico(dd$beta_mco, dd$se, matrix(1, nrow(dd), 1, dimnames = list(NULL, "mu")), 6000, 1000, semilla = 100 + s))
+cad <- map(1:4, \(s) gibbs_jerarquico(dd$beta_mco, dd$se, matrix(1, nrow(dd), 1, dimnames = list(NULL, "mu")), 6000, 1000, semilla = 100 + s, disperso = TRUE))
 tr <- map_dfr(1:4, \(i) tibble(it = seq_along(cad[[i]]$tau2), cadena = factor(i), mu = cad[[i]]$gamma[, 1], tau = sqrt(cad[[i]]$tau2))) |>
   pivot_longer(c(mu, tau), names_to = "par", values_to = "valor")
 p <- ggplot(tr, aes(it, valor, color = cadena)) + geom_line(linewidth = .2, alpha = .8) + facet_wrap(~par, scales = "free_y") +
@@ -165,8 +165,9 @@ pl <- paises |> select(iso3c, beta_post, dlog_int, all_of(names(x_vars)[1:6])) |
   mutate(x = factor(x_vars[x], levels = x_vars[1:6]), y = y_vars[y])
 p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .45, size = 1.2, na.rm = TRUE) +
   geom_smooth(method = "loess", se = FALSE, color = "firebrick", linewidth = .8, formula = y ~ x, na.rm = TRUE) +
-  facet_grid(y ~ x, scales = "free", labeller = label_wrap_gen(18)) + labs(x = NULL, y = NULL) + tema + theme(strip.text = element_text(size = 8))
-ggsave("output/figures/simpl_bivariadas.png", p, width = 12, height = 5.5, dpi = 150)
+  facet_grid(y ~ x, scales = "free", labeller = label_wrap_gen(16)) + labs(x = NULL, y = NULL) +
+  theme_minimal(base_size = 15) + theme(strip.text = element_text(size = 13, face = "bold"), axis.text = element_text(size = 11))
+ggsave("output/figures/simpl_bivariadas.png", p, width = 12, height = 6.5, dpi = 200)
 
 # 7. Coeficientes H1 a H5 (bayesianos, del modelo con covariables) -------------------------
 g <- read_csv("output/tables/gibbs_gamma.csv", show_col_types = FALSE) |> filter(hipotesis != "intercepto") |>

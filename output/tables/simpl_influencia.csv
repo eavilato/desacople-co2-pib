@@ -1,2 +1,2 @@
-paises,cook_mayor_1,cook_mayor_4n,mediana_max_cambio_beta
-164,28,148,0.304
+paises,cook_mayor_1,cook_mayor_4n,mediana_max_cambio_beta,mediana_autocor_1,autocor_abs_mayor_04,bp_p_menor_005,mediana_razon_se_hc1,razon_se_hc1_mayor_15
+164,28,148,0.304,-0.126,16,9,0.87,0

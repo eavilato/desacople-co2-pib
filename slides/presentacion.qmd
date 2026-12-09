@@ -2,14 +2,26 @@
 title: "¿Se desacopla el CO2 del crecimiento económico?"
 subtitle: "Panel de 164 países, 2000 a 2022"
 author: "Enrique Avila Torres"
-date: 2026-12-11
+date: 2026-12-10
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 format:
   revealjs:
     slide-number: true
     footer: "Estadística Aplicada, Maestría en Ciencias Computacionales"
+execute:
+  echo: false
+  warning: false
 ---
+
+```{r}
+#| include: false
+library(tidyverse)
+leer_tabla <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FALSE)
+diag <- leer_tabla("gibbs_diagnosticos.csv"); vred <- leer_tabla("gibbs_varianza_explicada.csv")
+reml <- leer_tabla("explicacion_reml.csv"); biv <- leer_tabla("simpl_bivariadas.csv"); mx <- leer_tabla("extra_mexico.csv")
+mle <- leer_tabla("simpl_mle_vs_bayes.csv")
+```
 
 ## Pregunta
 
@@ -45,13 +57,13 @@ $\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(\mu,\tau^2)$
 
 ![](../output/figures/simpl_contraccion.png){fig-align="center" width="52%"}
 
-Gibbs: $\mu=0.73$, $\tau=0.30$; coincide con máxima verosimilitud
+Gibbs: $\mu=$ `r sprintf("%.2f", mle$posterior_media[1])`, $\tau=$ `r sprintf("%.2f", mle$posterior_media[2])`; coincide con máxima verosimilitud
 
 ## Convergencia
 
 ![](../output/figures/simpl_trazas.png){fig-align="center" width="85%"}
 
-Cuatro cadenas independientes que se mezclan bien ($\hat R\le1.012$)
+Cuatro cadenas con inicios dispersos que se mezclan bien ($\hat R\le$ `r sprintf("%.3f", max(diag$rhat))`)
 
 ## Simulación
 
@@ -64,15 +76,16 @@ Cuatro cadenas independientes que se mezclan bien ($\hat R\le1.012$)
 ![](../output/figures/simpl_bivariadas.png){fig-align="center"}
 
 - $\beta$ casi no se relaciona con ingreso, educación ni bienestar
+- Más energía fósil va con una $\beta$ algo *menor* ($\rho=$ `r sprintf("%.2f", biv$rho[biv$x == "fosil_pct" & biv$y == "beta_post"])`), pero desaparece con controles
 - Ricos y educados redujeron más su intensidad de carbono ($\rho\approx-0.7$, permutación $p<0.001$)
 
 ## Hipótesis fijadas de antemano (H1 a H5)
 
 ![](../output/figures/simpl_coeficientes.png){fig-align="center" width="70%"}
 
-- Solo el ingreso (H5) cumple la regla: $\gamma=-0.12$ por desviación estándar, Holm 0.044; frágil (p>0.05 en 2 de 4 robusteces)
-- Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm; mezcla fósil (H1): nula
-- Las covariables reducen $\tau^2$ en 52%
+- Solo el ingreso (H5) cumple la regla: $\gamma=$ `r sprintf("%.2f", reml$gamma[5])` por desviación estándar, Holm `r sprintf("%.3f", reml$p_holm[5])`; frágil (p>0.05 en 2 de 4 robusteces)
+- Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm; mezcla fósil (H1): nula al controlar por las demás
+- Las covariables reducen $\tau^2$ en `r round(vred$reduccion_pct)`%, pero con IC 95% de `r round(vred$reduccion_ic_inf)`% a `r round(vred$reduccion_ic_sup)`%: muy incierto
 
 ## Sensibilidad a la fuente
 
@@ -80,6 +93,20 @@ Cuatro cadenas independientes que se mezclan bien ($\hat R\le1.012$)
 
 - Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB
 - Con CO2 de consumo la mediana de $\beta_i$ pasa a 1.08
+
+## México
+
+- Elasticidad $\beta=$ `r sprintf("%.2f", mx$beta_post[1])` (IC creíble `r sprintf("%.2f", mx$ic_inf[1])` a `r sprintf("%.2f", mx$ic_sup[1])`): igual a la mediana de sus diez pares por ingreso (`r sprintf("%.2f", median(mx$beta_post[-1]))`)
+- 2000-2022: el PIB creció `r round(100 * (exp(mx$dlog_pib[1]) - 1))`% y el CO2 `r round(100 * (exp(mx$dlog_co2[1]) - 1))`% → **desacople relativo**, no absoluto
+- Corto plazo: un año con 2 puntos más de crecimiento va con unos `r sprintf("%.1f", 2 * mx$beta_post[1])` puntos más de CO2
+
+## Implicaciones de política
+
+- El crecimiento no condena a más CO2: 1 de cada 4 países lo redujo mientras crecía
+- Pero en el país típico cada punto de PIB aún trae ~0.7 puntos de CO2: el desacople no llega solo con el crecimiento
+- Los que más separaron CO2 y PIB son los más ricos y educados; no se encontró una variable "palanca" robusta (solo el ingreso, y frágil)
+- Para México: cumplir sus metas mientras crece exige políticas que bajen la tendencia de sus emisiones; esperar a que el ingreso lo resuelva no basta
+- Cautela: asociaciones entre países, no efectos causales
 
 ## Conclusiones
 

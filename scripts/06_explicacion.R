@@ -90,13 +90,16 @@ post <- read_csv("output/tables/gibbs_beta_paises.csv", show_col_types = FALSE)
 bien <- inner_join(post, cov, by = "iso3c")
 resultados <- c("cambio_esperanza_vida", "cambio_log_mortalidad5", "cambio_idh")
 bienestar <- map_dfr(resultados, \(v) {
-  d <- bien |> drop_na(all_of(v), beta_post, esperanza_vida_2000, log_pib_pc_ppa)
+  # Spearman con todos los países que tienen el resultado (misma muestra que la tabla
+  # bivariada del script 11); la regresión con controles usa los que además tienen controles.
+  d0 <- bien |> drop_na(all_of(v), beta_post)
+  d <- d0 |> drop_na(esperanza_vida_2000, log_pib_pc_ppa)
   ini <- if (v == "cambio_idh") "idh_2000" else "esperanza_vida_2000"
   d <- d |> drop_na(all_of(ini))
   m <- lm(reformulate(c("beta_post", ini, "log_pib_pc_ppa"), v), data = d)
-  tibble(resultado = v, n = nrow(d),
-         spearman_beta = cor(d$beta_post, d[[v]], method = "spearman"),
-         spearman_p_relativo = cor(d$p_beta_menor_1, d[[v]], method = "spearman"),
+  tibble(resultado = v, n_spearman = nrow(d0), n = nrow(d),
+         spearman_beta = cor(d0$beta_post, d0[[v]], method = "spearman"),
+         spearman_p_relativo = cor(d0$p_beta_menor_1, d0[[v]], method = "spearman"),
          coef_beta_control = coef(m)["beta_post"],
          ee_control = summary(m)$coefficients["beta_post", 2],
          p_control = summary(m)$coefficients["beta_post", 4])

@@ -4,7 +4,7 @@ author: "Enrique Avila Torres"
 date: "27 de noviembre de 2026 (actualizada el 28 de noviembre)"
 ---
 
-**Curso:** Estadística Aplicada, Maestría en Ciencias Computacionales (MCD). **Modalidad:** individual. **Entrega:** 11 de diciembre de 2026.
+**Curso:** Estadística Aplicada, Maestría en Ciencias Computacionales (MCD). **Modalidad:** individual. **Entrega:** 10 de diciembre de 2026.
 
 ## Motivación
 
