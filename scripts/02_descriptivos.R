@@ -89,13 +89,16 @@ etiquetas <- if (requireNamespace("ggrepel", quietly = TRUE)) {
 p <- ggplot(mutate(paises, clase = factor(clase, levels = orden)), aes(dlog_pib, dlog_co2)) +
   geom_abline(slope = 1, intercept = 0, linetype = 2, color = "grey50") +
   geom_hline(yintercept = 0, color = "grey70") +
-  geom_point(aes(color = clase), alpha = .75, size = 1.3) +
+  geom_point(aes(color = clase, shape = clase), alpha = .75, size = 1.3) +
   etiquetas +
-  scale_color_manual(values = c(absoluto = "#1b7837", relativo = "#7fbf7b",
-                                `sin desacople` = "#d6604d", `PIB no crece` = "grey50"),
+  # paleta Okabe-Ito (apta para daltónicos) y forma distinta por clase
+  scale_color_manual(values = c(absoluto = "#0072B2", relativo = "#56B4E9",
+                                `sin desacople` = "#D55E00", `PIB no crece` = "grey50"),
+                     breaks = orden) +
+  scale_shape_manual(values = c(absoluto = 16, relativo = 17, `sin desacople` = 15, `PIB no crece` = 4),
                      breaks = orden) +
   labs(x = "Cambio log del PIB, 2000-2022",
-       y = expression("Cambio log del " * CO[2] * ", 2000-2022"), color = NULL) +
+       y = expression("Cambio log del " * CO[2] * ", 2000-2022"), color = NULL, shape = NULL) +
   tema + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0)) +
   guides(color = guide_legend(nrow = 1, override.aes = list(size = 2)))
 ggsave("output/figures/fig2_desacople.png", p, width = 4.0, height = 2.7, dpi = 300)
