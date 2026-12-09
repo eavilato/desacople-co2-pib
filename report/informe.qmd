@@ -16,6 +16,10 @@ format:
     fontsize: 10pt
     geometry: margin=2cm
     code-overflow: wrap
+    include-in-header:
+      text: |
+        \usepackage{fvextra}
+        \DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\}}
   html: default
 execute:
   echo: false
@@ -28,7 +32,7 @@ library(tidyverse)
 t_ <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FALSE)
 desc <- t_("descriptivas.csv"); niv <- t_("desacople_niveles.csv"); agr <- t_("elasticidad_agrupada.csv")
 seis <- t_("elasticidad_seis_paises.csv"); mv <- t_("mv_vs_gibbs.csv"); rel <- t_("relaciones.csv")
-gp <- t_("gibbs_paises.csv"); rh <- t_("gibbs_rhat.csv"); mu <- t_("muestra.csv"); ep <- t_("elasticidad_paises.csv")
+gp <- t_("gibbs_paises.csv"); rh <- t_("gibbs_rhat.csv"); mu <- t_("muestra.csv"); ep <- t_("elasticidad_paises.csv"); ef <- t_("elasticidad_efectos_fijos.csv")
 exc <- t_("excluidos.csv"); cmp <- t_("incluidos_vs_excluidos.csv")
 cm_ <- \(g, v) cmp[[v]][cmp$grupo == g]
 miles <- \(x) format(round(x), big.mark = ",", scientific = FALSE)
@@ -154,7 +158,7 @@ En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con e
 2. En un año típico, 1% más de PIB va con `r sprintf("%.2f", agr$estimado[3])` a `r sprintf("%.2f", agr$estimado[1])`% más de CO~2~ (sin y con 2020), con mucha variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`). El modelo bayesiano y la máxima verosimilitud coinciden.
 3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual casi no se relaciona con esas variables, salvo con la proporción de fósiles y con signo contrario al esperado. El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
 
-**Limitaciones.** Son asociaciones entre países, no efectos causales. El bootstrap remuestrea los 22 años de cada país como si fueran independientes; la elasticidad agrupada mezcla variación dentro y entre países; el modelo de dos niveles toma el error estándar como conocido. Las 12 correlaciones son exploratorias, sin ajuste por multiplicidad. El desacople depende del año final y de si el CO~2~ se mide por producción o por consumo.
+**Limitaciones.** Son asociaciones entre países, no efectos causales. El bootstrap remuestrea los 22 años de cada país como si fueran independientes; la elasticidad agrupada (`r sprintf("%.2f", agr$estimado[1])`) es una pendiente sin efectos fijos de país y mezcla variación dentro y entre países (con efectos fijos sale `r sprintf("%.3f", ef$efectos_fijos[1])`); el modelo de dos niveles toma el error estándar como conocido. Las 12 correlaciones son exploratorias, sin ajuste por multiplicidad. El desacople depende del año final y de si el CO~2~ se mide por producción o por consumo.
 
 # Referencias {.unnumbered}
 
