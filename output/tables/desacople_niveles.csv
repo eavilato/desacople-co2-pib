@@ -3,6 +3,10 @@ base,PIB no crece,6,164,3.658536585365854
 base,absoluto,42,164,25.609756097560975
 base,relativo,81,164,49.390243902439025
 base,sin desacople,35,164,21.341463414634145
+base_mismos_consumo,PIB no crece,2,118,1.694915254237288
+base_mismos_consumo,absoluto,34,118,28.8135593220339
+base_mismos_consumo,relativo,62,118,52.54237288135593
+base_mismos_consumo,sin desacople,20,118,16.949152542372882
 consumo,PIB no crece,2,118,1.694915254237288
 consumo,absoluto,24,118,20.338983050847457
 consumo,relativo,60,118,50.847457627118644
