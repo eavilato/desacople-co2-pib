@@ -41,5 +41,6 @@ p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = .9, na.rm = TRUE) +
               formula = y ~ x, na.rm = TRUE) +
   facet_grid(y ~ x, scales = "free", switch = "both") +
   labs(x = NULL, y = NULL) + theme_minimal(base_size = 9) +
-  theme(strip.placement = "outside", strip.text = element_text(face = "bold"))
-ggsave("output/figures/fig5_relaciones.png", p, width = 4.6, height = 3.3, dpi = 300)
+  theme(strip.placement = "outside", strip.text = element_text(face = "bold"),
+        axis.text = element_text(size = 8))
+ggsave("output/figures/fig5_relaciones.png", p, width = 4.4, height = 3.0, dpi = 300)
