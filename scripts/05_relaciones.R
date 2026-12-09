@@ -18,7 +18,7 @@ x_vars <- c(log_pib_pc_ppa = "Ingreso (log PIB per cápita PPA)",
             esperanza_vida = "Esperanza de vida 2020-22",
             idh = "IDH 2020-22",
             cantril = "Escalera de Cantril 2015-24")
-y_vars <- c(beta_post = "Elasticidad β", dlog_intensidad = "Cambio en intensidad de carbono")
+y_vars <- c(beta_post = "Elasticidad", dlog_intensidad = "Cambio en intensidad de carbono")
 
 rel <- expand_grid(x = names(x_vars), y = names(y_vars)) |>
   mutate(res = map2(x, y, \(a, b) cor_permutacion(paises[[a]], paises[[b]]))) |>
