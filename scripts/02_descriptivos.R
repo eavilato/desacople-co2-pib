@@ -9,7 +9,7 @@ panel <- readRDS("data/processed/panel.rds")
 paises <- read_csv("output/tables/paises.csv", show_col_types = FALSE)
 # Las figuras se guardan al tamaño en que se imprimen en el informe (pulgadas), con letra de
 # 9 pt, para que el texto se lea igual que el cuerpo. CO2 se escribe con subíndice (plotmath).
-tema <- theme_minimal(base_size = 9)
+tema <- theme_minimal(base_size = 9) + theme(axis.text = element_text(size = 8))
 
 # 1. Tabla de variables con medidas descriptivas ---------------------------------------
 vars <- c(co2_2022 = "CO₂ total 2022 (Mt)",
@@ -49,7 +49,7 @@ p <- ggplot(h, aes(value)) +
   geom_histogram(bins = 25, fill = "grey55", color = "white") +
   facet_wrap(~name, scales = "free", ncol = 3, labeller = label_parsed) +
   labs(x = NULL, y = "Número de países") + tema
-ggsave("output/figures/fig1_histogramas.png", p, width = 6.3, height = 3.1, dpi = 300)
+ggsave("output/figures/fig1_histogramas.png", p, width = 6.3, height = 2.7, dpi = 300)
 
 # 2. Desacople en niveles: base y tres variantes de sensibilidad ----------------------------
 clasificar <- function(dlog_co2, dlog_pib) {
@@ -98,4 +98,4 @@ p <- ggplot(mutate(paises, clase = factor(clase, levels = orden)), aes(dlog_pib,
        y = expression("Cambio log del " * CO[2] * ", 2000-2022"), color = NULL) +
   tema + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0)) +
   guides(color = guide_legend(nrow = 1, override.aes = list(size = 2)))
-ggsave("output/figures/fig2_desacople.png", p, width = 4.2, height = 3.1, dpi = 300)
+ggsave("output/figures/fig2_desacople.png", p, width = 4.0, height = 2.9, dpi = 300)

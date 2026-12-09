@@ -11,7 +11,7 @@ source("R/funciones.R")
 set.seed(1105)
 d <- read_csv("output/tables/elasticidad_paises.csv", show_col_types = FALSE) |>
   filter(caso == "todos", is.finite(beta), is.finite(ee), ee > 0)
-tema <- theme_minimal(base_size = 9)   # figuras al tamaño impreso
+tema <- theme_minimal(base_size = 9) + theme(axis.text = element_text(size = 8))   # figuras al tamaño impreso
 
 # 1. Máxima verosimilitud ---------------------------------------------------------------
 mv <- mv_normal(d$beta, d$ee)
@@ -52,7 +52,7 @@ p <- ggplot(post, aes(beta, beta_post, color = ee)) +
   scale_color_viridis_c(option = "plasma", end = .9, name = "Error est.\nbootstrap") +
   coord_cartesian(xlim = c(-1, 3)) +
   labs(x = "Elasticidad directa del país", y = "Media posterior") + tema
-ggsave("output/figures/fig4_contraccion.png", p, width = 3.4, height = 2.4, dpi = 300)
+ggsave("output/figures/fig4_contraccion.png", p, width = 3.4, height = 2.2, dpi = 300)
 
 tr <- map_dfr(seq_along(cad), \(i) tibble(it = seq_along(cad[[i]]$mu), cadena = factor(i),
                                           mu = cad[[i]]$mu, tau = cad[[i]]$tau)) |>
