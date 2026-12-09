@@ -1,7 +1,0 @@
-hipotesis,variable,media,ic_inf,ic_sup,p_mayor_0,rhat,ess
-intercepto,intercepto,0.7569,0.6865,0.8267,1,1,2209
-H1,fosil_pct_eia,-0.0115,-0.08811,0.06295,0.3864,1.001,2697
-H2,rentas_recursos_pct,-0.08963,-0.1769,-0.001724,0.023,1.002,3712
-H3,democracia_liberal,0.09916,0.002275,0.195,0.9772,1.001,3181
-H4,servicios_pct,0.07873,-0.02914,0.1865,0.9236,1.003,3026
-H5,log_pib_pc_ppa,-0.1248,-0.2173,-0.02927,0.00595,1.001,2408
