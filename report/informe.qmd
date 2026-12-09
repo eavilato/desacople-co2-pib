@@ -92,7 +92,7 @@ tibble(Clase = c("Desacople absoluto (el CO2 bajó)", "Desacople relativo (creci
 
 De 2000 a 2022, **`r n_("base", "absoluto")` de `r sum(niv$n[niv$variante == "base"])` países redujeron su CO2 mientras su PIB crecía**, y `r n_("base", "relativo")` más lo hicieron de forma relativa. El resultado depende de cómo se mida. Si el periodo termina en 2019, antes de la pandemia, los casos de desacople absoluto bajan a `r n_("hasta_2019", "absoluto")`, porque parte del desacople hasta 2022 refleja la caída del CO2 en 2020. Con el CO2 de consumo, que incluye el emitido al producir lo que el país importa, bajan a `r n_("consumo", "absoluto")` de `r sum(niv$n[niv$variante == "consumo"])` países con dato: parte de la reducción territorial es CO2 trasladado a otros países. México aparece con desacople relativo.
 
-![Cambio acumulado del CO2 contra el del PIB, 2000-2022. Bajo el eje horizontal el CO2 bajó; bajo la línea punteada creció menos que el PIB](../output/figures/fig2_desacople.png){width=54%}
+![Cambio acumulado del CO2 contra el del PIB, 2000-2022. Bajo el eje horizontal el CO2 bajó; bajo la línea punteada creció menos que el PIB](../output/figures/fig2_desacople.png){width=44%}
 
 ## Elasticidad CO2-PIB con bootstrap
 
@@ -145,7 +145,7 @@ En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con e
 2. En un año típico, 1% más de PIB va con `r sprintf("%.2f", agr$estimado[3])` a `r sprintf("%.2f", agr$estimado[1])`% más de CO2 (sin y con 2020), con mucha variación entre países ($\tau\approx$ `r sprintf("%.2f", mv$media_posterior[2])`). El modelo bayesiano y la máxima verosimilitud coinciden.
 3. Los países con más ingreso, educación, salud y bienestar redujeron más su intensidad de carbono. Su elasticidad anual, en cambio, casi no cambia con el ingreso, la salud ni el bienestar; solo tiene asociaciones débiles con la educación (positiva) y con la proporción de fósiles (negativa). El desacople parece más una tendencia de largo plazo asociada al desarrollo que una respuesta al ciclo económico.
 
-**Limitaciones.** Son asociaciones entre países, no efectos causales: los países ricos pueden haber trasladado producción contaminante a otros países, como sugiere el CO2 de consumo. Cada elasticidad usa 22 observaciones, y el modelo de dos niveles toma el error estándar bootstrap como conocido y supone que las elasticidades vienen de una normal común. Las medidas de desacople dependen de las fechas y de si el CO2 se mide por producción o por consumo. La escalera de Cantril es un promedio de 2015-24, posterior a parte del periodo de las emisiones. Un país sin dato de una variable queda fuera de esa correlación.
+**Limitaciones.** Son asociaciones entre países, no efectos causales: los países ricos pueden haber trasladado producción contaminante a otros países, como sugiere el CO2 de consumo. Cada elasticidad usa 22 observaciones, y el modelo de dos niveles toma el error estándar bootstrap como conocido y supone una normal común. El desacople depende de las fechas y de si el CO2 se mide por producción o por consumo. La escalera de Cantril es un promedio de 2015-24, y un país sin dato de una variable queda fuera de esa correlación.
 
 # Declaración de uso de herramientas de IA {.unnumbered}
 
