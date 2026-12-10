@@ -1,0 +1,123 @@
+---
+title: "Material complementario"
+subtitle: "¿Se desacopla el CO~2~ del crecimiento económico? Panel de 164 economías, 2000 a 2022"
+author: "Enrique Avila Torres"
+date: 2026-12-09
+date-format: "D [de] MMMM [de] YYYY"
+lang: es
+abstract: |
+  Diagnósticos y análisis de sensibilidad que acompañan al informe y quedan fuera de sus 6 páginas: (A) trazas del muestreador de Gibbs, (B) países excluidos de la muestra y (C) bootstrap por bloques. Las secciones citadas (5.2, 5.3) son las del informe. El código R que produce todo esto está en el documento aparte *Código R* (codigo.pdf) y en github.com/eavilato/desacople-co2-pib.
+format:
+  pdf:
+    pdf-engine: xelatex
+    toc: false
+    number-sections: false
+    fig-pos: "H"
+    fontsize: 10pt
+    geometry: margin=2cm
+  html: default
+execute:
+  echo: false
+  warning: false
+---
+
+```{r}
+#| include: false
+library(tidyverse)
+t_ <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FALSE)
+desc <- t_("descriptivas.csv"); niv <- t_("desacople_niveles.csv"); agr <- t_("elasticidad_agrupada.csv")
+seis <- t_("elasticidad_seis_paises.csv"); mv <- t_("mv_vs_gibbs.csv"); rel <- t_("relaciones.csv")
+gp <- t_("gibbs_paises.csv"); cd <- t_("correlaciones_desarrollo.csv"); rh <- t_("gibbs_rhat.csv"); mu <- t_("muestra.csv"); ep <- t_("elasticidad_paises.csv"); ef <- t_("elasticidad_efectos_fijos.csv")
+exc <- t_("excluidos.csv"); cmp <- t_("incluidos_vs_excluidos.csv")
+bq_ac <- t_("bloques_autocorrelacion.csv"); bq_c <- t_("bloques_comparacion.csv"); bq_a <- t_("bloques_agrupada.csv")
+bq_g <- t_("bloques_gibbs.csv"); bq_s <- t_("bloques_simulacion.csv")
+ac_ <- \(m) bq_ac$valor[bq_ac$medida == m]
+bqa_ <- \(c, m) filter(bq_a, caso == c, metodo == m)
+ic_ <- \(d) sprintf("[%.2f, %.2f]", d$ic_inf, d$ic_sup)
+cm_ <- \(g, v) cmp[[v]][cmp$grupo == g]
+miles <- \(x) format(round(x), big.mark = ",", scientific = FALSE)
+d_ <- \(v, s = "mediana") desc[[s]][str_detect(desc$variable, fixed(v))]
+n_ <- \(v, c) niv$n[niv$variante == v & niv$clase == c]
+tot <- \(v) sum(niv$n[niv$variante == v])
+r_ <- \(x, y = "beta_post", s = "rho") rel[[s]][rel$x == x & rel$y == y]
+pp <- \(p) ifelse(p < 0.001, "< 0.001", sprintf("%.3f", p))
+pq <- \(p) ifelse(p < 0.001, "< 0.001", sprintf("= %.3f", p))   # para el texto
+pa <- t_("paises.csv") |> left_join(select(gp, iso3c, beta_d = beta), by = "iso3c")
+rd_ <- \(v) cor(pa$beta_d, pa[[v]], method = "spearman", use = "complete.obs")   # con la elasticidad directa
+tau_k <- \(k) { s <- gp$ee * k   # tau de máxima verosimilitud si los errores estándar fueran k veces los usados
+  o <- optim(c(0.7, log(0.25)), \(q) -sum(dnorm(gp$beta, q[1], sqrt(s^2 + exp(2 * q[2])), log = TRUE))); exp(o$par[2]) }
+fuertes <- rel |> filter(p_perm < 0.001)
+```
+
+# A. Trazas del muestreador de Gibbs
+
+Trazas de $\mu$ (izquierda) y $\tau$ (derecha) para las cuatro cadenas con inicios dispersos del modelo de dos niveles (sección 5.3 del informe); es una gráfica de diagnóstico y no se numera entre las figuras del informe. El $\hat R$ de Gelman-Rubin es `r sprintf("%.3f", rh$rhat[1])` para $\mu$ y `r sprintf("%.3f", rh$rhat[2])` para $\tau$, y el tamaño efectivo de muestra (paquete coda, las cuatro cadenas juntas) es `r miles(rh$ess[1])` y `r miles(rh$ess[2])` de `r miles(rh$iteraciones[1])` iteraciones: la cadena de $\tau$ está más autocorrelacionada, pero su tamaño efectivo basta para la media y el intervalo de la Tabla 4 del informe.
+
+![](../output/figures/trazas_gibbs.png){width=90%}
+
+# B. Países excluidos
+
+```{r}
+fila <- \(m, a, b, g) c(m, ifelse(is.na(cm_("Incluidos", a)), "", g(cm_("Incluidos", a), cm_("Incluidos", b))),
+                       ifelse(is.na(cm_("Excluidos", a)), "", g(cm_("Excluidos", a), cm_("Excluidos", b))))
+riq <- \(f) \(g, v) sprintf("%s (%s a %s)", f(cm_(g, paste0(v, "_mediana"))), f(cm_(g, paste0(v, "_q1"))), f(cm_(g, paste0(v, "_q3"))))
+ftab <- \(v, f) c(riq(f)("Incluidos", v), riq(f)("Excluidos", v))
+tibble(Medida = c("Países", "Población 2022, miles: mediana (Q1 a Q3)", "Porcentaje de la población de 2022",
+                  "Porcentaje del CO~2~ de 2022", "CO~2~ per cápita 2022, t: mediana (Q1 a Q3)",
+                  "PIB per cápita PPA 2000-22, USD: mediana (Q1 a Q3)", "Países con PIB per cápita del Banco Mundial")) |>
+  bind_cols(as_tibble(rbind(
+    c(cm_("Incluidos", "paises"), cm_("Excluidos", "paises")),
+    ftab("poblacion", \(x) miles(x / 1e3)),
+    sprintf("%.1f", c(cm_("Incluidos", "pct_poblacion"), cm_("Excluidos", "pct_poblacion"))),
+    sprintf("%.1f", c(cm_("Incluidos", "pct_co2"), cm_("Excluidos", "pct_co2"))),
+    ftab("co2_pc", \(x) sprintf("%.1f", x)),
+    ftab("ingreso", miles),
+    c(cm_("Incluidos", "n_ingreso"), cm_("Excluidos", "n_ingreso"))), .name_repair = \(x) c("Incluidos", "Excluidos"))) |>
+  knitr::kable(caption = "Países incluidos y excluidos: medidas descriptivas (Q1 y Q3 son los cuartiles)", align = "lrr")
+```
+
+```{r}
+ex <- exc |> transmute(País = pais, `Población 2022 (miles)` = ifelse(is.na(poblacion_2022), "", miles(poblacion_2022 / 1e3)),
+                       Razón = str_replace_all(razon, "CO2", "CO~2~"))
+k <- ceiling(nrow(ex) / 2)
+izq <- ex[1:k, ]; der <- ex[(k + 1):nrow(ex), ]
+der <- bind_rows(der, tibble(País = rep("", k - nrow(der)), `Población 2022 (miles)` = "", Razón = ""))
+bind_cols(izq, der, .name_repair = "minimal") |>
+  knitr::kable(caption = "Países y territorios de OWID excluidos de la muestra. \"Sin PIB\": sin PIB de Maddison en 2000-2022; los nombres son los de OWID",
+               align = "lrllrl")
+```
+
+# C. Bootstrap por bloques
+
+El bootstrap de la sección 5.2 del informe remuestrea los años de cada país como si fueran independientes; Chihara y Hesterberg (2019, sec. 9.5) advierten que ese supuesto no se cumple con datos en el tiempo. Como comprobación se usó un **bootstrap por bloques móviles** (Künsch, 1989): en lugar de años sueltos se remuestrean, con reemplazo, bloques de $l$ años consecutivos, se pegan y se recortan a 22 años, y el intervalo es el mismo de percentiles. Con $l=1$ es el bootstrap original. Se tomó $l=3$, cercano a $n^{1/3}=22^{1/3}\approx 2.8$ (Hall, Horowitz y Jing, 1995), y se probaron $l=2$, 4 y 5.
+
+**Autocorrelación de los residuos.** La autocorrelación de orden 1 de los residuos de cada país tiene media `r sprintf("%.2f", ac_("r1 media de los residuos"))`, por debajo de la que se espera sin dependencia (`r sprintf("%.3f", ac_("r1 media esperada sin dependencia (permutación)"))`, con una prueba de permutación que reordena los años de cada país; $p$ `r pq(ac_("p de permutación bilateral, r1 media"))`). Es *negativa*: solo `r ac_("países con r1 > 2/sqrt(n)")` de los 164 países superan $2/\sqrt{22}$ y `r ac_("países con r1 < -2/sqrt(n)")` quedan por debajo de $-2/\sqrt{22}$; la de orden 2 tiene media `r sprintf("%.2f", ac_("r2 media de los residuos"))`. Lo que haría demasiado angostos los intervalos de años sueltos es la autocorrelación positiva, y no aparece.
+
+```{r}
+bq_c |> filter(caso == "todos") |>
+  transmute(Remuestreo = metodo, `Error est. mediano` = sprintf("%.3f", ee_mediana), `Anchura media del IC` = sprintf("%.2f", ancho_medio),
+            `IC entero bajo 1` = ic_sup_menor_1, `IC entero sobre 1` = ic_inf_mayor_1, `IC de México` = mex) |>
+  knitr::kable(caption = "Elasticidad por país (164 países, 2001-2022) según la unidad que se remuestrea, 2 000 remuestras", align = "lrrrrr")
+```
+
+```{r}
+c1 <- filter(bq_c, caso == "todos", l == 0); c3 <- filter(bq_c, caso == "todos", l == 3); c_ <- filter(bq_c, caso == "todos", l >= 2)
+cv <- \(e, l) sprintf("%.2f", bq_s$cobertura[bq_s$escenario == e & bq_s$l == l])
+g3 <- bq_g[bq_g$errores == "Bloques de 3 años", ]
+```
+
+**Elasticidad por país.** Con bloques de 3 años el error estándar mediano pasa de `r sprintf("%.3f", c1$ee_mediana)` a `r sprintf("%.3f", c3$ee_mediana)` y la anchura media del intervalo casi no cambia (`r sprintf("%.2f", c1$ancho_medio)` contra `r sprintf("%.2f", c3$ancho_medio)`). Los países con el intervalo entero por debajo de 1 pasan de `r c1$ic_sup_menor_1` a `r c3$ic_sup_menor_1`; según la longitud del bloque van de `r min(c_$ic_sup_menor_1)` a `r max(c_$ic_sup_menor_1)`, y solo con cambiar la semilla del bootstrap de años sueltos el conteo va de `r c1$ic_sup_menor_1` a `r bq_c$ic_sup_menor_1[bq_c$caso == "todos" & bq_c$l == 1]`. De los `r c3$cambian` países que cambian de lado entre los dos métodos, `r c3$cambian - c3$cambian_lejos` tienen el extremo superior a menos de 0.1 de 1 con alguno de los dos. Sin 2020 el resultado es parecido.
+
+**Simulación.** Para saber cuál intervalo es más confiable con 22 años, se simularon 2 000 países con $y_t = 0.7\,x_t + e_t$ y $x_t$, $e_t$ autorregresivos de orden 1. La cobertura del intervalo al 95% con años sueltos fue `r cv("Sin dependencia", 1)` sin dependencia y `r cv("Como los datos", 1)` con las autocorrelaciones medias de los datos; con bloques de 3 años fue `r cv("Sin dependencia", 3)` y `r cv("Como los datos", 3)`. Los bloques solo ayudan con autocorrelación fuerte (0.5 en ambas series: `r cv("Dependencia fuerte", 3)` contra `r cv("Dependencia fuerte", 1)`). Con 22 años hay apenas 8 bloques por remuestra y el bootstrap por bloques pierde más cobertura de la que gana.
+
+**Elasticidad agrupada.** El bootstrap de la elasticidad agrupada (sección 5.2 del informe) remuestrea países completos, así que ya conserva la dependencia entre los años de cada país. Lo que no cubre son los choques comunes a todos los países en un mismo año. Remuestrear años del calendario, los mismos para todos los países, da `r ic_(bqa_("Todos los años (2001-2022)", "Años del calendario sueltos"))` con años sueltos y `r ic_(bqa_("Todos los años (2001-2022)", "Bloques de 3 años del calendario"))` con bloques de 3, contra `r ic_(bqa_("Todos los años (2001-2022)", "Países completos (03)"))`. Sin 2020 la diferencia se reduce (`r ic_(bqa_("Sin 2020", "Bloques de 3 años del calendario"))` contra `r ic_(bqa_("Sin 2020", "Países completos (03)"))`). En todos los casos el intervalo queda por debajo de 1.
+
+**Modelo de dos niveles.** Con los errores estándar de bloques, $\mu$ pasa de `r sprintf("%.3f", mv$media_posterior[1])` (sección 5.3 del informe) a `r sprintf("%.3f", g3$mu_post)` y $\tau$ de `r sprintf("%.3f", mv$media_posterior[2])` a `r sprintf("%.3f", g3$tau_post)`. Los países con probabilidad posterior mayor a 0.9 de tener elasticidad menor a 1 pasan de `r sum(gp$p_menor_1 > 0.9)` a `r g3$p_menor_1_mayor_09`: con `r sum(gp$p_menor_1 > 0.8 & gp$p_menor_1 <= 0.9)` países entre 0.8 y 0.9, ese conteo es sensible al umbral y a cambios pequeños en $\tau$. Además, un país sin datos ya tendría probabilidad `r sprintf("%.2f", pnorm(1, mv$media_posterior[1], mv$media_posterior[2]))` con el propio modelo, así que el umbral 0.9 apenas la supera; con 0.95 son `r sum(gp$p_menor_1 > 0.95)` países.
+
+**Decisión.** Se mantiene el bootstrap de años sueltos como análisis principal: los residuos no tienen la autocorrelación positiva que lo invalidaría, los bloques dan intervalos casi iguales y, con 22 años, cubren peor. Tampoco el intervalo de años sueltos llega al 95% nominal (cubre alrededor de `r sprintf("%.0f", 100 * as.numeric(cv("Sin dependencia", 1)))`% en la simulación), así que los intervalos por país son algo angostos. El conteo de países con desacople relativo claro (intervalo bajo 1) se reporta como aproximado, porque depende del método y de la semilla en unos pocos países cerca del umbral.
+
+# Referencias
+
+- Chihara, L. y Hesterberg, T. (2019). *Mathematical Statistics with Resampling and R* (2.ª ed.). Wiley.
+- Hall, P., Horowitz, J. L. y Jing, B.-Y. (1995). On blocking rules for the bootstrap with dependent data. *Biometrika*, 82(3), 561-574.
+- Künsch, H. R. (1989). The jackknife and the bootstrap for general stationary observations. *The Annals of Statistics*, 17(3), 1217-1241.

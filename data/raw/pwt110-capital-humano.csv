@@ -1,0 +1,6291 @@
+countrycode,country,year,hc
+ABW,Aruba,1990,
+ABW,Aruba,1991,
+ABW,Aruba,1992,
+ABW,Aruba,1993,
+ABW,Aruba,1994,
+ABW,Aruba,1995,
+ABW,Aruba,1996,
+ABW,Aruba,1997,
+ABW,Aruba,1998,
+ABW,Aruba,1999,
+ABW,Aruba,2000,
+ABW,Aruba,2001,
+ABW,Aruba,2002,
+ABW,Aruba,2003,
+ABW,Aruba,2004,
+ABW,Aruba,2005,
+ABW,Aruba,2006,
+ABW,Aruba,2007,
+ABW,Aruba,2008,
+ABW,Aruba,2009,
+ABW,Aruba,2010,
+ABW,Aruba,2011,
+ABW,Aruba,2012,
+ABW,Aruba,2013,
+ABW,Aruba,2014,
+ABW,Aruba,2015,
+ABW,Aruba,2016,
+ABW,Aruba,2017,
+ABW,Aruba,2018,
+ABW,Aruba,2019,
+ABW,Aruba,2020,
+ABW,Aruba,2021,
+ABW,Aruba,2022,
+ABW,Aruba,2023,
+AGO,Angola,1990,1.1380709
+AGO,Angola,1991,1.1530401
+AGO,Angola,1992,1.1682062
+AGO,Angola,1993,1.1835717
+AGO,Angola,1994,1.1991394
+AGO,Angola,1995,1.2149117
+AGO,Angola,1996,1.2308916
+AGO,Angola,1997,1.2470816
+AGO,Angola,1998,1.2634847
+AGO,Angola,1999,1.2801034
+AGO,Angola,2000,1.2969408
+AGO,Angola,2001,1.3084863
+AGO,Angola,2002,1.3201346
+AGO,Angola,2003,1.3318866
+AGO,Angola,2004,1.3437433
+AGO,Angola,2005,1.3557056
+AGO,Angola,2006,1.3677742
+AGO,Angola,2007,1.3799504
+AGO,Angola,2008,1.3922349
+AGO,Angola,2009,1.4046288
+AGO,Angola,2010,1.4171330
+AGO,Angola,2011,1.4241962
+AGO,Angola,2012,1.4312947
+AGO,Angola,2013,1.4384285
+AGO,Angola,2014,1.4455979
+AGO,Angola,2015,1.4528030
+AGO,Angola,2016,1.4600440
+AGO,Angola,2017,1.4673212
+AGO,Angola,2018,1.4746345
+AGO,Angola,2019,1.4819844
+AGO,Angola,2020,1.4893708
+AGO,Angola,2021,1.5071359
+AGO,Angola,2022,1.5256512
+AGO,Angola,2023,1.5449555
+AIA,Anguilla,1990,
+AIA,Anguilla,1991,
+AIA,Anguilla,1992,
+AIA,Anguilla,1993,
+AIA,Anguilla,1994,
+AIA,Anguilla,1995,
+AIA,Anguilla,1996,
+AIA,Anguilla,1997,
+AIA,Anguilla,1998,
+AIA,Anguilla,1999,
+AIA,Anguilla,2000,
+AIA,Anguilla,2001,
+AIA,Anguilla,2002,
+AIA,Anguilla,2003,
+AIA,Anguilla,2004,
+AIA,Anguilla,2005,
+AIA,Anguilla,2006,
+AIA,Anguilla,2007,
+AIA,Anguilla,2008,
+AIA,Anguilla,2009,
+AIA,Anguilla,2010,
+AIA,Anguilla,2011,
+AIA,Anguilla,2012,
+AIA,Anguilla,2013,
+AIA,Anguilla,2014,
+AIA,Anguilla,2015,
+AIA,Anguilla,2016,
+AIA,Anguilla,2017,
+AIA,Anguilla,2018,
+AIA,Anguilla,2019,
+AIA,Anguilla,2020,
+AIA,Anguilla,2021,
+AIA,Anguilla,2022,
+AIA,Anguilla,2023,
+ALB,Albania,1990,2.5161588
+ALB,Albania,1991,2.5157332
+ALB,Albania,1992,2.5153079
+ALB,Albania,1993,2.5148826
+ALB,Albania,1994,2.5144572
+ALB,Albania,1995,2.5140319
+ALB,Albania,1996,2.5811894
+ALB,Albania,1997,2.6345043
+ALB,Albania,1998,2.6889203
+ALB,Albania,1999,2.7444601
+ALB,Albania,2000,2.8011475
+ALB,Albania,2001,2.8150897
+ALB,Albania,2002,2.8291016
+ALB,Albania,2003,2.8431833
+ALB,Albania,2004,2.8573349
+ALB,Albania,2005,2.8715568
+ALB,Albania,2006,2.8780317
+ALB,Albania,2007,2.8845215
+ALB,Albania,2008,2.8910255
+ALB,Albania,2009,2.8975446
+ALB,Albania,2010,2.9040780
+ALB,Albania,2011,2.9393303
+ALB,Albania,2012,2.9867687
+ALB,Albania,2013,2.9845533
+ALB,Albania,2014,2.9823394
+ALB,Albania,2015,2.9801273
+ALB,Albania,2016,2.9779167
+ALB,Albania,2017,2.9757078
+ALB,Albania,2018,2.9827330
+ALB,Albania,2019,2.9897988
+ALB,Albania,2020,2.9969051
+ALB,Albania,2021,3.0040529
+ALB,Albania,2022,3.0112419
+ALB,Albania,2023,3.0184727
+ARE,United Arab Emirates,1990,2.0143898
+ARE,United Arab Emirates,1991,2.0747252
+ARE,United Arab Emirates,1992,2.1368680
+ARE,United Arab Emirates,1993,2.2008719
+ARE,United Arab Emirates,1994,2.2667930
+ARE,United Arab Emirates,1995,2.3346884
+ARE,United Arab Emirates,1996,2.3920248
+ARE,United Arab Emirates,1997,2.4507689
+ARE,United Arab Emirates,1998,2.5109558
+ARE,United Arab Emirates,1999,2.5684843
+ARE,United Arab Emirates,2000,2.6107841
+ARE,United Arab Emirates,2001,2.6286857
+ARE,United Arab Emirates,2002,2.6467106
+ARE,United Arab Emirates,2003,2.6648588
+ARE,United Arab Emirates,2004,2.6831317
+ARE,United Arab Emirates,2005,2.7015295
+ARE,United Arab Emirates,2006,2.7047029
+ARE,United Arab Emirates,2007,2.7078795
+ARE,United Arab Emirates,2008,2.7110603
+ARE,United Arab Emirates,2009,2.7142444
+ARE,United Arab Emirates,2010,2.7174327
+ARE,United Arab Emirates,2011,2.7456424
+ARE,United Arab Emirates,2012,2.7741451
+ARE,United Arab Emirates,2013,2.8029437
+ARE,United Arab Emirates,2014,2.8320415
+ARE,United Arab Emirates,2015,2.8614409
+ARE,United Arab Emirates,2016,2.8911457
+ARE,United Arab Emirates,2017,3.1160605
+ARE,United Arab Emirates,2018,3.1974719
+ARE,United Arab Emirates,2019,3.2389719
+ARE,United Arab Emirates,2020,3.2469378
+ARE,United Arab Emirates,2021,3.2549229
+ARE,United Arab Emirates,2022,3.2991936
+ARE,United Arab Emirates,2023,3.3043454
+ARG,Argentina,1990,2.5290296
+ARG,Argentina,1991,2.5525680
+ARG,Argentina,1992,2.5709739
+ARG,Argentina,1993,2.5870600
+ARG,Argentina,1994,2.6032465
+ARG,Argentina,1995,2.6195345
+ARG,Argentina,1996,2.6270239
+ARG,Argentina,1997,2.6345346
+ARG,Argentina,1998,2.6420670
+ARG,Argentina,1999,2.6496208
+ARG,Argentina,2000,2.6571960
+ARG,Argentina,2001,2.6830029
+ARG,Argentina,2002,2.7090600
+ARG,Argentina,2003,2.7353704
+ARG,Argentina,2004,2.7619362
+ARG,Argentina,2005,2.7887602
+ARG,Argentina,2006,2.7969754
+ARG,Argentina,2007,2.8052146
+ARG,Argentina,2008,2.8134782
+ARG,Argentina,2009,2.8217661
+ARG,Argentina,2010,2.8300784
+ARG,Argentina,2011,2.8585422
+ARG,Argentina,2012,2.8872924
+ARG,Argentina,2013,2.9163318
+ARG,Argentina,2014,2.9456627
+ARG,Argentina,2015,2.9752891
+ARG,Argentina,2016,3.0052135
+ARG,Argentina,2017,3.0354388
+ARG,Argentina,2018,3.0659680
+ARG,Argentina,2019,3.0968044
+ARG,Argentina,2020,3.1279507
+ARG,Argentina,2021,3.1387470
+ARG,Argentina,2022,3.1496310
+ARG,Argentina,2023,3.1606033
+ARM,Armenia,1990,2.9485805
+ARM,Armenia,1991,2.9629829
+ARM,Armenia,1992,2.9774559
+ARM,Armenia,1993,2.9919991
+ARM,Armenia,1994,3.0066137
+ARM,Armenia,1995,3.0212996
+ARM,Armenia,1996,3.0366135
+ARM,Armenia,1997,3.0520051
+ARM,Armenia,1998,3.0674744
+ARM,Armenia,1999,3.0830224
+ARM,Armenia,2000,3.0986490
+ARM,Armenia,2001,3.0984523
+ARM,Armenia,2002,3.0982556
+ARM,Armenia,2003,3.0980592
+ARM,Armenia,2004,3.0978625
+ARM,Armenia,2005,3.0976658
+ARM,Armenia,2006,3.1003735
+ARM,Armenia,2007,3.1030834
+ARM,Armenia,2008,3.1057956
+ARM,Armenia,2009,3.1085103
+ARM,Armenia,2010,3.1112275
+ARM,Armenia,2011,3.1257348
+ARM,Armenia,2012,3.1455319
+ARM,Armenia,2013,3.1654541
+ARM,Armenia,2014,3.1855025
+ARM,Armenia,2015,3.2056780
+ARM,Armenia,2016,3.2312896
+ARM,Armenia,2017,3.1257348
+ARM,Armenia,2018,3.1354442
+ARM,Armenia,2019,3.1451833
+ARM,Armenia,2020,3.1549530
+ARM,Armenia,2021,3.1577730
+ARM,Armenia,2022,3.1605985
+ARM,Armenia,2023,3.1634302
+ATG,Antigua and Barbuda,1990,
+ATG,Antigua and Barbuda,1991,
+ATG,Antigua and Barbuda,1992,
+ATG,Antigua and Barbuda,1993,
+ATG,Antigua and Barbuda,1994,
+ATG,Antigua and Barbuda,1995,
+ATG,Antigua and Barbuda,1996,
+ATG,Antigua and Barbuda,1997,
+ATG,Antigua and Barbuda,1998,
+ATG,Antigua and Barbuda,1999,
+ATG,Antigua and Barbuda,2000,
+ATG,Antigua and Barbuda,2001,
+ATG,Antigua and Barbuda,2002,
+ATG,Antigua and Barbuda,2003,
+ATG,Antigua and Barbuda,2004,
+ATG,Antigua and Barbuda,2005,
+ATG,Antigua and Barbuda,2006,
+ATG,Antigua and Barbuda,2007,
+ATG,Antigua and Barbuda,2008,
+ATG,Antigua and Barbuda,2009,
+ATG,Antigua and Barbuda,2010,
+ATG,Antigua and Barbuda,2011,
+ATG,Antigua and Barbuda,2012,
+ATG,Antigua and Barbuda,2013,
+ATG,Antigua and Barbuda,2014,
+ATG,Antigua and Barbuda,2015,
+ATG,Antigua and Barbuda,2016,
+ATG,Antigua and Barbuda,2017,
+ATG,Antigua and Barbuda,2018,
+ATG,Antigua and Barbuda,2019,
+ATG,Antigua and Barbuda,2020,
+ATG,Antigua and Barbuda,2021,
+ATG,Antigua and Barbuda,2022,
+ATG,Antigua and Barbuda,2023,
+AUS,Australia,1990,3.4110768
+AUS,Australia,1991,3.4236228
+AUS,Australia,1992,3.4362152
+AUS,Australia,1993,3.4488537
+AUS,Australia,1994,3.4615388
+AUS,Australia,1995,3.4742706
+AUS,Australia,1996,3.4870493
+AUS,Australia,1997,3.4998748
+AUS,Australia,1998,3.5127478
+AUS,Australia,1999,3.5256677
+AUS,Australia,2000,3.5386355
+AUS,Australia,2001,3.5275118
+AUS,Australia,2002,3.5164235
+AUS,Australia,2003,3.5053697
+AUS,Australia,2004,3.4943507
+AUS,Australia,2005,3.4833665
+AUS,Australia,2006,3.4724166
+AUS,Australia,2007,3.4615014
+AUS,Australia,2008,3.4506202
+AUS,Australia,2009,3.4397736
+AUS,Australia,2010,3.4289608
+AUS,Australia,2011,3.4421670
+AUS,Australia,2012,3.4554243
+AUS,Australia,2013,3.4687328
+AUS,Australia,2014,3.4820924
+AUS,Australia,2015,3.4955034
+AUS,Australia,2016,3.5089662
+AUS,Australia,2017,3.5224807
+AUS,Australia,2018,3.5360475
+AUS,Australia,2019,3.5496662
+AUS,Australia,2020,3.5633376
+AUS,Australia,2021,3.5980270
+AUS,Australia,2022,3.6205060
+AUS,Australia,2023,3.6086307
+AUT,Austria,1990,2.9651499
+AUT,Austria,1991,2.9799986
+AUT,Austria,1992,2.9949219
+AUT,Austria,1993,3.0099196
+AUT,Austria,1994,3.0249929
+AUT,Austria,1995,3.0401413
+AUT,Austria,1996,3.0553656
+AUT,Austria,1997,3.0706663
+AUT,Austria,1998,3.0860434
+AUT,Austria,1999,3.1014977
+AUT,Austria,2000,3.1170292
+AUT,Austria,2001,3.1332309
+AUT,Austria,2002,3.1495168
+AUT,Austria,2003,3.1658871
+AUT,Austria,2004,3.1823430
+AUT,Austria,2005,3.1988840
+AUT,Austria,2006,3.2155108
+AUT,Austria,2007,3.2322247
+AUT,Austria,2008,3.2490249
+AUT,Austria,2009,3.2659128
+AUT,Austria,2010,3.2828882
+AUT,Austria,2011,3.2936523
+AUT,Austria,2012,3.3044519
+AUT,Austria,2013,3.3152869
+AUT,Austria,2014,3.3261573
+AUT,Austria,2015,3.3370633
+AUT,Austria,2016,3.3480053
+AUT,Austria,2017,3.3589830
+AUT,Austria,2018,3.3699968
+AUT,Austria,2019,3.3810463
+AUT,Austria,2020,3.3921325
+AUT,Austria,2021,3.4111884
+AUT,Austria,2022,3.4304819
+AUT,Austria,2023,3.4500163
+AZE,Azerbaijan,1990,
+AZE,Azerbaijan,1991,
+AZE,Azerbaijan,1992,
+AZE,Azerbaijan,1993,
+AZE,Azerbaijan,1994,
+AZE,Azerbaijan,1995,
+AZE,Azerbaijan,1996,
+AZE,Azerbaijan,1997,
+AZE,Azerbaijan,1998,
+AZE,Azerbaijan,1999,
+AZE,Azerbaijan,2000,
+AZE,Azerbaijan,2001,
+AZE,Azerbaijan,2002,
+AZE,Azerbaijan,2003,
+AZE,Azerbaijan,2004,
+AZE,Azerbaijan,2005,
+AZE,Azerbaijan,2006,
+AZE,Azerbaijan,2007,
+AZE,Azerbaijan,2008,
+AZE,Azerbaijan,2009,
+AZE,Azerbaijan,2010,
+AZE,Azerbaijan,2011,
+AZE,Azerbaijan,2012,
+AZE,Azerbaijan,2013,
+AZE,Azerbaijan,2014,
+AZE,Azerbaijan,2015,
+AZE,Azerbaijan,2016,
+AZE,Azerbaijan,2017,
+AZE,Azerbaijan,2018,
+AZE,Azerbaijan,2019,
+AZE,Azerbaijan,2020,
+AZE,Azerbaijan,2021,
+AZE,Azerbaijan,2022,
+AZE,Azerbaijan,2023,
+BDI,Burundi,1990,1.1343170
+BDI,Burundi,1991,1.1413264
+BDI,Burundi,1992,1.1483792
+BDI,Burundi,1993,1.1554755
+BDI,Burundi,1994,1.1626157
+BDI,Burundi,1995,1.1698000
+BDI,Burundi,1996,1.1770287
+BDI,Burundi,1997,1.1843021
+BDI,Burundi,1998,1.1916203
+BDI,Burundi,1999,1.1989839
+BDI,Burundi,2000,1.2063929
+BDI,Burundi,2001,1.2152504
+BDI,Burundi,2002,1.2241729
+BDI,Burundi,2003,1.2331611
+BDI,Burundi,2004,1.2422152
+BDI,Burundi,2005,1.2513356
+BDI,Burundi,2006,1.2605231
+BDI,Burundi,2007,1.2697780
+BDI,Burundi,2008,1.2791010
+BDI,Burundi,2009,1.2884923
+BDI,Burundi,2010,1.2979527
+BDI,Burundi,2011,1.3106214
+BDI,Burundi,2012,1.3234138
+BDI,Burundi,2013,1.3363311
+BDI,Burundi,2014,1.3493745
+BDI,Burundi,2015,1.3625451
+BDI,Burundi,2016,1.3758445
+BDI,Burundi,2017,1.3892734
+BDI,Burundi,2018,1.4028336
+BDI,Burundi,2019,1.4165261
+BDI,Burundi,2020,1.4303522
+BDI,Burundi,2021,1.4475898
+BDI,Burundi,2022,1.4656225
+BDI,Burundi,2023,1.4844950
+BEL,Belgium,1990,2.7580616
+BEL,Belgium,1991,2.7838831
+BEL,Belgium,1992,2.8099461
+BEL,Belgium,1993,2.8362532
+BEL,Belgium,1994,2.8628066
+BEL,Belgium,1995,2.8896086
+BEL,Belgium,1996,2.9062202
+BEL,Belgium,1997,2.9229271
+BEL,Belgium,1998,2.9397306
+BEL,Belgium,1999,2.9566302
+BEL,Belgium,2000,2.9736271
+BEL,Belgium,2001,2.9924190
+BEL,Belgium,2002,3.0113294
+BEL,Belgium,2003,3.0303595
+BEL,Belgium,2004,3.0495098
+BEL,Belgium,2005,3.0687811
+BEL,Belgium,2006,3.0735693
+BEL,Belgium,2007,3.0783648
+BEL,Belgium,2008,3.0831680
+BEL,Belgium,2009,3.0879786
+BEL,Belgium,2010,3.0927968
+BEL,Belgium,2011,3.0989954
+BEL,Belgium,2012,3.1052065
+BEL,Belgium,2013,3.1114299
+BEL,Belgium,2014,3.1176660
+BEL,Belgium,2015,3.1239145
+BEL,Belgium,2016,3.1301756
+BEL,Belgium,2017,3.1364491
+BEL,Belgium,2018,3.1427352
+BEL,Belgium,2019,3.1490340
+BEL,Belgium,2020,3.1553454
+BEL,Belgium,2021,3.1604357
+BEL,Belgium,2022,3.1655452
+BEL,Belgium,2023,3.1706738
+BEN,Benin,1990,1.2425847
+BEN,Benin,1991,1.2603087
+BEN,Benin,1992,1.2782856
+BEN,Benin,1993,1.2965189
+BEN,Benin,1994,1.3150122
+BEN,Benin,1995,1.3337693
+BEN,Benin,1996,1.3487290
+BEN,Benin,1997,1.3638566
+BEN,Benin,1998,1.3791536
+BEN,Benin,1999,1.3946224
+BEN,Benin,2000,1.4102646
+BEN,Benin,2001,1.4235222
+BEN,Benin,2002,1.4369044
+BEN,Benin,2003,1.4504126
+BEN,Benin,2004,1.4640477
+BEN,Benin,2005,1.4778109
+BEN,Benin,2006,1.4931839
+BEN,Benin,2007,1.5087167
+BEN,Benin,2008,1.5244111
+BEN,Benin,2009,1.5402688
+BEN,Benin,2010,1.5562915
+BEN,Benin,2011,1.5996062
+BEN,Benin,2012,1.6441264
+BEN,Benin,2013,1.6898857
+BEN,Benin,2014,1.7300401
+BEN,Benin,2015,1.7662097
+BEN,Benin,2016,1.8031355
+BEN,Benin,2017,1.8408332
+BEN,Benin,2018,1.8793191
+BEN,Benin,2019,1.9186096
+BEN,Benin,2020,1.9587216
+BEN,Benin,2021,1.9862138
+BEN,Benin,2022,2.0141435
+BEN,Benin,2023,2.0431848
+BFA,Burkina Faso,1990,1.0296050
+BFA,Burkina Faso,1991,1.0335219
+BFA,Burkina Faso,1992,1.0374538
+BFA,Burkina Faso,1993,1.0414006
+BFA,Burkina Faso,1994,1.0453622
+BFA,Burkina Faso,1995,1.0493391
+BFA,Burkina Faso,1996,1.0533310
+BFA,Burkina Faso,1997,1.0573382
+BFA,Burkina Faso,1998,1.0613606
+BFA,Burkina Faso,1999,1.0653983
+BFA,Burkina Faso,2000,1.0694513
+BFA,Burkina Faso,2001,1.0787464
+BFA,Burkina Faso,2002,1.0881224
+BFA,Burkina Faso,2003,1.0975796
+BFA,Burkina Faso,2004,1.1071192
+BFA,Burkina Faso,2005,1.1167417
+BFA,Burkina Faso,2006,1.1264477
+BFA,Burkina Faso,2007,1.1362382
+BFA,Burkina Faso,2008,1.1461138
+BFA,Burkina Faso,2009,1.1560751
+BFA,Burkina Faso,2010,1.1661230
+BFA,Burkina Faso,2011,1.1788955
+BFA,Burkina Faso,2012,1.1918079
+BFA,Burkina Faso,2013,1.2048618
+BFA,Burkina Faso,2014,1.2180585
+BFA,Burkina Faso,2015,1.2313998
+BFA,Burkina Faso,2016,1.2448872
+BFA,Burkina Faso,2017,1.2585225
+BFA,Burkina Faso,2018,1.2723070
+BFA,Burkina Faso,2019,1.2862425
+BFA,Burkina Faso,2020,1.3003306
+BFA,Burkina Faso,2021,1.3134214
+BFA,Burkina Faso,2022,1.3447009
+BFA,Burkina Faso,2023,1.3795257
+BGD,Bangladesh,1990,1.4628063
+BGD,Bangladesh,1991,1.4807425
+BGD,Bangladesh,1992,1.4988986
+BGD,Bangladesh,1993,1.5172774
+BGD,Bangladesh,1994,1.5358814
+BGD,Bangladesh,1995,1.5547136
+BGD,Bangladesh,1996,1.5713873
+BGD,Bangladesh,1997,1.5882397
+BGD,Bangladesh,1998,1.6052729
+BGD,Bangladesh,1999,1.6224887
+BGD,Bangladesh,2000,1.6398894
+BGD,Bangladesh,2001,1.6619096
+BGD,Bangladesh,2002,1.6842256
+BGD,Bangladesh,2003,1.7068411
+BGD,Bangladesh,2004,1.7246635
+BGD,Bangladesh,2005,1.7420901
+BGD,Bangladesh,2006,1.7676010
+BGD,Bangladesh,2007,1.7934856
+BGD,Bangladesh,2008,1.8197492
+BGD,Bangladesh,2009,1.8463975
+BGD,Bangladesh,2010,1.8734360
+BGD,Bangladesh,2011,1.8975312
+BGD,Bangladesh,2012,1.9219363
+BGD,Bangladesh,2013,1.9466553
+BGD,Bangladesh,2014,1.9716922
+BGD,Bangladesh,2015,1.9970511
+BGD,Bangladesh,2016,2.0227363
+BGD,Bangladesh,2017,2.0487516
+BGD,Bangladesh,2018,2.0751016
+BGD,Bangladesh,2019,2.1017904
+BGD,Bangladesh,2020,2.1288228
+BGD,Bangladesh,2021,2.0716448
+BGD,Bangladesh,2022,2.1118312
+BGD,Bangladesh,2023,2.1541300
+BGR,Bulgaria,1990,2.7455261
+BGR,Bulgaria,1991,2.7607715
+BGR,Bulgaria,1992,2.7761014
+BGR,Bulgaria,1993,2.7915165
+BGR,Bulgaria,1994,2.8070173
+BGR,Bulgaria,1995,2.8226039
+BGR,Bulgaria,1996,2.8382773
+BGR,Bulgaria,1997,2.8540378
+BGR,Bulgaria,1998,2.8698859
+BGR,Bulgaria,1999,2.8858216
+BGR,Bulgaria,2000,2.9018462
+BGR,Bulgaria,2001,2.9194586
+BGR,Bulgaria,2002,2.9371779
+BGR,Bulgaria,2003,2.9550047
+BGR,Bulgaria,2004,2.9729397
+BGR,Bulgaria,2005,2.9909837
+BGR,Bulgaria,2006,3.0091374
+BGR,Bulgaria,2007,3.0274007
+BGR,Bulgaria,2008,3.0457754
+BGR,Bulgaria,2009,3.0642612
+BGR,Bulgaria,2010,3.0828595
+BGR,Bulgaria,2011,3.0941544
+BGR,Bulgaria,2012,3.1054907
+BGR,Bulgaria,2013,3.1168683
+BGR,Bulgaria,2014,3.1282878
+BGR,Bulgaria,2015,3.1397488
+BGR,Bulgaria,2016,3.1512520
+BGR,Bulgaria,2017,3.1627975
+BGR,Bulgaria,2018,3.1743851
+BGR,Bulgaria,2019,3.1860151
+BGR,Bulgaria,2020,3.1976879
+BGR,Bulgaria,2021,3.2190621
+BGR,Bulgaria,2022,3.2407665
+BGR,Bulgaria,2023,3.2628081
+BHR,Bahrain,1990,2.1131496
+BHR,Bahrain,1991,2.1373401
+BHR,Bahrain,1992,2.1618075
+BHR,Bahrain,1993,2.1865549
+BHR,Bahrain,1994,2.2115858
+BHR,Bahrain,1995,2.2369032
+BHR,Bahrain,1996,2.2575190
+BHR,Bahrain,1997,2.2783251
+BHR,Bahrain,1998,2.2993228
+BHR,Bahrain,1999,2.3205140
+BHR,Bahrain,2000,2.3419006
+BHR,Bahrain,2001,2.3303776
+BHR,Bahrain,2002,2.3189111
+BHR,Bahrain,2003,2.3075011
+BHR,Bahrain,2004,2.2961473
+BHR,Bahrain,2005,2.2848492
+BHR,Bahrain,2006,2.2808049
+BHR,Bahrain,2007,2.2767675
+BHR,Bahrain,2008,2.2727375
+BHR,Bahrain,2009,2.2687144
+BHR,Bahrain,2010,2.2646985
+BHR,Bahrain,2011,2.3066449
+BHR,Bahrain,2012,2.3493683
+BHR,Bahrain,2013,2.3928831
+BHR,Bahrain,2014,2.4372036
+BHR,Bahrain,2015,2.4823453
+BHR,Bahrain,2016,2.5283229
+BHR,Bahrain,2017,2.5783224
+BHR,Bahrain,2018,2.7167513
+BHR,Bahrain,2019,2.7560661
+BHR,Bahrain,2020,2.7959497
+BHR,Bahrain,2021,2.8080270
+BHR,Bahrain,2022,2.8201566
+BHR,Bahrain,2023,2.8169169
+BHS,Bahamas,1990,
+BHS,Bahamas,1991,
+BHS,Bahamas,1992,
+BHS,Bahamas,1993,
+BHS,Bahamas,1994,
+BHS,Bahamas,1995,
+BHS,Bahamas,1996,
+BHS,Bahamas,1997,
+BHS,Bahamas,1998,
+BHS,Bahamas,1999,
+BHS,Bahamas,2000,
+BHS,Bahamas,2001,
+BHS,Bahamas,2002,
+BHS,Bahamas,2003,
+BHS,Bahamas,2004,
+BHS,Bahamas,2005,
+BHS,Bahamas,2006,
+BHS,Bahamas,2007,
+BHS,Bahamas,2008,
+BHS,Bahamas,2009,
+BHS,Bahamas,2010,
+BHS,Bahamas,2011,
+BHS,Bahamas,2012,
+BHS,Bahamas,2013,
+BHS,Bahamas,2014,
+BHS,Bahamas,2015,
+BHS,Bahamas,2016,
+BHS,Bahamas,2017,
+BHS,Bahamas,2018,
+BHS,Bahamas,2019,
+BHS,Bahamas,2020,
+BHS,Bahamas,2021,
+BHS,Bahamas,2022,
+BHS,Bahamas,2023,
+BIH,Bosnia and Herzegovina,1990,
+BIH,Bosnia and Herzegovina,1991,
+BIH,Bosnia and Herzegovina,1992,
+BIH,Bosnia and Herzegovina,1993,
+BIH,Bosnia and Herzegovina,1994,
+BIH,Bosnia and Herzegovina,1995,
+BIH,Bosnia and Herzegovina,1996,
+BIH,Bosnia and Herzegovina,1997,
+BIH,Bosnia and Herzegovina,1998,
+BIH,Bosnia and Herzegovina,1999,
+BIH,Bosnia and Herzegovina,2000,
+BIH,Bosnia and Herzegovina,2001,
+BIH,Bosnia and Herzegovina,2002,
+BIH,Bosnia and Herzegovina,2003,
+BIH,Bosnia and Herzegovina,2004,
+BIH,Bosnia and Herzegovina,2005,
+BIH,Bosnia and Herzegovina,2006,
+BIH,Bosnia and Herzegovina,2007,
+BIH,Bosnia and Herzegovina,2008,
+BIH,Bosnia and Herzegovina,2009,
+BIH,Bosnia and Herzegovina,2010,
+BIH,Bosnia and Herzegovina,2011,
+BIH,Bosnia and Herzegovina,2012,
+BIH,Bosnia and Herzegovina,2013,
+BIH,Bosnia and Herzegovina,2014,
+BIH,Bosnia and Herzegovina,2015,
+BIH,Bosnia and Herzegovina,2016,
+BIH,Bosnia and Herzegovina,2017,
+BIH,Bosnia and Herzegovina,2018,
+BIH,Bosnia and Herzegovina,2019,
+BIH,Bosnia and Herzegovina,2020,
+BIH,Bosnia and Herzegovina,2021,
+BIH,Bosnia and Herzegovina,2022,
+BIH,Bosnia and Herzegovina,2023,
+BLR,Belarus,1990,
+BLR,Belarus,1991,
+BLR,Belarus,1992,
+BLR,Belarus,1993,
+BLR,Belarus,1994,
+BLR,Belarus,1995,
+BLR,Belarus,1996,
+BLR,Belarus,1997,
+BLR,Belarus,1998,
+BLR,Belarus,1999,
+BLR,Belarus,2000,
+BLR,Belarus,2001,
+BLR,Belarus,2002,
+BLR,Belarus,2003,
+BLR,Belarus,2004,
+BLR,Belarus,2005,
+BLR,Belarus,2006,
+BLR,Belarus,2007,
+BLR,Belarus,2008,
+BLR,Belarus,2009,
+BLR,Belarus,2010,
+BLR,Belarus,2011,
+BLR,Belarus,2012,
+BLR,Belarus,2013,
+BLR,Belarus,2014,
+BLR,Belarus,2015,
+BLR,Belarus,2016,
+BLR,Belarus,2017,
+BLR,Belarus,2018,
+BLR,Belarus,2019,
+BLR,Belarus,2020,
+BLR,Belarus,2021,
+BLR,Belarus,2022,
+BLR,Belarus,2023,
+BLZ,Belize,1990,2.5992897
+BLZ,Belize,1991,2.6314442
+BLZ,Belize,1992,2.6639962
+BLZ,Belize,1993,2.6969512
+BLZ,Belize,1994,2.7303138
+BLZ,Belize,1995,2.7640891
+BLZ,Belize,1996,2.8009989
+BLZ,Belize,1997,2.8384016
+BLZ,Belize,1998,2.8763039
+BLZ,Belize,1999,2.9147122
+BLZ,Belize,2000,2.9536333
+BLZ,Belize,2001,2.9832571
+BLZ,Belize,2002,3.0131779
+BLZ,Belize,2003,3.0433991
+BLZ,Belize,2004,3.0739231
+BLZ,Belize,2005,3.1047533
+BLZ,Belize,2006,3.1365209
+BLZ,Belize,2007,3.1686134
+BLZ,Belize,2008,3.2010343
+BLZ,Belize,2009,3.2337871
+BLZ,Belize,2010,3.2668746
+BLZ,Belize,2011,3.1908996
+BLZ,Belize,2012,3.1166914
+BLZ,Belize,2013,3.0442088
+BLZ,Belize,2014,2.9734120
+BLZ,Belize,2015,2.9042616
+BLZ,Belize,2016,2.9010601
+BLZ,Belize,2017,2.8978622
+BLZ,Belize,2018,2.8946676
+BLZ,Belize,2019,2.8914766
+BLZ,Belize,2020,2.8882892
+BLZ,Belize,2021,2.8693256
+BLZ,Belize,2022,2.8948300
+BLZ,Belize,2023,2.9209087
+BMU,Bermuda,1990,
+BMU,Bermuda,1991,
+BMU,Bermuda,1992,
+BMU,Bermuda,1993,
+BMU,Bermuda,1994,
+BMU,Bermuda,1995,
+BMU,Bermuda,1996,
+BMU,Bermuda,1997,
+BMU,Bermuda,1998,
+BMU,Bermuda,1999,
+BMU,Bermuda,2000,
+BMU,Bermuda,2001,
+BMU,Bermuda,2002,
+BMU,Bermuda,2003,
+BMU,Bermuda,2004,
+BMU,Bermuda,2005,
+BMU,Bermuda,2006,
+BMU,Bermuda,2007,
+BMU,Bermuda,2008,
+BMU,Bermuda,2009,
+BMU,Bermuda,2010,
+BMU,Bermuda,2011,
+BMU,Bermuda,2012,
+BMU,Bermuda,2013,
+BMU,Bermuda,2014,
+BMU,Bermuda,2015,
+BMU,Bermuda,2016,
+BMU,Bermuda,2017,
+BMU,Bermuda,2018,
+BMU,Bermuda,2019,
+BMU,Bermuda,2020,
+BMU,Bermuda,2021,
+BMU,Bermuda,2022,
+BMU,Bermuda,2023,
+BOL,Bolivia (Plurinational State of),1990,2.1655915
+BOL,Bolivia (Plurinational State of),1991,2.1960866
+BOL,Bolivia (Plurinational State of),1992,2.2270112
+BOL,Bolivia (Plurinational State of),1993,2.2583711
+BOL,Bolivia (Plurinational State of),1994,2.2901728
+BOL,Bolivia (Plurinational State of),1995,2.3224225
+BOL,Bolivia (Plurinational State of),1996,2.3551259
+BOL,Bolivia (Plurinational State of),1997,2.3882902
+BOL,Bolivia (Plurinational State of),1998,2.4219213
+BOL,Bolivia (Plurinational State of),1999,2.4560258
+BOL,Bolivia (Plurinational State of),2000,2.4906108
+BOL,Bolivia (Plurinational State of),2001,2.5198793
+BOL,Bolivia (Plurinational State of),2002,2.5494916
+BOL,Bolivia (Plurinational State of),2003,2.5730739
+BOL,Bolivia (Plurinational State of),2004,2.5933931
+BOL,Bolivia (Plurinational State of),2005,2.6138725
+BOL,Bolivia (Plurinational State of),2006,2.6345136
+BOL,Bolivia (Plurinational State of),2007,2.6553178
+BOL,Bolivia (Plurinational State of),2008,2.6762862
+BOL,Bolivia (Plurinational State of),2009,2.6974204
+BOL,Bolivia (Plurinational State of),2010,2.7187214
+BOL,Bolivia (Plurinational State of),2011,2.7451503
+BOL,Bolivia (Plurinational State of),2012,2.7718360
+BOL,Bolivia (Plurinational State of),2013,2.7987814
+BOL,Bolivia (Plurinational State of),2014,2.8259888
+BOL,Bolivia (Plurinational State of),2015,2.8534606
+BOL,Bolivia (Plurinational State of),2016,2.8811991
+BOL,Bolivia (Plurinational State of),2017,2.9092076
+BOL,Bolivia (Plurinational State of),2018,2.9374883
+BOL,Bolivia (Plurinational State of),2019,2.9660437
+BOL,Bolivia (Plurinational State of),2020,2.9948771
+BOL,Bolivia (Plurinational State of),2021,3.0245070
+BOL,Bolivia (Plurinational State of),2022,3.0548527
+BOL,Bolivia (Plurinational State of),2023,3.0859354
+BRA,Brazil,1990,1.7166914
+BRA,Brazil,1991,1.7446271
+BRA,Brazil,1992,1.7730175
+BRA,Brazil,1993,1.8018698
+BRA,Brazil,1994,1.8311915
+BRA,Brazil,1995,1.8609905
+BRA,Brazil,1996,1.8964484
+BRA,Brazil,1997,1.9325818
+BRA,Brazil,1998,1.9694039
+BRA,Brazil,1999,2.0069273
+BRA,Brazil,2000,2.0451658
+BRA,Brazil,2001,2.0859029
+BRA,Brazil,2002,2.1274519
+BRA,Brazil,2003,2.1698282
+BRA,Brazil,2004,2.2130487
+BRA,Brazil,2005,2.2571301
+BRA,Brazil,2006,2.2988086
+BRA,Brazil,2007,2.3412564
+BRA,Brazil,2008,2.3844883
+BRA,Brazil,2009,2.4285185
+BRA,Brazil,2010,2.4733617
+BRA,Brazil,2011,2.5608959
+BRA,Brazil,2012,2.6218743
+BRA,Brazil,2013,2.6843047
+BRA,Brazil,2014,2.7482216
+BRA,Brazil,2015,2.8136604
+BRA,Brazil,2016,2.8806574
+BRA,Brazil,2017,2.9492500
+BRA,Brazil,2018,3.0194755
+BRA,Brazil,2019,3.0913732
+BRA,Brazil,2020,3.1649830
+BRA,Brazil,2021,3.2265806
+BRA,Brazil,2022,3.2909935
+BRA,Brazil,2023,3.3583844
+BRB,Barbados,1990,2.5733652
+BRB,Barbados,1991,2.5954826
+BRB,Barbados,1992,2.6177902
+BRB,Barbados,1993,2.6402893
+BRB,Barbados,1994,2.6629820
+BRB,Barbados,1995,2.6858697
+BRB,Barbados,1996,2.6849899
+BRB,Barbados,1997,2.6841102
+BRB,Barbados,1998,2.6832309
+BRB,Barbados,1999,2.6823518
+BRB,Barbados,2000,2.6814733
+BRB,Barbados,2001,2.6999950
+BRB,Barbados,2002,2.7186451
+BRB,Barbados,2003,2.7374239
+BRB,Barbados,2004,2.7563324
+BRB,Barbados,2005,2.7753713
+BRB,Barbados,2006,2.7802994
+BRB,Barbados,2007,2.7852361
+BRB,Barbados,2008,2.7901819
+BRB,Barbados,2009,2.7951362
+BRB,Barbados,2010,2.8000994
+BRB,Barbados,2011,2.8051136
+BRB,Barbados,2012,2.8101509
+BRB,Barbados,2013,2.8152115
+BRB,Barbados,2014,2.8202956
+BRB,Barbados,2015,2.8254032
+BRB,Barbados,2016,2.8305347
+BRB,Barbados,2017,2.8356900
+BRB,Barbados,2018,2.8408692
+BRB,Barbados,2019,2.8460724
+BRB,Barbados,2020,2.8513000
+BRB,Barbados,2021,2.8565521
+BRB,Barbados,2022,2.8618286
+BRB,Barbados,2023,2.8671298
+BRN,Brunei Darussalam,1990,2.4352164
+BRN,Brunei Darussalam,1991,2.4627628
+BRN,Brunei Darussalam,1992,2.4906206
+BRN,Brunei Darussalam,1993,2.5187938
+BRN,Brunei Darussalam,1994,2.5472856
+BRN,Brunei Darussalam,1995,2.5708222
+BRN,Brunei Darussalam,1996,2.5788717
+BRN,Brunei Darussalam,1997,2.5869470
+BRN,Brunei Darussalam,1998,2.5950470
+BRN,Brunei Darussalam,1999,2.6031728
+BRN,Brunei Darussalam,2000,2.6113238
+BRN,Brunei Darussalam,2001,2.6179833
+BRN,Brunei Darussalam,2002,2.6246600
+BRN,Brunei Darussalam,2003,2.6313536
+BRN,Brunei Darussalam,2004,2.6380644
+BRN,Brunei Darussalam,2005,2.6447923
+BRN,Brunei Darussalam,2006,2.6551466
+BRN,Brunei Darussalam,2007,2.6655416
+BRN,Brunei Darussalam,2008,2.6759775
+BRN,Brunei Darussalam,2009,2.6864541
+BRN,Brunei Darussalam,2010,2.6969714
+BRN,Brunei Darussalam,2011,2.7214603
+BRN,Brunei Darussalam,2012,2.7324953
+BRN,Brunei Darussalam,2013,2.7436490
+BRN,Brunei Darussalam,2014,2.7549236
+BRN,Brunei Darussalam,2015,2.7663202
+BRN,Brunei Darussalam,2016,2.7778409
+BRN,Brunei Darussalam,2017,2.7894866
+BRN,Brunei Darussalam,2018,2.8012598
+BRN,Brunei Darussalam,2019,2.8131618
+BRN,Brunei Darussalam,2020,2.8251946
+BRN,Brunei Darussalam,2021,2.8373599
+BRN,Brunei Darussalam,2022,2.8496592
+BRN,Brunei Darussalam,2023,2.8620946
+BTN,Bhutan,1990,
+BTN,Bhutan,1991,
+BTN,Bhutan,1992,
+BTN,Bhutan,1993,
+BTN,Bhutan,1994,
+BTN,Bhutan,1995,
+BTN,Bhutan,1996,
+BTN,Bhutan,1997,
+BTN,Bhutan,1998,
+BTN,Bhutan,1999,
+BTN,Bhutan,2000,
+BTN,Bhutan,2001,
+BTN,Bhutan,2002,
+BTN,Bhutan,2003,
+BTN,Bhutan,2004,
+BTN,Bhutan,2005,
+BTN,Bhutan,2006,
+BTN,Bhutan,2007,
+BTN,Bhutan,2008,
+BTN,Bhutan,2009,
+BTN,Bhutan,2010,
+BTN,Bhutan,2011,
+BTN,Bhutan,2012,
+BTN,Bhutan,2013,
+BTN,Bhutan,2014,
+BTN,Bhutan,2015,
+BTN,Bhutan,2016,
+BTN,Bhutan,2017,
+BTN,Bhutan,2018,
+BTN,Bhutan,2019,
+BTN,Bhutan,2020,
+BTN,Bhutan,2021,
+BTN,Bhutan,2022,
+BTN,Bhutan,2023,
+BWA,Botswana,1990,1.9921696
+BWA,Botswana,1991,2.0407684
+BWA,Botswana,1992,2.0905528
+BWA,Botswana,1993,2.1415517
+BWA,Botswana,1994,2.1937947
+BWA,Botswana,1995,2.2473121
+BWA,Botswana,1996,2.2885015
+BWA,Botswana,1997,2.3304458
+BWA,Botswana,1998,2.3731585
+BWA,Botswana,1999,2.4166543
+BWA,Botswana,2000,2.4609473
+BWA,Botswana,2001,2.4947088
+BWA,Botswana,2002,2.5289330
+BWA,Botswana,2003,2.5624354
+BWA,Botswana,2004,2.5860503
+BWA,Botswana,2005,2.6098831
+BWA,Botswana,2006,2.6307476
+BWA,Botswana,2007,2.6517789
+BWA,Botswana,2008,2.6729786
+BWA,Botswana,2009,2.6943476
+BWA,Botswana,2010,2.7158873
+BWA,Botswana,2011,2.7385070
+BWA,Botswana,2012,2.7616301
+BWA,Botswana,2013,2.7852705
+BWA,Botswana,2014,2.8094423
+BWA,Botswana,2015,2.8341608
+BWA,Botswana,2016,2.8594413
+BWA,Botswana,2017,2.8852997
+BWA,Botswana,2018,2.9117522
+BWA,Botswana,2019,2.9388161
+BWA,Botswana,2020,2.9665091
+BWA,Botswana,2021,2.9948492
+BWA,Botswana,2022,3.0238554
+BWA,Botswana,2023,3.0535474
+CAF,Central African Republic,1990,1.2535442
+CAF,Central African Republic,1991,1.2672532
+CAF,Central African Republic,1992,1.2811121
+CAF,Central African Republic,1993,1.2951225
+CAF,Central African Republic,1994,1.3092861
+CAF,Central African Republic,1995,1.3236047
+CAF,Central African Republic,1996,1.3380798
+CAF,Central African Republic,1997,1.3527132
+CAF,Central African Republic,1998,1.3675067
+CAF,Central African Republic,1999,1.3824619
+CAF,Central African Republic,2000,1.3975807
+CAF,Central African Republic,2001,1.4045012
+CAF,Central African Republic,2002,1.4114559
+CAF,Central African Republic,2003,1.4184450
+CAF,Central African Republic,2004,1.4254688
+CAF,Central African Republic,2005,1.4325273
+CAF,Central African Republic,2006,1.4396209
+CAF,Central African Republic,2007,1.4467494
+CAF,Central African Republic,2008,1.4539133
+CAF,Central African Republic,2009,1.4611127
+CAF,Central African Republic,2010,1.4683478
+CAF,Central African Republic,2011,1.4784306
+CAF,Central African Republic,2012,1.4885828
+CAF,Central African Republic,2013,1.4988047
+CAF,Central African Republic,2014,1.5090967
+CAF,Central African Republic,2015,1.5194595
+CAF,Central African Republic,2016,1.5298934
+CAF,Central African Republic,2017,1.5403990
+CAF,Central African Republic,2018,1.5509766
+CAF,Central African Republic,2019,1.5616270
+CAF,Central African Republic,2020,1.5723504
+CAF,Central African Republic,2021,1.5822436
+CAF,Central African Republic,2022,1.5923373
+CAF,Central African Republic,2023,1.6026367
+CAN,Canada,1990,3.2905989
+CAN,Canada,1991,3.3113508
+CAN,Canada,1992,3.3322334
+CAN,Canada,1993,3.3532479
+CAN,Canada,1994,3.3743949
+CAN,Canada,1995,3.3956749
+CAN,Canada,1996,3.4170895
+CAN,Canada,1997,3.4386392
+CAN,Canada,1998,3.4603245
+CAN,Canada,1999,3.4821467
+CAN,Canada,2000,3.5041068
+CAN,Canada,2001,3.5189161
+CAN,Canada,2002,3.5337877
+CAN,Canada,2003,3.5487225
+CAN,Canada,2004,3.5637205
+CAN,Canada,2005,3.5787816
+CAN,Canada,2006,3.5939064
+CAN,Canada,2007,3.6090953
+CAN,Canada,2008,3.6243484
+CAN,Canada,2009,3.6396656
+CAN,Canada,2010,3.6550479
+CAN,Canada,2011,3.6623251
+CAN,Canada,2012,3.6696167
+CAN,Canada,2013,3.6769228
+CAN,Canada,2014,3.6842434
+CAN,Canada,2015,3.6915786
+CAN,Canada,2016,3.6989286
+CAN,Canada,2017,3.7062931
+CAN,Canada,2018,3.7136722
+CAN,Canada,2019,3.7210660
+CAN,Canada,2020,3.7284746
+CAN,Canada,2021,3.7354198
+CAN,Canada,2022,3.7520208
+CAN,Canada,2023,3.7687757
+CHE,Switzerland,1990,3.4631965
+CHE,Switzerland,1991,3.4696670
+CHE,Switzerland,1992,3.4761496
+CHE,Switzerland,1993,3.4826441
+CHE,Switzerland,1994,3.4891510
+CHE,Switzerland,1995,3.4956698
+CHE,Switzerland,1996,3.5022008
+CHE,Switzerland,1997,3.5087442
+CHE,Switzerland,1998,3.5152998
+CHE,Switzerland,1999,3.5218678
+CHE,Switzerland,2000,3.5284476
+CHE,Switzerland,2001,3.5389483
+CHE,Switzerland,2002,3.5494804
+CHE,Switzerland,2003,3.5600436
+CHE,Switzerland,2004,3.5706384
+CHE,Switzerland,2005,3.5812647
+CHE,Switzerland,2006,3.5919228
+CHE,Switzerland,2007,3.6026125
+CHE,Switzerland,2008,3.6133337
+CHE,Switzerland,2009,3.6240871
+CHE,Switzerland,2010,3.6348724
+CHE,Switzerland,2011,3.6423447
+CHE,Switzerland,2012,3.6498322
+CHE,Switzerland,2013,3.6573353
+CHE,Switzerland,2014,3.6648538
+CHE,Switzerland,2015,3.6723876
+CHE,Switzerland,2016,3.6799369
+CHE,Switzerland,2017,3.6875019
+CHE,Switzerland,2018,3.6950824
+CHE,Switzerland,2019,3.7026784
+CHE,Switzerland,2020,3.7102900
+CHE,Switzerland,2021,3.7217975
+CHE,Switzerland,2022,3.7333798
+CHE,Switzerland,2023,3.7450378
+CHL,Chile,1990,2.6350281
+CHL,Chile,1991,2.6498117
+CHL,Chile,1992,2.6646781
+CHL,Chile,1993,2.6796279
+CHL,Chile,1994,2.6946616
+CHL,Chile,1995,2.7097797
+CHL,Chile,1996,2.7249827
+CHL,Chile,1997,2.7402709
+CHL,Chile,1998,2.7556448
+CHL,Chile,1999,2.7711048
+CHL,Chile,2000,2.7866518
+CHL,Chile,2001,2.8052926
+CHL,Chile,2002,2.8240578
+CHL,Chile,2003,2.8429489
+CHL,Chile,2004,2.8619659
+CHL,Chile,2005,2.8811104
+CHL,Chile,2006,2.9003832
+CHL,Chile,2007,2.9197845
+CHL,Chile,2008,2.9393158
+CHL,Chile,2009,2.9589775
+CHL,Chile,2010,2.9787710
+CHL,Chile,2011,2.9968798
+CHL,Chile,2012,3.0150983
+CHL,Chile,2013,3.0334280
+CHL,Chile,2014,3.0518689
+CHL,Chile,2015,3.0704219
+CHL,Chile,2016,3.0890880
+CHL,Chile,2017,3.1078670
+CHL,Chile,2018,3.1267607
+CHL,Chile,2019,3.1457689
+CHL,Chile,2020,3.1648929
+CHL,Chile,2021,3.1892221
+CHL,Chile,2022,3.2139874
+CHL,Chile,2023,3.2391992
+CHN,China,1990,1.9560775
+CHN,China,1991,1.9911969
+CHN,China,1992,2.0269468
+CHN,China,1993,2.0633385
+CHN,China,1994,2.1003838
+CHN,China,1995,2.1380939
+CHN,China,1996,2.1720846
+CHN,China,1997,2.2066154
+CHN,China,1998,2.2416954
+CHN,China,1999,2.2773330
+CHN,China,2000,2.3135374
+CHN,China,2001,2.3296835
+CHN,China,2002,2.3459425
+CHN,China,2003,2.3623152
+CHN,China,2004,2.3788018
+CHN,China,2005,2.3954036
+CHN,China,2006,2.4044585
+CHN,China,2007,2.4135478
+CHN,China,2008,2.4226713
+CHN,China,2009,2.4318295
+CHN,China,2010,2.4410219
+CHN,China,2011,2.4754698
+CHN,China,2012,2.5104036
+CHN,China,2013,2.5458305
+CHN,China,2014,2.5746222
+CHN,China,2015,2.5990279
+CHN,China,2016,2.6236651
+CHN,China,2017,2.6485360
+CHN,China,2018,2.6736424
+CHN,China,2019,2.6989870
+CHN,China,2020,2.7245717
+CHN,China,2021,2.7329051
+CHN,China,2022,2.7413063
+CHN,China,2023,2.7497756
+CIV,Côte d&apos;Ivoire,1990,1.2763691
+CIV,Côte d&apos;Ivoire,1991,1.2907054
+CIV,Côte d&apos;Ivoire,1992,1.3052028
+CIV,Côte d&apos;Ivoire,1993,1.3198632
+CIV,Côte d&apos;Ivoire,1994,1.3346881
+CIV,Côte d&apos;Ivoire,1995,1.3496796
+CIV,Côte d&apos;Ivoire,1996,1.3648394
+CIV,Côte d&apos;Ivoire,1997,1.3801695
+CIV,Côte d&apos;Ivoire,1998,1.3956718
+CIV,Côte d&apos;Ivoire,1999,1.4113483
+CIV,Côte d&apos;Ivoire,2000,1.4272008
+CIV,Côte d&apos;Ivoire,2001,1.4371884
+CIV,Côte d&apos;Ivoire,2002,1.4472458
+CIV,Côte d&apos;Ivoire,2003,1.4573736
+CIV,Côte d&apos;Ivoire,2004,1.4675723
+CIV,Côte d&apos;Ivoire,2005,1.4778425
+CIV,Côte d&apos;Ivoire,2006,1.4881843
+CIV,Côte d&apos;Ivoire,2007,1.4985987
+CIV,Côte d&apos;Ivoire,2008,1.5090859
+CIV,Côte d&apos;Ivoire,2009,1.5196464
+CIV,Côte d&apos;Ivoire,2010,1.5302809
+CIV,Côte d&apos;Ivoire,2011,1.5478176
+CIV,Côte d&apos;Ivoire,2012,1.5655551
+CIV,Côte d&apos;Ivoire,2013,1.5834959
+CIV,Côte d&apos;Ivoire,2014,1.6016424
+CIV,Côte d&apos;Ivoire,2015,1.6199968
+CIV,Côte d&apos;Ivoire,2016,1.6385615
+CIV,Côte d&apos;Ivoire,2017,1.6573389
+CIV,Côte d&apos;Ivoire,2018,1.6763315
+CIV,Côte d&apos;Ivoire,2019,1.6955419
+CIV,Côte d&apos;Ivoire,2020,1.7135382
+CIV,Côte d&apos;Ivoire,2021,1.7174473
+CIV,Côte d&apos;Ivoire,2022,1.7301775
+CIV,Côte d&apos;Ivoire,2023,1.7432348
+CMR,Cameroon,1990,1.5207918
+CMR,Cameroon,1991,1.5421541
+CMR,Cameroon,1992,1.5638165
+CMR,Cameroon,1993,1.5857832
+CMR,Cameroon,1994,1.6080586
+CMR,Cameroon,1995,1.6306468
+CMR,Cameroon,1996,1.6535523
+CMR,Cameroon,1997,1.6767795
+CMR,Cameroon,1998,1.7003330
+CMR,Cameroon,1999,1.7204961
+CMR,Cameroon,2000,1.7386806
+CMR,Cameroon,2001,1.7513752
+CMR,Cameroon,2002,1.7641624
+CMR,Cameroon,2003,1.7770430
+CMR,Cameroon,2004,1.7900176
+CMR,Cameroon,2005,1.8030870
+CMR,Cameroon,2006,1.8162519
+CMR,Cameroon,2007,1.8295127
+CMR,Cameroon,2008,1.8428705
+CMR,Cameroon,2009,1.8563257
+CMR,Cameroon,2010,1.8698792
+CMR,Cameroon,2011,1.8727431
+CMR,Cameroon,2012,1.8756115
+CMR,Cameroon,2013,1.8784842
+CMR,Cameroon,2014,1.8813614
+CMR,Cameroon,2015,1.8842429
+CMR,Cameroon,2016,1.8871289
+CMR,Cameroon,2017,1.8900193
+CMR,Cameroon,2018,1.8929141
+CMR,Cameroon,2019,1.8958132
+CMR,Cameroon,2020,1.8987169
+CMR,Cameroon,2021,1.9143094
+CMR,Cameroon,2022,1.9302834
+CMR,Cameroon,2023,1.9466505
+COD,D.R. of the Congo,1990,1.3514340
+COD,D.R. of the Congo,1991,1.3760904
+COD,D.R. of the Congo,1992,1.4011967
+COD,D.R. of the Congo,1993,1.4267610
+COD,D.R. of the Congo,1994,1.4527917
+COD,D.R. of the Congo,1995,1.4792974
+COD,D.R. of the Congo,1996,1.4937829
+COD,D.R. of the Congo,1997,1.5084101
+COD,D.R. of the Congo,1998,1.5231806
+COD,D.R. of the Congo,1999,1.5380958
+COD,D.R. of the Congo,2000,1.5531571
+COD,D.R. of the Congo,2001,1.5611961
+COD,D.R. of the Congo,2002,1.5692767
+COD,D.R. of the Congo,2003,1.5773991
+COD,D.R. of the Congo,2004,1.5855637
+COD,D.R. of the Congo,2005,1.5937705
+COD,D.R. of the Congo,2006,1.5995141
+COD,D.R. of the Congo,2007,1.6052785
+COD,D.R. of the Congo,2008,1.6110636
+COD,D.R. of the Congo,2009,1.6168696
+COD,D.R. of the Congo,2010,1.6226964
+COD,D.R. of the Congo,2011,1.6365838
+COD,D.R. of the Congo,2012,1.6505899
+COD,D.R. of the Congo,2013,1.6647160
+COD,D.R. of the Congo,2014,1.7031132
+COD,D.R. of the Congo,2015,1.7341506
+COD,D.R. of the Congo,2016,1.7642143
+COD,D.R. of the Congo,2017,1.7806394
+COD,D.R. of the Congo,2018,1.7972175
+COD,D.R. of the Congo,2019,1.8034338
+COD,D.R. of the Congo,2020,1.8097192
+COD,D.R. of the Congo,2021,1.8160744
+COD,D.R. of the Congo,2022,1.8225006
+COD,D.R. of the Congo,2023,1.8289986
+COG,Congo,1990,1.7779814
+COG,Congo,1991,1.8020808
+COG,Congo,1992,1.8265067
+COG,Congo,1993,1.8512639
+COG,Congo,1994,1.8763565
+COG,Congo,1995,1.9017893
+COG,Congo,1996,1.9166099
+COG,Congo,1997,1.9315460
+COG,Congo,1998,1.9465983
+COG,Congo,1999,1.9617680
+COG,Congo,2000,1.9770560
+COG,Congo,2001,1.9840474
+COG,Congo,2002,1.9910636
+COG,Congo,2003,1.9981045
+COG,Congo,2004,2.0051703
+COG,Congo,2005,2.0122612
+COG,Congo,2006,2.0145583
+COG,Congo,2007,2.0168583
+COG,Congo,2008,2.0191607
+COG,Congo,2009,2.0214658
+COG,Congo,2010,2.0237737
+COG,Congo,2011,2.0491323
+COG,Congo,2012,2.0748088
+COG,Congo,2013,2.1008072
+COG,Congo,2014,2.1271312
+COG,Congo,2015,2.1537850
+COG,Congo,2016,2.1565275
+COG,Congo,2017,2.1592791
+COG,Congo,2018,2.1620398
+COG,Congo,2019,2.1648092
+COG,Congo,2020,2.1675880
+COG,Congo,2021,2.1703761
+COG,Congo,2022,2.1731730
+COG,Congo,2023,2.1759794
+COL,Colombia,1990,1.9207304
+COL,Colombia,1991,1.9436814
+COL,Colombia,1992,1.9669068
+COL,Colombia,1993,1.9904095
+COL,Colombia,1994,2.0141933
+COL,Colombia,1995,2.0382612
+COL,Colombia,1996,2.0626166
+COL,Colombia,1997,2.0872631
+COL,Colombia,1998,2.1122041
+COL,Colombia,1999,2.1374431
+COL,Colombia,2000,2.1629837
+COL,Colombia,2001,2.1843112
+COL,Colombia,2002,2.2058489
+COL,Colombia,2003,2.2275991
+COL,Colombia,2004,2.2495639
+COL,Colombia,2005,2.2717452
+COL,Colombia,2006,2.2941451
+COL,Colombia,2007,2.3167660
+COL,Colombia,2008,2.3396099
+COL,Colombia,2009,2.3626790
+COL,Colombia,2010,2.3859756
+COL,Colombia,2011,2.4106882
+COL,Colombia,2012,2.4356568
+COL,Colombia,2013,2.4608843
+COL,Colombia,2014,2.4863727
+COL,Colombia,2015,2.5121253
+COL,Colombia,2016,2.5381448
+COL,Colombia,2017,2.5629780
+COL,Colombia,2018,2.5808203
+COL,Colombia,2019,2.5987871
+COL,Colombia,2020,2.6168790
+COL,Colombia,2021,2.6382592
+COL,Colombia,2022,2.6601255
+COL,Colombia,2023,2.6824913
+COM,Comoros,1990,
+COM,Comoros,1991,
+COM,Comoros,1992,
+COM,Comoros,1993,
+COM,Comoros,1994,
+COM,Comoros,1995,
+COM,Comoros,1996,
+COM,Comoros,1997,
+COM,Comoros,1998,
+COM,Comoros,1999,
+COM,Comoros,2000,
+COM,Comoros,2001,
+COM,Comoros,2002,
+COM,Comoros,2003,
+COM,Comoros,2004,
+COM,Comoros,2005,
+COM,Comoros,2006,
+COM,Comoros,2007,
+COM,Comoros,2008,
+COM,Comoros,2009,
+COM,Comoros,2010,
+COM,Comoros,2011,
+COM,Comoros,2012,
+COM,Comoros,2013,
+COM,Comoros,2014,
+COM,Comoros,2015,
+COM,Comoros,2016,
+COM,Comoros,2017,
+COM,Comoros,2018,
+COM,Comoros,2019,
+COM,Comoros,2020,
+COM,Comoros,2021,
+COM,Comoros,2022,
+COM,Comoros,2023,
+CPV,Cabo Verde,1990,
+CPV,Cabo Verde,1991,
+CPV,Cabo Verde,1992,
+CPV,Cabo Verde,1993,
+CPV,Cabo Verde,1994,
+CPV,Cabo Verde,1995,
+CPV,Cabo Verde,1996,
+CPV,Cabo Verde,1997,
+CPV,Cabo Verde,1998,
+CPV,Cabo Verde,1999,
+CPV,Cabo Verde,2000,
+CPV,Cabo Verde,2001,
+CPV,Cabo Verde,2002,
+CPV,Cabo Verde,2003,
+CPV,Cabo Verde,2004,
+CPV,Cabo Verde,2005,
+CPV,Cabo Verde,2006,
+CPV,Cabo Verde,2007,
+CPV,Cabo Verde,2008,
+CPV,Cabo Verde,2009,
+CPV,Cabo Verde,2010,
+CPV,Cabo Verde,2011,
+CPV,Cabo Verde,2012,
+CPV,Cabo Verde,2013,
+CPV,Cabo Verde,2014,
+CPV,Cabo Verde,2015,
+CPV,Cabo Verde,2016,
+CPV,Cabo Verde,2017,
+CPV,Cabo Verde,2018,
+CPV,Cabo Verde,2019,
+CPV,Cabo Verde,2020,
+CPV,Cabo Verde,2021,
+CPV,Cabo Verde,2022,
+CPV,Cabo Verde,2023,
+CRI,Costa Rica,1990,2.2500193
+CRI,Costa Rica,1991,2.2705388
+CRI,Costa Rica,1992,2.2912455
+CRI,Costa Rica,1993,2.3121409
+CRI,Costa Rica,1994,2.3332272
+CRI,Costa Rica,1995,2.3545053
+CRI,Costa Rica,1996,2.3682761
+CRI,Costa Rica,1997,2.3821273
+CRI,Costa Rica,1998,2.3960598
+CRI,Costa Rica,1999,2.4100735
+CRI,Costa Rica,2000,2.4241691
+CRI,Costa Rica,2001,2.4483330
+CRI,Costa Rica,2002,2.4727376
+CRI,Costa Rica,2003,2.4973855
+CRI,Costa Rica,2004,2.5222793
+CRI,Costa Rica,2005,2.5474210
+CRI,Costa Rica,2006,2.5419226
+CRI,Costa Rica,2007,2.5364358
+CRI,Costa Rica,2008,2.5309610
+CRI,Costa Rica,2009,2.5254982
+CRI,Costa Rica,2010,2.5200469
+CRI,Costa Rica,2011,2.5459220
+CRI,Costa Rica,2012,2.5681093
+CRI,Costa Rica,2013,2.5858326
+CRI,Costa Rica,2014,2.6036785
+CRI,Costa Rica,2015,2.6216474
+CRI,Costa Rica,2016,2.6397402
+CRI,Costa Rica,2017,2.6579580
+CRI,Costa Rica,2018,2.6763017
+CRI,Costa Rica,2019,2.6947718
+CRI,Costa Rica,2020,2.7133694
+CRI,Costa Rica,2021,2.7089527
+CRI,Costa Rica,2022,2.7045553
+CRI,Costa Rica,2023,2.7001767
+CUW,Curaçao,1990,
+CUW,Curaçao,1991,
+CUW,Curaçao,1992,
+CUW,Curaçao,1993,
+CUW,Curaçao,1994,
+CUW,Curaçao,1995,
+CUW,Curaçao,1996,
+CUW,Curaçao,1997,
+CUW,Curaçao,1998,
+CUW,Curaçao,1999,
+CUW,Curaçao,2000,
+CUW,Curaçao,2001,
+CUW,Curaçao,2002,
+CUW,Curaçao,2003,
+CUW,Curaçao,2004,
+CUW,Curaçao,2005,
+CUW,Curaçao,2006,
+CUW,Curaçao,2007,
+CUW,Curaçao,2008,
+CUW,Curaçao,2009,
+CUW,Curaçao,2010,
+CUW,Curaçao,2011,
+CUW,Curaçao,2012,
+CUW,Curaçao,2013,
+CUW,Curaçao,2014,
+CUW,Curaçao,2015,
+CUW,Curaçao,2016,
+CUW,Curaçao,2017,
+CUW,Curaçao,2018,
+CUW,Curaçao,2019,
+CUW,Curaçao,2020,
+CUW,Curaçao,2021,
+CUW,Curaçao,2022,
+CUW,Curaçao,2023,
+CYM,Cayman Islands,1990,
+CYM,Cayman Islands,1991,
+CYM,Cayman Islands,1992,
+CYM,Cayman Islands,1993,
+CYM,Cayman Islands,1994,
+CYM,Cayman Islands,1995,
+CYM,Cayman Islands,1996,
+CYM,Cayman Islands,1997,
+CYM,Cayman Islands,1998,
+CYM,Cayman Islands,1999,
+CYM,Cayman Islands,2000,
+CYM,Cayman Islands,2001,
+CYM,Cayman Islands,2002,
+CYM,Cayman Islands,2003,
+CYM,Cayman Islands,2004,
+CYM,Cayman Islands,2005,
+CYM,Cayman Islands,2006,
+CYM,Cayman Islands,2007,
+CYM,Cayman Islands,2008,
+CYM,Cayman Islands,2009,
+CYM,Cayman Islands,2010,
+CYM,Cayman Islands,2011,
+CYM,Cayman Islands,2012,
+CYM,Cayman Islands,2013,
+CYM,Cayman Islands,2014,
+CYM,Cayman Islands,2015,
+CYM,Cayman Islands,2016,
+CYM,Cayman Islands,2017,
+CYM,Cayman Islands,2018,
+CYM,Cayman Islands,2019,
+CYM,Cayman Islands,2020,
+CYM,Cayman Islands,2021,
+CYM,Cayman Islands,2022,
+CYM,Cayman Islands,2023,
+CYP,Cyprus,1990,2.3060467
+CYP,Cyprus,1991,2.3293772
+CYP,Cyprus,1992,2.3529434
+CYP,Cyprus,1993,2.3767481
+CYP,Cyprus,1994,2.4007936
+CYP,Cyprus,1995,2.4250824
+CYP,Cyprus,1996,2.4496171
+CYP,Cyprus,1997,2.4743998
+CYP,Cyprus,1998,2.4994333
+CYP,Cyprus,1999,2.5247200
+CYP,Cyprus,2000,2.5502627
+CYP,Cyprus,2001,2.5698447
+CYP,Cyprus,2002,2.5863607
+CYP,Cyprus,2003,2.6029832
+CYP,Cyprus,2004,2.6197124
+CYP,Cyprus,2005,2.6365490
+CYP,Cyprus,2006,2.6534939
+CYP,Cyprus,2007,2.6705477
+CYP,Cyprus,2008,2.6877110
+CYP,Cyprus,2009,2.7049849
+CYP,Cyprus,2010,2.7223694
+CYP,Cyprus,2011,2.7420173
+CYP,Cyprus,2012,2.7618070
+CYP,Cyprus,2013,2.7817395
+CYP,Cyprus,2014,2.8018157
+CYP,Cyprus,2015,2.8220370
+CYP,Cyprus,2016,2.8424044
+CYP,Cyprus,2017,2.8629184
+CYP,Cyprus,2018,2.8835807
+CYP,Cyprus,2019,2.9043920
+CYP,Cyprus,2020,2.9253535
+CYP,Cyprus,2021,2.9477239
+CYP,Cyprus,2022,2.9705195
+CYP,Cyprus,2023,2.9937513
+CZE,Czechia,1990,3.1143918
+CZE,Czechia,1991,3.1650066
+CZE,Czechia,1992,3.2164435
+CZE,Czechia,1993,3.2687168
+CZE,Czechia,1994,3.3218393
+CZE,Czechia,1995,3.3758254
+CZE,Czechia,1996,3.4145019
+CZE,Czechia,1997,3.4536211
+CZE,Czechia,1998,3.4931889
+CZE,Czechia,1999,3.5332098
+CZE,Czechia,2000,3.5736892
+CZE,Czechia,2001,3.5820525
+CZE,Czechia,2002,3.5904353
+CZE,Czechia,2003,3.5988376
+CZE,Czechia,2004,3.6072598
+CZE,Czechia,2005,3.6157014
+CZE,Czechia,2006,3.6198323
+CZE,Czechia,2007,3.6239679
+CZE,Czechia,2008,3.6281085
+CZE,Czechia,2009,3.6322534
+CZE,Czechia,2010,3.6364033
+CZE,Czechia,2011,3.6574783
+CZE,Czechia,2012,3.6707122
+CZE,Czechia,2013,3.6919861
+CZE,Czechia,2014,3.7026689
+CZE,Czechia,2015,3.7107015
+CZE,Czechia,2016,3.7295120
+CZE,Czechia,2017,3.7430067
+CZE,Czechia,2018,3.7538373
+CZE,Czechia,2019,3.7646992
+CZE,Czechia,2020,3.7691844
+CZE,Czechia,2021,3.7736802
+CZE,Czechia,2022,3.7781875
+CZE,Czechia,2023,3.7827055
+DEU,Germany,1990,3.4302666
+DEU,Germany,1991,3.4436352
+DEU,Germany,1992,3.4570556
+DEU,Germany,1993,3.4705281
+DEU,Germany,1994,3.4840534
+DEU,Germany,1995,3.4976315
+DEU,Germany,1996,3.5112622
+DEU,Germany,1997,3.5249462
+DEU,Germany,1998,3.5386837
+DEU,Germany,1999,3.5524745
+DEU,Germany,2000,3.5663190
+DEU,Germany,2001,3.5749264
+DEU,Germany,2002,3.5835545
+DEU,Germany,2003,3.5922034
+DEU,Germany,2004,3.6008732
+DEU,Germany,2005,3.6095641
+DEU,Germany,2006,3.6182756
+DEU,Germany,2007,3.6270084
+DEU,Germany,2008,3.6357622
+DEU,Germany,2009,3.6445372
+DEU,Germany,2010,3.6533332
+DEU,Germany,2011,3.6557763
+DEU,Germany,2012,3.6582205
+DEU,Germany,2013,3.6606667
+DEU,Germany,2014,3.6631145
+DEU,Germany,2015,3.6655641
+DEU,Germany,2016,3.6680150
+DEU,Germany,2017,3.6704676
+DEU,Germany,2018,3.6729221
+DEU,Germany,2019,3.6753778
+DEU,Germany,2020,3.6778357
+DEU,Germany,2021,3.6869128
+DEU,Germany,2022,3.6960368
+DEU,Germany,2023,3.7052083
+DJI,Djibouti,1990,
+DJI,Djibouti,1991,
+DJI,Djibouti,1992,
+DJI,Djibouti,1993,
+DJI,Djibouti,1994,
+DJI,Djibouti,1995,
+DJI,Djibouti,1996,
+DJI,Djibouti,1997,
+DJI,Djibouti,1998,
+DJI,Djibouti,1999,
+DJI,Djibouti,2000,
+DJI,Djibouti,2001,
+DJI,Djibouti,2002,
+DJI,Djibouti,2003,
+DJI,Djibouti,2004,
+DJI,Djibouti,2005,
+DJI,Djibouti,2006,
+DJI,Djibouti,2007,
+DJI,Djibouti,2008,
+DJI,Djibouti,2009,
+DJI,Djibouti,2010,
+DJI,Djibouti,2011,
+DJI,Djibouti,2012,
+DJI,Djibouti,2013,
+DJI,Djibouti,2014,
+DJI,Djibouti,2015,
+DJI,Djibouti,2016,
+DJI,Djibouti,2017,
+DJI,Djibouti,2018,
+DJI,Djibouti,2019,
+DJI,Djibouti,2020,
+DJI,Djibouti,2021,
+DJI,Djibouti,2022,
+DJI,Djibouti,2023,
+DMA,Dominica,1990,
+DMA,Dominica,1991,
+DMA,Dominica,1992,
+DMA,Dominica,1993,
+DMA,Dominica,1994,
+DMA,Dominica,1995,
+DMA,Dominica,1996,
+DMA,Dominica,1997,
+DMA,Dominica,1998,
+DMA,Dominica,1999,
+DMA,Dominica,2000,
+DMA,Dominica,2001,
+DMA,Dominica,2002,
+DMA,Dominica,2003,
+DMA,Dominica,2004,
+DMA,Dominica,2005,
+DMA,Dominica,2006,
+DMA,Dominica,2007,
+DMA,Dominica,2008,
+DMA,Dominica,2009,
+DMA,Dominica,2010,
+DMA,Dominica,2011,
+DMA,Dominica,2012,
+DMA,Dominica,2013,
+DMA,Dominica,2014,
+DMA,Dominica,2015,
+DMA,Dominica,2016,
+DMA,Dominica,2017,
+DMA,Dominica,2018,
+DMA,Dominica,2019,
+DMA,Dominica,2020,
+DMA,Dominica,2021,
+DMA,Dominica,2022,
+DMA,Dominica,2023,
+DNK,Denmark,1990,3.1043379
+DNK,Denmark,1991,3.1234818
+DNK,Denmark,1992,3.1427436
+DNK,Denmark,1993,3.1621244
+DNK,Denmark,1994,3.1816247
+DNK,Denmark,1995,3.2012448
+DNK,Denmark,1996,3.2209866
+DNK,Denmark,1997,3.2408497
+DNK,Denmark,1998,3.2608356
+DNK,Denmark,1999,3.2809443
+DNK,Denmark,2000,3.3011775
+DNK,Denmark,2001,3.3147187
+DNK,Denmark,2002,3.3283157
+DNK,Denmark,2003,3.3419685
+DNK,Denmark,2004,3.3556771
+DNK,Denmark,2005,3.3694420
+DNK,Denmark,2006,3.3832636
+DNK,Denmark,2007,3.3971417
+DNK,Denmark,2008,3.4110768
+DNK,Denmark,2009,3.4250691
+DNK,Denmark,2010,3.4391186
+DNK,Denmark,2011,3.4565549
+DNK,Denmark,2012,3.4740794
+DNK,Denmark,2013,3.4916930
+DNK,Denmark,2014,3.5093956
+DNK,Denmark,2015,3.5271883
+DNK,Denmark,2016,3.5450711
+DNK,Denmark,2017,3.5630443
+DNK,Denmark,2018,3.5811088
+DNK,Denmark,2019,3.5992649
+DNK,Denmark,2020,3.6175132
+DNK,Denmark,2021,3.6336863
+DNK,Denmark,2022,3.6500132
+DNK,Denmark,2023,3.6664958
+DOM,Dominican Republic,1990,1.9173923
+DOM,Dominican Republic,1991,1.9422297
+DOM,Dominican Republic,1992,1.9673887
+DOM,Dominican Republic,1993,1.9928739
+DOM,Dominican Republic,1994,2.0186889
+DOM,Dominican Republic,1995,2.0448384
+DOM,Dominican Republic,1996,2.0671430
+DOM,Dominican Republic,1997,2.0896904
+DOM,Dominican Republic,1998,2.1124842
+DOM,Dominican Republic,1999,2.1355264
+DOM,Dominican Republic,2000,2.1588199
+DOM,Dominican Republic,2001,2.1751642
+DOM,Dominican Republic,2002,2.1916325
+DOM,Dominican Republic,2003,2.2082253
+DOM,Dominican Republic,2004,2.2249436
+DOM,Dominican Republic,2005,2.2417886
+DOM,Dominican Republic,2006,2.2771096
+DOM,Dominican Republic,2007,2.3129873
+DOM,Dominican Republic,2008,2.3494301
+DOM,Dominican Republic,2009,2.3864470
+DOM,Dominican Republic,2010,2.4240472
+DOM,Dominican Republic,2011,2.4703102
+DOM,Dominican Republic,2012,2.5174558
+DOM,Dominican Republic,2013,2.5636966
+DOM,Dominican Republic,2014,2.5965364
+DOM,Dominican Republic,2015,2.6297967
+DOM,Dominican Republic,2016,2.6634834
+DOM,Dominican Republic,2017,2.6976013
+DOM,Dominican Republic,2018,2.7321563
+DOM,Dominican Republic,2019,2.7671540
+DOM,Dominican Republic,2020,2.8026001
+DOM,Dominican Republic,2021,2.8422649
+DOM,Dominican Republic,2022,2.8833880
+DOM,Dominican Republic,2023,2.9260371
+DZA,Algeria,1990,1.5129479
+DZA,Algeria,1991,1.5515462
+DZA,Algeria,1992,1.5911292
+DZA,Algeria,1993,1.6317221
+DZA,Algeria,1994,1.6733506
+DZA,Algeria,1995,1.7143431
+DZA,Algeria,1996,1.7472061
+DZA,Algeria,1997,1.7806990
+DZA,Algeria,1998,1.8148340
+DZA,Algeria,1999,1.8496232
+DZA,Algeria,2000,1.8850795
+DZA,Algeria,2001,1.9000146
+DZA,Algeria,2002,1.9150683
+DZA,Algeria,2003,1.9302410
+DZA,Algeria,2004,1.9455341
+DZA,Algeria,2005,1.9609482
+DZA,Algeria,2006,1.9764845
+DZA,Algeria,2007,1.9921440
+DZA,Algeria,2008,2.0079274
+DZA,Algeria,2009,2.0238359
+DZA,Algeria,2010,2.0398705
+DZA,Algeria,2011,2.0755086
+DZA,Algeria,2012,2.1117692
+DZA,Algeria,2013,2.1486635
+DZA,Algeria,2014,2.1862023
+DZA,Algeria,2015,2.2243967
+DZA,Algeria,2016,2.2632587
+DZA,Algeria,2017,2.3027995
+DZA,Algeria,2018,2.3430309
+DZA,Algeria,2019,2.3839655
+DZA,Algeria,2020,2.4256151
+DZA,Algeria,2021,2.4526689
+DZA,Algeria,2022,2.4804287
+DZA,Algeria,2023,2.5089183
+ECU,Ecuador,1990,2.2163615
+ECU,Ecuador,1991,2.2390137
+ECU,Ecuador,1992,2.2618971
+ECU,Ecuador,1993,2.2850144
+ECU,Ecuador,1994,2.3083682
+ECU,Ecuador,1995,2.3319604
+ECU,Ecuador,1996,2.3557940
+ECU,Ecuador,1997,2.3798711
+ECU,Ecuador,1998,2.4041941
+ECU,Ecuador,1999,2.4287658
+ECU,Ecuador,2000,2.4535887
+ECU,Ecuador,2001,2.4842765
+ECU,Ecuador,2002,2.5153482
+ECU,Ecuador,2003,2.5468085
+ECU,Ecuador,2004,2.5725436
+ECU,Ecuador,2005,2.5941625
+ECU,Ecuador,2006,2.6159630
+ECU,Ecuador,2007,2.6379468
+ECU,Ecuador,2008,2.6601152
+ECU,Ecuador,2009,2.6824701
+ECU,Ecuador,2010,2.7050126
+ECU,Ecuador,2011,2.7113371
+ECU,Ecuador,2012,2.7176766
+ECU,Ecuador,2013,2.7240310
+ECU,Ecuador,2014,2.7304001
+ECU,Ecuador,2015,2.7367840
+ECU,Ecuador,2016,2.7431829
+ECU,Ecuador,2017,2.7495966
+ECU,Ecuador,2018,2.7560256
+ECU,Ecuador,2019,2.7624695
+ECU,Ecuador,2020,2.7689285
+ECU,Ecuador,2021,2.8261821
+ECU,Ecuador,2022,2.7983963
+ECU,Ecuador,2023,2.8253806
+EGY,Egypt,1990,1.6855797
+EGY,Egypt,1991,1.7169229
+EGY,Egypt,1992,1.7428768
+EGY,Egypt,1993,1.7692229
+EGY,Egypt,1994,1.7959672
+EGY,Egypt,1995,1.8231159
+EGY,Egypt,1996,1.8506750
+EGY,Egypt,1997,1.8786507
+EGY,Egypt,1998,1.9070492
+EGY,Egypt,1999,1.9358771
+EGY,Egypt,2000,1.9651407
+EGY,Egypt,2001,2.0011308
+EGY,Egypt,2002,2.0377800
+EGY,Egypt,2003,2.0751004
+EGY,Egypt,2004,2.1131043
+EGY,Egypt,2005,2.1518044
+EGY,Egypt,2006,2.1912131
+EGY,Egypt,2007,2.2313437
+EGY,Egypt,2008,2.2722092
+EGY,Egypt,2009,2.3138230
+EGY,Egypt,2010,2.3561990
+EGY,Egypt,2011,2.3955903
+EGY,Egypt,2012,2.4356401
+EGY,Egypt,2013,2.4763596
+EGY,Egypt,2014,2.5177598
+EGY,Egypt,2015,2.5598521
+EGY,Egypt,2016,2.5886300
+EGY,Egypt,2017,2.6176879
+EGY,Egypt,2018,2.6470723
+EGY,Egypt,2019,2.6767864
+EGY,Egypt,2020,2.7068341
+EGY,Egypt,2021,2.7547047
+EGY,Egypt,2022,2.8048589
+EGY,Egypt,2023,2.8574324
+ESP,Spain,1990,2.4305100
+ESP,Spain,1991,2.4537191
+ESP,Spain,1992,2.4771495
+ESP,Spain,1993,2.5008039
+ESP,Spain,1994,2.5246840
+ESP,Spain,1995,2.5487921
+ESP,Spain,1996,2.5688269
+ESP,Spain,1997,2.5853164
+ESP,Spain,1998,2.6019115
+ESP,Spain,1999,2.6186132
+ESP,Spain,2000,2.6354225
+ESP,Spain,2001,2.6517241
+ESP,Spain,2002,2.6681266
+ESP,Spain,2003,2.6846306
+ESP,Spain,2004,2.7012367
+ESP,Spain,2005,2.7179458
+ESP,Spain,2006,2.7347581
+ESP,Spain,2007,2.7516742
+ESP,Spain,2008,2.7686951
+ESP,Spain,2009,2.7858212
+ESP,Spain,2010,2.8030531
+ESP,Spain,2011,2.8227518
+ESP,Spain,2012,2.8425884
+ESP,Spain,2013,2.8625648
+ESP,Spain,2014,2.8826814
+ESP,Spain,2015,2.9029396
+ESP,Spain,2016,2.9233398
+ESP,Spain,2017,2.9438837
+ESP,Spain,2018,2.9645717
+ESP,Spain,2019,2.9854052
+ESP,Spain,2020,3.0063851
+ESP,Spain,2021,3.0282297
+ESP,Spain,2022,3.0504599
+ESP,Spain,2023,3.0730839
+EST,Estonia,1990,2.7984099
+EST,Estonia,1991,2.8435614
+EST,Estonia,1992,2.8894415
+EST,Estonia,1993,2.9360614
+EST,Estonia,1994,2.9834340
+EST,Estonia,1995,3.0315707
+EST,Estonia,1996,3.0838904
+EST,Estonia,1997,3.1371129
+EST,Estonia,1998,3.1912541
+EST,Estonia,1999,3.2463295
+EST,Estonia,2000,3.3023555
+EST,Estonia,2001,3.3172369
+EST,Estonia,2002,3.3321855
+EST,Estonia,2003,3.3472013
+EST,Estonia,2004,3.3622849
+EST,Estonia,2005,3.3774364
+EST,Estonia,2006,3.3962612
+EST,Estonia,2007,3.4151912
+EST,Estonia,2008,3.4342265
+EST,Estonia,2009,3.4533679
+EST,Estonia,2010,3.4726160
+EST,Estonia,2011,3.4881308
+EST,Estonia,2012,3.4992557
+EST,Estonia,2013,3.5193694
+EST,Estonia,2014,3.4970279
+EST,Estonia,2015,3.5081806
+EST,Estonia,2016,3.5126519
+EST,Estonia,2017,3.5238550
+EST,Estonia,2018,3.5463676
+EST,Estonia,2019,3.5339680
+EST,Estonia,2020,3.5216115
+EST,Estonia,2021,3.5419676
+EST,Estonia,2022,3.5625784
+EST,Estonia,2023,3.5834482
+ETH,Ethiopia,1990,1.0741675
+ETH,Ethiopia,1991,1.0851846
+ETH,Ethiopia,1992,1.0963147
+ETH,Ethiopia,1993,1.1075590
+ETH,Ethiopia,1994,1.1189185
+ETH,Ethiopia,1995,1.1303946
+ETH,Ethiopia,1996,1.1419884
+ETH,Ethiopia,1997,1.1537011
+ETH,Ethiopia,1998,1.1655339
+ETH,Ethiopia,1999,1.1774881
+ETH,Ethiopia,2000,1.1895649
+ETH,Ethiopia,2001,1.1984556
+ETH,Ethiopia,2002,1.2074127
+ETH,Ethiopia,2003,1.2164369
+ETH,Ethiopia,2004,1.2255284
+ETH,Ethiopia,2005,1.2346878
+ETH,Ethiopia,2006,1.2439158
+ETH,Ethiopia,2007,1.2532127
+ETH,Ethiopia,2008,1.2625791
+ETH,Ethiopia,2009,1.2720155
+ETH,Ethiopia,2010,1.2815224
+ETH,Ethiopia,2011,1.2997473
+ETH,Ethiopia,2012,1.3182316
+ETH,Ethiopia,2013,1.3369787
+ETH,Ethiopia,2014,1.3559923
+ETH,Ethiopia,2015,1.3752763
+ETH,Ethiopia,2016,1.3948346
+ETH,Ethiopia,2017,1.4146711
+ETH,Ethiopia,2018,1.4347897
+ETH,Ethiopia,2019,1.4551944
+ETH,Ethiopia,2020,1.4758892
+ETH,Ethiopia,2021,1.4969144
+ETH,Ethiopia,2022,1.5190198
+ETH,Ethiopia,2023,1.5422730
+FIN,Finland,1990,2.9600329
+FIN,Finland,1991,2.9767642
+FIN,Finland,1992,2.9935904
+FIN,Finland,1993,3.0105114
+FIN,Finland,1994,3.0275280
+FIN,Finland,1995,3.0446408
+FIN,Finland,1996,3.0618505
+FIN,Finland,1997,3.0791576
+FIN,Finland,1998,3.0965624
+FIN,Finland,1999,3.1140654
+FIN,Finland,2000,3.1316674
+FIN,Finland,2001,3.1514940
+FIN,Finland,2002,3.1714466
+FIN,Finland,2003,3.1915250
+FIN,Finland,2004,3.2117305
+FIN,Finland,2005,3.2320640
+FIN,Finland,2006,3.2525265
+FIN,Finland,2007,3.2731183
+FIN,Finland,2008,3.2938404
+FIN,Finland,2009,3.3146939
+FIN,Finland,2010,3.3356793
+FIN,Finland,2011,3.3540232
+FIN,Finland,2012,3.3724678
+FIN,Finland,2013,3.3910139
+FIN,Finland,2014,3.4096620
+FIN,Finland,2015,3.4284127
+FIN,Finland,2016,3.4472663
+FIN,Finland,2017,3.4662240
+FIN,Finland,2018,3.4852858
+FIN,Finland,2019,3.5044520
+FIN,Finland,2020,3.5237241
+FIN,Finland,2021,3.5486369
+FIN,Finland,2022,3.5739315
+FIN,Finland,2023,3.5996149
+FJI,Fiji,1990,2.1971271
+FJI,Fiji,1991,2.2186713
+FJI,Fiji,1992,2.2404270
+FJI,Fiji,1993,2.2623959
+FJI,Fiji,1994,2.2845802
+FJI,Fiji,1995,2.3069820
+FJI,Fiji,1996,2.3296037
+FJI,Fiji,1997,2.3524470
+FJI,Fiji,1998,2.3755143
+FJI,Fiji,1999,2.3988078
+FJI,Fiji,2000,2.4223297
+FJI,Fiji,2001,2.4428601
+FJI,Fiji,2002,2.4635646
+FJI,Fiji,2003,2.4844446
+FJI,Fiji,2004,2.5055013
+FJI,Fiji,2005,2.5267367
+FJI,Fiji,2006,2.5481520
+FJI,Fiji,2007,2.5665534
+FJI,Fiji,2008,2.5811787
+FJI,Fiji,2009,2.5958872
+FJI,Fiji,2010,2.6106794
+FJI,Fiji,2011,2.6206286
+FJI,Fiji,2012,2.6306155
+FJI,Fiji,2013,2.6406403
+FJI,Fiji,2014,2.6507034
+FJI,Fiji,2015,2.6608050
+FJI,Fiji,2016,2.6709452
+FJI,Fiji,2017,2.6811240
+FJI,Fiji,2018,2.6913414
+FJI,Fiji,2019,2.7015977
+FJI,Fiji,2020,2.7118931
+FJI,Fiji,2021,2.7017872
+FJI,Fiji,2022,2.7191012
+FJI,Fiji,2023,2.7367132
+FRA,France,1990,2.8011343
+FRA,France,1991,2.8100615
+FRA,France,1992,2.8190169
+FRA,France,1993,2.8280010
+FRA,France,1994,2.8370135
+FRA,France,1995,2.8460548
+FRA,France,1996,2.8551252
+FRA,France,1997,2.8642242
+FRA,France,1998,2.8733523
+FRA,France,1999,2.8825095
+FRA,France,2000,2.8916957
+FRA,France,2001,2.9077618
+FRA,France,2002,2.9239173
+FRA,France,2003,2.9401624
+FRA,France,2004,2.9564979
+FRA,France,2005,2.9729240
+FRA,France,2006,2.9894412
+FRA,France,2007,3.0060503
+FRA,France,2008,3.0227518
+FRA,France,2009,3.0395463
+FRA,France,2010,3.0564337
+FRA,France,2011,3.0752633
+FRA,France,2012,3.0942090
+FRA,France,2013,3.1132715
+FRA,France,2014,3.1324513
+FRA,France,2015,3.1517491
+FRA,France,2016,3.1711659
+FRA,France,2017,3.1907024
+FRA,France,2018,3.2103593
+FRA,France,2019,3.2301373
+FRA,France,2020,3.2500370
+FRA,France,2021,3.2705147
+FRA,France,2022,3.2912869
+FRA,France,2023,3.3123598
+GAB,Gabon,1990,1.7654008
+GAB,Gabon,1991,1.7977245
+GAB,Gabon,1992,1.8306400
+GAB,Gabon,1993,1.8641582
+GAB,Gabon,1994,1.8982899
+GAB,Gabon,1995,1.9330467
+GAB,Gabon,1996,1.9695710
+GAB,Gabon,1997,2.0067854
+GAB,Gabon,1998,2.0447028
+GAB,Gabon,1999,2.0833366
+GAB,Gabon,2000,2.1227007
+GAB,Gabon,2001,2.1559696
+GAB,Gabon,2002,2.1897602
+GAB,Gabon,2003,2.2240803
+GAB,Gabon,2004,2.2589383
+GAB,Gabon,2005,2.2943425
+GAB,Gabon,2006,2.3248084
+GAB,Gabon,2007,2.3556786
+GAB,Gabon,2008,2.3869588
+GAB,Gabon,2009,2.4186542
+GAB,Gabon,2010,2.4507706
+GAB,Gabon,2011,2.5104747
+GAB,Gabon,2012,2.5678205
+GAB,Gabon,2013,2.6097713
+GAB,Gabon,2014,2.6524074
+GAB,Gabon,2015,2.6957400
+GAB,Gabon,2016,2.7397807
+GAB,Gabon,2017,2.7845409
+GAB,Gabon,2018,2.8300321
+GAB,Gabon,2019,2.8762670
+GAB,Gabon,2020,2.9232566
+GAB,Gabon,2021,2.9595039
+GAB,Gabon,2022,2.9968731
+GAB,Gabon,2023,3.0354075
+GBR,United Kingdom,1990,3.1971662
+GBR,United Kingdom,1991,3.2271142
+GBR,United Kingdom,1992,3.2573428
+GBR,United Kingdom,1993,3.2878547
+GBR,United Kingdom,1994,3.3186522
+GBR,United Kingdom,1995,3.3497384
+GBR,United Kingdom,1996,3.3811154
+GBR,United Kingdom,1997,3.4127865
+GBR,United Kingdom,1998,3.4447546
+GBR,United Kingdom,1999,3.4770219
+GBR,United Kingdom,2000,3.5095913
+GBR,United Kingdom,2001,3.5284812
+GBR,United Kingdom,2002,3.5474727
+GBR,United Kingdom,2003,3.5665665
+GBR,United Kingdom,2004,3.5857630
+GBR,United Kingdom,2005,3.6050627
+GBR,United Kingdom,2006,3.6244667
+GBR,United Kingdom,2007,3.6439748
+GBR,United Kingdom,2008,3.6635878
+GBR,United Kingdom,2009,3.6833065
+GBR,United Kingdom,2010,3.7031314
+GBR,United Kingdom,2011,3.7108953
+GBR,United Kingdom,2012,3.7186756
+GBR,United Kingdom,2013,3.7264721
+GBR,United Kingdom,2014,3.7342849
+GBR,United Kingdom,2015,3.7421143
+GBR,United Kingdom,2016,3.7499602
+GBR,United Kingdom,2017,3.7578223
+GBR,United Kingdom,2018,3.7657008
+GBR,United Kingdom,2019,3.7735960
+GBR,United Kingdom,2020,3.7815077
+GBR,United Kingdom,2021,3.8026395
+GBR,United Kingdom,2022,3.8244154
+GBR,United Kingdom,2023,3.8464491
+GEO,Georgia,1990,
+GEO,Georgia,1991,
+GEO,Georgia,1992,
+GEO,Georgia,1993,
+GEO,Georgia,1994,
+GEO,Georgia,1995,
+GEO,Georgia,1996,
+GEO,Georgia,1997,
+GEO,Georgia,1998,
+GEO,Georgia,1999,
+GEO,Georgia,2000,
+GEO,Georgia,2001,
+GEO,Georgia,2002,
+GEO,Georgia,2003,
+GEO,Georgia,2004,
+GEO,Georgia,2005,
+GEO,Georgia,2006,
+GEO,Georgia,2007,
+GEO,Georgia,2008,
+GEO,Georgia,2009,
+GEO,Georgia,2010,
+GEO,Georgia,2011,
+GEO,Georgia,2012,
+GEO,Georgia,2013,
+GEO,Georgia,2014,
+GEO,Georgia,2015,
+GEO,Georgia,2016,
+GEO,Georgia,2017,
+GEO,Georgia,2018,
+GEO,Georgia,2019,
+GEO,Georgia,2020,
+GEO,Georgia,2021,
+GEO,Georgia,2022,
+GEO,Georgia,2023,
+GHA,Ghana,1990,1.8741181
+GHA,Ghana,1991,1.9026617
+GHA,Ghana,1992,1.9316399
+GHA,Ghana,1993,1.9610597
+GHA,Ghana,1994,1.9909275
+GHA,Ghana,1995,2.0212500
+GHA,Ghana,1996,2.0403800
+GHA,Ghana,1997,2.0596910
+GHA,Ghana,1998,2.0791848
+GHA,Ghana,1999,2.0988629
+GHA,Ghana,2000,2.1187274
+GHA,Ghana,2001,2.1307926
+GHA,Ghana,2002,2.1429262
+GHA,Ghana,2003,2.1551292
+GHA,Ghana,2004,2.1674016
+GHA,Ghana,2005,2.1797435
+GHA,Ghana,2006,2.1953988
+GHA,Ghana,2007,2.2111666
+GHA,Ghana,2008,2.2270474
+GHA,Ghana,2009,2.2430425
+GHA,Ghana,2010,2.2591522
+GHA,Ghana,2011,2.2874472
+GHA,Ghana,2012,2.3160965
+GHA,Ghana,2013,2.3451047
+GHA,Ghana,2014,2.3744764
+GHA,Ghana,2015,2.4042156
+GHA,Ghana,2016,2.4343276
+GHA,Ghana,2017,2.4648166
+GHA,Ghana,2018,2.4956875
+GHA,Ghana,2019,2.5269449
+GHA,Ghana,2020,2.5585940
+GHA,Ghana,2021,2.6002753
+GHA,Ghana,2022,2.6421678
+GHA,Ghana,2023,2.6586757
+GIN,Guinea,1990,
+GIN,Guinea,1991,
+GIN,Guinea,1992,
+GIN,Guinea,1993,
+GIN,Guinea,1994,
+GIN,Guinea,1995,
+GIN,Guinea,1996,
+GIN,Guinea,1997,
+GIN,Guinea,1998,
+GIN,Guinea,1999,
+GIN,Guinea,2000,
+GIN,Guinea,2001,
+GIN,Guinea,2002,
+GIN,Guinea,2003,
+GIN,Guinea,2004,
+GIN,Guinea,2005,
+GIN,Guinea,2006,
+GIN,Guinea,2007,
+GIN,Guinea,2008,
+GIN,Guinea,2009,
+GIN,Guinea,2010,
+GIN,Guinea,2011,
+GIN,Guinea,2012,
+GIN,Guinea,2013,
+GIN,Guinea,2014,
+GIN,Guinea,2015,
+GIN,Guinea,2016,
+GIN,Guinea,2017,
+GIN,Guinea,2018,
+GIN,Guinea,2019,
+GIN,Guinea,2020,
+GIN,Guinea,2021,
+GIN,Guinea,2022,
+GIN,Guinea,2023,
+GMB,Gambia,1990,1.1802821
+GMB,Gambia,1991,1.1981317
+GMB,Gambia,1992,1.2162511
+GMB,Gambia,1993,1.2346448
+GMB,Gambia,1994,1.2533164
+GMB,Gambia,1995,1.2722706
+GMB,Gambia,1996,1.2787271
+GMB,Gambia,1997,1.2852162
+GMB,Gambia,1998,1.2917384
+GMB,Gambia,1999,1.2982936
+GMB,Gambia,2000,1.3048822
+GMB,Gambia,2001,1.3181592
+GMB,Gambia,2002,1.3315713
+GMB,Gambia,2003,1.3451200
+GMB,Gambia,2004,1.3588064
+GMB,Gambia,2005,1.3726321
+GMB,Gambia,2006,1.3893542
+GMB,Gambia,2007,1.4062800
+GMB,Gambia,2008,1.4234121
+GMB,Gambia,2009,1.4407529
+GMB,Gambia,2010,1.4583048
+GMB,Gambia,2011,1.4717230
+GMB,Gambia,2012,1.4852644
+GMB,Gambia,2013,1.4989307
+GMB,Gambia,2014,1.5127226
+GMB,Gambia,2015,1.5266414
+GMB,Gambia,2016,1.4789647
+GMB,Gambia,2017,1.4327769
+GMB,Gambia,2018,1.3880315
+GMB,Gambia,2019,1.4111214
+GMB,Gambia,2020,1.4345953
+GMB,Gambia,2021,1.4531472
+GMB,Gambia,2022,1.4726124
+GMB,Gambia,2023,1.4930456
+GNB,Guinea-Bissau,1990,
+GNB,Guinea-Bissau,1991,
+GNB,Guinea-Bissau,1992,
+GNB,Guinea-Bissau,1993,
+GNB,Guinea-Bissau,1994,
+GNB,Guinea-Bissau,1995,
+GNB,Guinea-Bissau,1996,
+GNB,Guinea-Bissau,1997,
+GNB,Guinea-Bissau,1998,
+GNB,Guinea-Bissau,1999,
+GNB,Guinea-Bissau,2000,
+GNB,Guinea-Bissau,2001,
+GNB,Guinea-Bissau,2002,
+GNB,Guinea-Bissau,2003,
+GNB,Guinea-Bissau,2004,
+GNB,Guinea-Bissau,2005,
+GNB,Guinea-Bissau,2006,
+GNB,Guinea-Bissau,2007,
+GNB,Guinea-Bissau,2008,
+GNB,Guinea-Bissau,2009,
+GNB,Guinea-Bissau,2010,
+GNB,Guinea-Bissau,2011,
+GNB,Guinea-Bissau,2012,
+GNB,Guinea-Bissau,2013,
+GNB,Guinea-Bissau,2014,
+GNB,Guinea-Bissau,2015,
+GNB,Guinea-Bissau,2016,
+GNB,Guinea-Bissau,2017,
+GNB,Guinea-Bissau,2018,
+GNB,Guinea-Bissau,2019,
+GNB,Guinea-Bissau,2020,
+GNB,Guinea-Bissau,2021,
+GNB,Guinea-Bissau,2022,
+GNB,Guinea-Bissau,2023,
+GNQ,Equatorial Guinea,1990,
+GNQ,Equatorial Guinea,1991,
+GNQ,Equatorial Guinea,1992,
+GNQ,Equatorial Guinea,1993,
+GNQ,Equatorial Guinea,1994,
+GNQ,Equatorial Guinea,1995,
+GNQ,Equatorial Guinea,1996,
+GNQ,Equatorial Guinea,1997,
+GNQ,Equatorial Guinea,1998,
+GNQ,Equatorial Guinea,1999,
+GNQ,Equatorial Guinea,2000,
+GNQ,Equatorial Guinea,2001,
+GNQ,Equatorial Guinea,2002,
+GNQ,Equatorial Guinea,2003,
+GNQ,Equatorial Guinea,2004,
+GNQ,Equatorial Guinea,2005,
+GNQ,Equatorial Guinea,2006,
+GNQ,Equatorial Guinea,2007,
+GNQ,Equatorial Guinea,2008,
+GNQ,Equatorial Guinea,2009,
+GNQ,Equatorial Guinea,2010,
+GNQ,Equatorial Guinea,2011,
+GNQ,Equatorial Guinea,2012,
+GNQ,Equatorial Guinea,2013,
+GNQ,Equatorial Guinea,2014,
+GNQ,Equatorial Guinea,2015,
+GNQ,Equatorial Guinea,2016,
+GNQ,Equatorial Guinea,2017,
+GNQ,Equatorial Guinea,2018,
+GNQ,Equatorial Guinea,2019,
+GNQ,Equatorial Guinea,2020,
+GNQ,Equatorial Guinea,2021,
+GNQ,Equatorial Guinea,2022,
+GNQ,Equatorial Guinea,2023,
+GRC,Greece,1990,2.5299261
+GRC,Greece,1991,2.5571129
+GRC,Greece,1992,2.5765250
+GRC,Greece,1993,2.5951333
+GRC,Greece,1994,2.6138761
+GRC,Greece,1995,2.6327546
+GRC,Greece,1996,2.6517692
+GRC,Greece,1997,2.6709211
+GRC,Greece,1998,2.6902113
+GRC,Greece,1999,2.7096410
+GRC,Greece,2000,2.7292109
+GRC,Greece,2001,2.7497644
+GRC,Greece,2002,2.7704725
+GRC,Greece,2003,2.7913368
+GRC,Greece,2004,2.8123581
+GRC,Greece,2005,2.8335378
+GRC,Greece,2006,2.8548770
+GRC,Greece,2007,2.8763766
+GRC,Greece,2008,2.8980386
+GRC,Greece,2009,2.9198637
+GRC,Greece,2010,2.9418528
+GRC,Greece,2011,2.9627454
+GRC,Greece,2012,2.9837866
+GRC,Greece,2013,3.0049767
+GRC,Greece,2014,3.0263176
+GRC,Greece,2015,3.0478103
+GRC,Greece,2016,3.0694554
+GRC,Greece,2017,3.0912542
+GRC,Greece,2018,3.1132078
+GRC,Greece,2019,3.1353176
+GRC,Greece,2020,3.1575840
+GRC,Greece,2021,3.1855645
+GRC,Greece,2022,3.2141249
+GRC,Greece,2023,3.2432802
+GRD,Grenada,1990,
+GRD,Grenada,1991,
+GRD,Grenada,1992,
+GRD,Grenada,1993,
+GRD,Grenada,1994,
+GRD,Grenada,1995,
+GRD,Grenada,1996,
+GRD,Grenada,1997,
+GRD,Grenada,1998,
+GRD,Grenada,1999,
+GRD,Grenada,2000,
+GRD,Grenada,2001,
+GRD,Grenada,2002,
+GRD,Grenada,2003,
+GRD,Grenada,2004,
+GRD,Grenada,2005,
+GRD,Grenada,2006,
+GRD,Grenada,2007,
+GRD,Grenada,2008,
+GRD,Grenada,2009,
+GRD,Grenada,2010,
+GRD,Grenada,2011,
+GRD,Grenada,2012,
+GRD,Grenada,2013,
+GRD,Grenada,2014,
+GRD,Grenada,2015,
+GRD,Grenada,2016,
+GRD,Grenada,2017,
+GRD,Grenada,2018,
+GRD,Grenada,2019,
+GRD,Grenada,2020,
+GRD,Grenada,2021,
+GRD,Grenada,2022,
+GRD,Grenada,2023,
+GTM,Guatemala,1990,1.5053005
+GTM,Guatemala,1991,1.5198570
+GTM,Guatemala,1992,1.5345542
+GTM,Guatemala,1993,1.5493935
+GTM,Guatemala,1994,1.5643765
+GTM,Guatemala,1995,1.5795043
+GTM,Guatemala,1996,1.5936143
+GTM,Guatemala,1997,1.6078504
+GTM,Guatemala,1998,1.6222138
+GTM,Guatemala,1999,1.6367055
+GTM,Guatemala,2000,1.6513265
+GTM,Guatemala,2001,1.6441174
+GTM,Guatemala,2002,1.6369396
+GTM,Guatemala,2003,1.6297933
+GTM,Guatemala,2004,1.6226780
+GTM,Guatemala,2005,1.6155939
+GTM,Guatemala,2006,1.6471523
+GTM,Guatemala,2007,1.6793271
+GTM,Guatemala,2008,1.7113976
+GTM,Guatemala,2009,1.7365346
+GTM,Guatemala,2010,1.7620407
+GTM,Guatemala,2011,1.7824392
+GTM,Guatemala,2012,1.8030740
+GTM,Guatemala,2013,1.8239475
+GTM,Guatemala,2014,1.8450629
+GTM,Guatemala,2015,1.8664225
+GTM,Guatemala,2016,1.8880296
+GTM,Guatemala,2017,1.9098866
+GTM,Guatemala,2018,1.9319968
+GTM,Guatemala,2019,1.9543629
+GTM,Guatemala,2020,1.9769878
+GTM,Guatemala,2021,1.9875797
+GTM,Guatemala,2022,1.9982284
+GTM,Guatemala,2023,2.0405638
+GUY,Guyana,1990,2.2472243
+GUY,Guyana,1991,2.2653277
+GUY,Guyana,1992,2.2835767
+GUY,Guyana,1993,2.3019729
+GUY,Guyana,1994,2.3205171
+GUY,Guyana,1995,2.3392107
+GUY,Guyana,1996,2.3580549
+GUY,Guyana,1997,2.3770509
+GUY,Guyana,1998,2.3962002
+GUY,Guyana,1999,2.4155035
+GUY,Guyana,2000,2.4349623
+GUY,Guyana,2001,2.4519160
+GUY,Guyana,2002,2.4689877
+GUY,Guyana,2003,2.4861784
+GUY,Guyana,2004,2.5034888
+GUY,Guyana,2005,2.5209196
+GUY,Guyana,2006,2.5384719
+GUY,Guyana,2007,2.5561464
+GUY,Guyana,2008,2.5693734
+GUY,Guyana,2009,2.5814042
+GUY,Guyana,2010,2.5934913
+GUY,Guyana,2011,2.6054885
+GUY,Guyana,2012,2.6175411
+GUY,Guyana,2013,2.6296494
+GUY,Guyana,2014,2.6418138
+GUY,Guyana,2015,2.6540341
+GUY,Guyana,2016,2.6663113
+GUY,Guyana,2017,2.6786451
+GUY,Guyana,2018,2.6910360
+GUY,Guyana,2019,2.7034843
+GUY,Guyana,2020,2.7159903
+GUY,Guyana,2021,2.7304411
+GUY,Guyana,2022,2.7450967
+GUY,Guyana,2023,2.7599611
+HKG,"China, Hong Kong SAR",1990,2.6579995
+HKG,"China, Hong Kong SAR",1991,2.6649680
+HKG,"China, Hong Kong SAR",1992,2.6719551
+HKG,"China, Hong Kong SAR",1993,2.6789603
+HKG,"China, Hong Kong SAR",1994,2.6859839
+HKG,"China, Hong Kong SAR",1995,2.6930258
+HKG,"China, Hong Kong SAR",1996,2.6949558
+HKG,"China, Hong Kong SAR",1997,2.6968873
+HKG,"China, Hong Kong SAR",1998,2.6988201
+HKG,"China, Hong Kong SAR",1999,2.7007542
+HKG,"China, Hong Kong SAR",2000,2.7026896
+HKG,"China, Hong Kong SAR",2001,2.7738247
+HKG,"China, Hong Kong SAR",2002,2.8468316
+HKG,"China, Hong Kong SAR",2003,2.9217603
+HKG,"China, Hong Kong SAR",2004,2.9986610
+HKG,"China, Hong Kong SAR",2005,3.0775859
+HKG,"China, Hong Kong SAR",2006,3.0904675
+HKG,"China, Hong Kong SAR",2007,3.1034029
+HKG,"China, Hong Kong SAR",2008,3.1163924
+HKG,"China, Hong Kong SAR",2009,3.1294363
+HKG,"China, Hong Kong SAR",2010,3.1425347
+HKG,"China, Hong Kong SAR",2011,3.1882899
+HKG,"China, Hong Kong SAR",2012,3.2064972
+HKG,"China, Hong Kong SAR",2013,3.2248085
+HKG,"China, Hong Kong SAR",2014,3.2432239
+HKG,"China, Hong Kong SAR",2015,3.2731948
+HKG,"China, Hong Kong SAR",2016,3.2893643
+HKG,"China, Hong Kong SAR",2017,3.3056138
+HKG,"China, Hong Kong SAR",2018,3.3121359
+HKG,"China, Hong Kong SAR",2019,3.3186710
+HKG,"China, Hong Kong SAR",2020,3.3274045
+HKG,"China, Hong Kong SAR",2021,3.3361609
+HKG,"China, Hong Kong SAR",2022,3.3449407
+HKG,"China, Hong Kong SAR",2023,3.3603702
+HND,Honduras,1990,1.7676289
+HND,Honduras,1991,1.7787644
+HND,Honduras,1992,1.7899698
+HND,Honduras,1993,1.8012460
+HND,Honduras,1994,1.8125932
+HND,Honduras,1995,1.8240119
+HND,Honduras,1996,1.8355025
+HND,Honduras,1997,1.8470656
+HND,Honduras,1998,1.8587015
+HND,Honduras,1999,1.8704106
+HND,Honduras,2000,1.8821934
+HND,Honduras,2001,1.8998133
+HND,Honduras,2002,1.9175979
+HND,Honduras,2003,1.9355491
+HND,Honduras,2004,1.9536685
+HND,Honduras,2005,1.9719573
+HND,Honduras,2006,1.9904174
+HND,Honduras,2007,2.0090504
+HND,Honduras,2008,2.0278575
+HND,Honduras,2009,2.0468409
+HND,Honduras,2010,2.0660021
+HND,Honduras,2011,2.1043074
+HND,Honduras,2012,2.1433227
+HND,Honduras,2013,2.1830616
+HND,Honduras,2014,2.2235374
+HND,Honduras,2015,2.2647634
+HND,Honduras,2016,2.3067541
+HND,Honduras,2017,2.3495231
+HND,Honduras,2018,2.3930850
+HND,Honduras,2019,2.4374547
+HND,Honduras,2020,2.4826469
+HND,Honduras,2021,2.5161047
+HND,Honduras,2022,2.5506012
+HND,Honduras,2023,2.5775890
+HRV,Croatia,1990,2.6805842
+HRV,Croatia,1991,2.7036808
+HRV,Croatia,1992,2.7269762
+HRV,Croatia,1993,2.7504725
+HRV,Croatia,1994,2.7741714
+HRV,Croatia,1995,2.7980742
+HRV,Croatia,1996,2.8201199
+HRV,Croatia,1997,2.8423395
+HRV,Croatia,1998,2.8647339
+HRV,Croatia,1999,2.8873050
+HRV,Croatia,2000,2.9100537
+HRV,Croatia,2001,2.9377019
+HRV,Croatia,2002,2.9656129
+HRV,Croatia,2003,2.9937890
+HRV,Croatia,2004,3.0222328
+HRV,Croatia,2005,3.0509470
+HRV,Croatia,2006,3.0858302
+HRV,Croatia,2007,3.1211126
+HRV,Croatia,2008,3.1567984
+HRV,Croatia,2009,3.1928921
+HRV,Croatia,2010,3.2293985
+HRV,Croatia,2011,3.2570450
+HRV,Croatia,2012,3.2964556
+HRV,Croatia,2013,3.3369579
+HRV,Croatia,2014,3.3785901
+HRV,Croatia,2015,3.4213917
+HRV,Croatia,2016,3.4654040
+HRV,Croatia,2017,3.5106699
+HRV,Croatia,2018,3.5572348
+HRV,Croatia,2019,3.6051455
+HRV,Croatia,2020,3.6544499
+HRV,Croatia,2021,3.7052004
+HRV,Croatia,2022,3.7574496
+HRV,Croatia,2023,3.8112535
+HTI,Haiti,1990,1.3488615
+HTI,Haiti,1991,1.3638740
+HTI,Haiti,1992,1.3790535
+HTI,Haiti,1993,1.3944020
+HTI,Haiti,1994,1.4099213
+HTI,Haiti,1995,1.4256134
+HTI,Haiti,1996,1.4414802
+HTI,Haiti,1997,1.4575235
+HTI,Haiti,1998,1.4737452
+HTI,Haiti,1999,1.4901477
+HTI,Haiti,2000,1.5067327
+HTI,Haiti,2001,1.5170646
+HTI,Haiti,2002,1.5274673
+HTI,Haiti,2003,1.5379413
+HTI,Haiti,2004,1.5484872
+HTI,Haiti,2005,1.5591054
+HTI,Haiti,2006,1.5697963
+HTI,Haiti,2007,1.5805607
+HTI,Haiti,2008,1.5913988
+HTI,Haiti,2009,1.6023113
+HTI,Haiti,2010,1.6132984
+HTI,Haiti,2011,1.6303102
+HTI,Haiti,2012,1.6475012
+HTI,Haiti,2013,1.6648736
+HTI,Haiti,2014,1.6824292
+HTI,Haiti,2015,1.7001698
+HTI,Haiti,2016,1.7158912
+HTI,Haiti,2017,1.7295113
+HTI,Haiti,2018,1.7407219
+HTI,Haiti,2019,1.7521812
+HTI,Haiti,2020,1.7638955
+HTI,Haiti,2021,1.7758722
+HTI,Haiti,2022,1.7881181
+HTI,Haiti,2023,1.8006407
+HUN,Hungary,1990,2.8035908
+HUN,Hungary,1991,2.8190548
+HUN,Hungary,1992,2.8346043
+HUN,Hungary,1993,2.8502395
+HUN,Hungary,1994,2.8659608
+HUN,Hungary,1995,2.8817689
+HUN,Hungary,1996,2.8976643
+HUN,Hungary,1997,2.9136474
+HUN,Hungary,1998,2.9297185
+HUN,Hungary,1999,2.9458780
+HUN,Hungary,2000,2.9621272
+HUN,Hungary,2001,2.9919887
+HUN,Hungary,2002,3.0221515
+HUN,Hungary,2003,3.0526183
+HUN,Hungary,2004,3.0833921
+HUN,Hungary,2005,3.1144762
+HUN,Hungary,2006,3.1458738
+HUN,Hungary,2007,3.1775880
+HUN,Hungary,2008,3.2096217
+HUN,Hungary,2009,3.2419784
+HUN,Hungary,2010,3.2746611
+HUN,Hungary,2011,3.2901938
+HUN,Hungary,2012,3.3058004
+HUN,Hungary,2013,3.3214810
+HUN,Hungary,2014,3.3372359
+HUN,Hungary,2015,3.3530655
+HUN,Hungary,2016,3.3689702
+HUN,Hungary,2017,3.3849504
+HUN,Hungary,2018,3.4010062
+HUN,Hungary,2019,3.4171386
+HUN,Hungary,2020,3.4333470
+HUN,Hungary,2021,3.4728737
+HUN,Hungary,2022,3.5134048
+HUN,Hungary,2023,3.5549729
+IDN,Indonesia,1990,1.8953046
+IDN,Indonesia,1991,1.9225140
+IDN,Indonesia,1992,1.9501140
+IDN,Indonesia,1993,1.9781102
+IDN,Indonesia,1994,2.0065084
+IDN,Indonesia,1995,2.0353141
+IDN,Indonesia,1996,2.0645337
+IDN,Indonesia,1997,2.0941725
+IDN,Indonesia,1998,2.1242368
+IDN,Indonesia,1999,2.1547329
+IDN,Indonesia,2000,2.1856666
+IDN,Indonesia,2001,2.2077458
+IDN,Indonesia,2002,2.2300479
+IDN,Indonesia,2003,2.2525754
+IDN,Indonesia,2004,2.2753305
+IDN,Indonesia,2005,2.2983153
+IDN,Indonesia,2006,2.3215327
+IDN,Indonesia,2007,2.3449843
+IDN,Indonesia,2008,2.3686728
+IDN,Indonesia,2009,2.3926005
+IDN,Indonesia,2010,2.4167702
+IDN,Indonesia,2011,2.4021311
+IDN,Indonesia,2012,2.3875806
+IDN,Indonesia,2013,2.3731182
+IDN,Indonesia,2014,2.3587434
+IDN,Indonesia,2015,2.3444557
+IDN,Indonesia,2016,2.3302546
+IDN,Indonesia,2017,2.3161395
+IDN,Indonesia,2018,2.3021097
+IDN,Indonesia,2019,2.2881651
+IDN,Indonesia,2020,2.2743049
+IDN,Indonesia,2021,2.2971368
+IDN,Indonesia,2022,2.3205338
+IDN,Indonesia,2023,2.3445129
+IND,India,1990,1.4869214
+IND,India,1991,1.5091027
+IND,India,1992,1.5316149
+IND,India,1993,1.5544629
+IND,India,1994,1.5776517
+IND,India,1995,1.6011864
+IND,India,1996,1.6403033
+IND,India,1997,1.6803756
+IND,India,1998,1.7183970
+IND,India,1999,1.7499446
+IND,India,2000,1.7820714
+IND,India,2001,1.7967817
+IND,India,2002,1.8116134
+IND,India,2003,1.8265676
+IND,India,2004,1.8416452
+IND,India,2005,1.8568473
+IND,India,2006,1.8782008
+IND,India,2007,1.8997996
+IND,India,2008,1.9216468
+IND,India,2009,1.9437454
+IND,India,2010,1.9660981
+IND,India,2011,1.9878916
+IND,India,2012,2.0099266
+IND,India,2013,2.0322058
+IND,India,2014,2.0547321
+IND,India,2015,2.0775080
+IND,India,2016,2.1005363
+IND,India,2017,2.1238201
+IND,India,2018,2.1473618
+IND,India,2019,2.1711645
+IND,India,2020,2.1952312
+IND,India,2021,2.2041016
+IND,India,2022,2.2130077
+IND,India,2023,2.2832620
+IRL,Ireland,1990,2.7290328
+IRL,Ireland,1991,2.7415044
+IRL,Ireland,1992,2.7540333
+IRL,Ireland,1993,2.7666197
+IRL,Ireland,1994,2.7792633
+IRL,Ireland,1995,2.7919648
+IRL,Ireland,1996,2.8047242
+IRL,Ireland,1997,2.8175421
+IRL,Ireland,1998,2.8304186
+IRL,Ireland,1999,2.8433537
+IRL,Ireland,2000,2.8563480
+IRL,Ireland,2001,2.8734324
+IRL,Ireland,2002,2.8906188
+IRL,Ireland,2003,2.9079080
+IRL,Ireland,2004,2.9253006
+IRL,Ireland,2005,2.9427972
+IRL,Ireland,2006,2.9603984
+IRL,Ireland,2007,2.9781051
+IRL,Ireland,2008,2.9959176
+IRL,Ireland,2009,3.0138364
+IRL,Ireland,2010,3.0318627
+IRL,Ireland,2011,3.0485628
+IRL,Ireland,2012,3.0653546
+IRL,Ireland,2013,3.0822392
+IRL,Ireland,2014,3.0992165
+IRL,Ireland,2015,3.1162875
+IRL,Ireland,2016,3.1334524
+IRL,Ireland,2017,3.1507120
+IRL,Ireland,2018,3.1680667
+IRL,Ireland,2019,3.1855168
+IRL,Ireland,2020,3.2030632
+IRL,Ireland,2021,3.2247133
+IRL,Ireland,2022,3.2467017
+IRL,Ireland,2023,3.2690349
+IRN,Iran (Islamic Republic of),1990,1.4130467
+IRN,Iran (Islamic Republic of),1991,1.4398474
+IRN,Iran (Islamic Republic of),1992,1.4671563
+IRN,Iran (Islamic Republic of),1993,1.4949832
+IRN,Iran (Islamic Republic of),1994,1.5233378
+IRN,Iran (Islamic Republic of),1995,1.5522304
+IRN,Iran (Islamic Republic of),1996,1.5816709
+IRN,Iran (Islamic Republic of),1997,1.6116697
+IRN,Iran (Islamic Republic of),1998,1.6422375
+IRN,Iran (Islamic Republic of),1999,1.6733851
+IRN,Iran (Islamic Republic of),2000,1.7051235
+IRN,Iran (Islamic Republic of),2001,1.7437410
+IRN,Iran (Islamic Republic of),2002,1.7821960
+IRN,Iran (Islamic Republic of),2003,1.8214990
+IRN,Iran (Islamic Republic of),2004,1.8616688
+IRN,Iran (Islamic Republic of),2005,1.9027244
+IRN,Iran (Islamic Republic of),2006,1.9446853
+IRN,Iran (Islamic Republic of),2007,1.9875718
+IRN,Iran (Islamic Republic of),2008,2.0314040
+IRN,Iran (Islamic Republic of),2009,2.0762029
+IRN,Iran (Islamic Republic of),2010,2.1219895
+IRN,Iran (Islamic Republic of),2011,2.1626949
+IRN,Iran (Islamic Republic of),2012,2.2041814
+IRN,Iran (Islamic Republic of),2013,2.2464635
+IRN,Iran (Islamic Republic of),2014,2.2895567
+IRN,Iran (Islamic Republic of),2015,2.3334765
+IRN,Iran (Islamic Republic of),2016,2.3782389
+IRN,Iran (Islamic Republic of),2017,2.4238601
+IRN,Iran (Islamic Republic of),2018,2.4703562
+IRN,Iran (Islamic Republic of),2019,2.5177443
+IRN,Iran (Islamic Republic of),2020,2.5640597
+IRN,Iran (Islamic Republic of),2021,2.6267612
+IRN,Iran (Islamic Republic of),2022,2.6938765
+IRN,Iran (Islamic Republic of),2023,2.7657948
+IRQ,Iraq,1990,1.5327011
+IRQ,Iraq,1991,1.5736454
+IRQ,Iraq,1992,1.6156834
+IRQ,Iraq,1993,1.6588445
+IRQ,Iraq,1994,1.7031586
+IRQ,Iraq,1995,1.7388449
+IRQ,Iraq,1996,1.7697346
+IRQ,Iraq,1997,1.8011731
+IRQ,Iraq,1998,1.8331699
+IRQ,Iraq,1999,1.8657353
+IRQ,Iraq,2000,1.8988792
+IRQ,Iraq,2001,1.9297748
+IRQ,Iraq,2002,1.9611731
+IRQ,Iraq,2003,1.9930823
+IRQ,Iraq,2004,2.0255105
+IRQ,Iraq,2005,2.0584664
+IRQ,Iraq,2006,2.0810595
+IRQ,Iraq,2007,2.1039004
+IRQ,Iraq,2008,2.1269920
+IRQ,Iraq,2009,2.1503372
+IRQ,Iraq,2010,2.1739385
+IRQ,Iraq,2011,2.1864221
+IRQ,Iraq,2012,2.1989772
+IRQ,Iraq,2013,2.2116046
+IRQ,Iraq,2014,2.2243044
+IRQ,Iraq,2015,2.2370770
+IRQ,Iraq,2016,2.2499232
+IRQ,Iraq,2017,2.2628431
+IRQ,Iraq,2018,2.2758369
+IRQ,Iraq,2019,2.2889059
+IRQ,Iraq,2020,2.3020494
+IRQ,Iraq,2021,2.3310747
+IRQ,Iraq,2022,2.3609941
+IRQ,Iraq,2023,2.3918421
+ISL,Iceland,1990,2.6409605
+ISL,Iceland,1991,2.6579702
+ISL,Iceland,1992,2.6750896
+ISL,Iceland,1993,2.6923192
+ISL,Iceland,1994,2.7096598
+ISL,Iceland,1995,2.7271121
+ISL,Iceland,1996,2.7463403
+ISL,Iceland,1997,2.7657042
+ISL,Iceland,1998,2.7852046
+ISL,Iceland,1999,2.8048425
+ISL,Iceland,2000,2.8246188
+ISL,Iceland,2001,2.8474743
+ISL,Iceland,2002,2.8705149
+ISL,Iceland,2003,2.8937418
+ISL,Iceland,2004,2.9171565
+ISL,Iceland,2005,2.9407609
+ISL,Iceland,2006,2.9628205
+ISL,Iceland,2007,2.9850454
+ISL,Iceland,2008,3.0074372
+ISL,Iceland,2009,3.0299969
+ISL,Iceland,2010,3.0527258
+ISL,Iceland,2011,3.0680759
+ISL,Iceland,2012,3.0835030
+ISL,Iceland,2013,3.0990078
+ISL,Iceland,2014,3.1145906
+ISL,Iceland,2015,3.1302519
+ISL,Iceland,2016,3.1459916
+ISL,Iceland,2017,3.1618109
+ISL,Iceland,2018,3.1777096
+ISL,Iceland,2019,3.1936879
+ISL,Iceland,2020,3.2008154
+ISL,Iceland,2021,3.2272437
+ISL,Iceland,2022,3.2541771
+ISL,Iceland,2023,3.2816272
+ISR,Israel,1990,3.1454115
+ISR,Israel,1991,3.1614509
+ISR,Israel,1992,3.1775723
+ISR,Israel,1993,3.1937757
+ISR,Israel,1994,3.2100618
+ISR,Israel,1995,3.2264309
+ISR,Israel,1996,3.2438779
+ISR,Israel,1997,3.2614188
+ISR,Israel,1998,3.2790549
+ISR,Israel,1999,3.2967861
+ISR,Israel,2000,3.3146133
+ISR,Israel,2001,3.3258748
+ISR,Israel,2002,3.3371742
+ISR,Israel,2003,3.3485122
+ISR,Israel,2004,3.3598888
+ISR,Israel,2005,3.3713038
+ISR,Israel,2006,3.4042428
+ISR,Israel,2007,3.4375033
+ISR,Israel,2008,3.4710889
+ISR,Israel,2009,3.5050027
+ISR,Israel,2010,3.5392480
+ISR,Israel,2011,3.5639076
+ISR,Israel,2012,3.5862479
+ISR,Israel,2013,3.6137435
+ISR,Israel,2014,3.6439788
+ISR,Israel,2015,3.6541135
+ISR,Israel,2016,3.6924405
+ISR,Israel,2017,3.7316210
+ISR,Israel,2018,3.7716792
+ISR,Israel,2019,3.8126390
+ISR,Israel,2020,3.8545265
+ISR,Israel,2021,3.8973680
+ISR,Israel,2022,3.9411905
+ISR,Israel,2023,3.9860229
+ITA,Italy,1990,2.5538454
+ITA,Italy,1991,2.5766487
+ITA,Italy,1992,2.5976179
+ITA,Italy,1993,2.6187580
+ITA,Italy,1994,2.6400697
+ITA,Italy,1995,2.6615553
+ITA,Italy,1996,2.6832154
+ITA,Italy,1997,2.7050521
+ITA,Italy,1998,2.7270663
+ITA,Italy,1999,2.7492597
+ITA,Italy,2000,2.7716336
+ITA,Italy,2001,2.7933569
+ITA,Italy,2002,2.8152504
+ITA,Italy,2003,2.8373156
+ITA,Italy,2004,2.8595536
+ITA,Italy,2005,2.8819659
+ITA,Italy,2006,2.9045539
+ITA,Italy,2007,2.9273190
+ITA,Italy,2008,2.9502625
+ITA,Italy,2009,2.9733858
+ITA,Italy,2010,2.9966903
+ITA,Italy,2011,3.0142395
+ITA,Italy,2012,3.0318916
+ITA,Italy,2013,3.0496473
+ITA,Italy,2014,3.0675068
+ITA,Italy,2015,3.0854707
+ITA,Italy,2016,3.1035399
+ITA,Italy,2017,3.1217148
+ITA,Italy,2018,3.1399965
+ITA,Italy,2019,3.1583850
+ITA,Italy,2020,3.1768813
+ITA,Italy,2021,3.2056625
+ITA,Italy,2022,3.2350507
+ITA,Italy,2023,3.2650619
+JAM,Jamaica,1990,2.3600335
+JAM,Jamaica,1991,2.3806062
+JAM,Jamaica,1992,2.4013581
+JAM,Jamaica,1993,2.4222910
+JAM,Jamaica,1994,2.4434063
+JAM,Jamaica,1995,2.4647057
+JAM,Jamaica,1996,2.4861910
+JAM,Jamaica,1997,2.5078633
+JAM,Jamaica,1998,2.5297246
+JAM,Jamaica,1999,2.5517764
+JAM,Jamaica,2000,2.5694251
+JAM,Jamaica,2001,2.5677783
+JAM,Jamaica,2002,2.5661325
+JAM,Jamaica,2003,2.5644879
+JAM,Jamaica,2004,2.5628445
+JAM,Jamaica,2005,2.5612018
+JAM,Jamaica,2006,2.5593562
+JAM,Jamaica,2007,2.5569203
+JAM,Jamaica,2008,2.5544868
+JAM,Jamaica,2009,2.5520554
+JAM,Jamaica,2010,2.5496264
+JAM,Jamaica,2011,2.5572393
+JAM,Jamaica,2012,2.5632749
+JAM,Jamaica,2013,2.5684254
+JAM,Jamaica,2014,2.5735862
+JAM,Jamaica,2015,2.5787573
+JAM,Jamaica,2016,2.5839388
+JAM,Jamaica,2017,2.5891306
+JAM,Jamaica,2018,2.5943332
+JAM,Jamaica,2019,2.5995460
+JAM,Jamaica,2020,2.6047692
+JAM,Jamaica,2021,2.6257164
+JAM,Jamaica,2022,2.6468325
+JAM,Jamaica,2023,2.6450348
+JOR,Jordan,1990,1.9395595
+JOR,Jordan,1991,1.9974864
+JOR,Jordan,1992,2.0571434
+JOR,Jordan,1993,2.1185822
+JOR,Jordan,1994,2.1818559
+JOR,Jordan,1995,2.2470193
+JOR,Jordan,1996,2.2934167
+JOR,Jordan,1997,2.3407719
+JOR,Jordan,1998,2.3891051
+JOR,Jordan,1999,2.4384360
+JOR,Jordan,2000,2.4887857
+JOR,Jordan,2001,2.5280001
+JOR,Jordan,2002,2.5652647
+JOR,Jordan,2003,2.5924079
+JOR,Jordan,2004,2.6198387
+JOR,Jordan,2005,2.6475596
+JOR,Jordan,2006,2.6735528
+JOR,Jordan,2007,2.6998012
+JOR,Jordan,2008,2.7263074
+JOR,Jordan,2009,2.7530737
+JOR,Jordan,2010,2.7801027
+JOR,Jordan,2011,2.7934098
+JOR,Jordan,2012,2.8067806
+JOR,Jordan,2013,2.8202155
+JOR,Jordan,2014,2.8337147
+JOR,Jordan,2015,2.8472784
+JOR,Jordan,2016,2.8609071
+JOR,Jordan,2017,2.8746011
+JOR,Jordan,2018,2.8883605
+JOR,Jordan,2019,2.9021859
+JOR,Jordan,2020,2.9160774
+JOR,Jordan,2021,2.9029369
+JOR,Jordan,2022,2.8898556
+JOR,Jordan,2023,2.8768332
+JPN,Japan,1990,3.1779618
+JPN,Japan,1991,3.1943824
+JPN,Japan,1992,3.2108877
+JPN,Japan,1993,3.2274783
+JPN,Japan,1994,3.2441549
+JPN,Japan,1995,3.2609177
+JPN,Japan,1996,3.2777667
+JPN,Japan,1997,3.2947030
+JPN,Japan,1998,3.3117268
+JPN,Japan,1999,3.3288386
+JPN,Japan,2000,3.3460388
+JPN,Japan,2001,3.3608677
+JPN,Japan,2002,3.3757627
+JPN,Japan,2003,3.3907235
+JPN,Japan,2004,3.4057505
+JPN,Japan,2005,3.4208443
+JPN,Japan,2006,3.4360046
+JPN,Japan,2007,3.4512327
+JPN,Japan,2008,3.4665279
+JPN,Japan,2009,3.4818909
+JPN,Japan,2010,3.4973221
+JPN,Japan,2011,3.5079329
+JPN,Japan,2012,3.5185759
+JPN,Japan,2013,3.5292513
+JPN,Japan,2014,3.5399590
+JPN,Japan,2015,3.5506992
+JPN,Japan,2016,3.5614722
+JPN,Japan,2017,3.5722778
+JPN,Japan,2018,3.5831161
+JPN,Japan,2019,3.5939872
+JPN,Japan,2020,3.6048913
+JPN,Japan,2021,3.6219232
+JPN,Japan,2022,3.6391270
+JPN,Japan,2023,3.6565044
+KAZ,Kazakhstan,1990,2.5693305
+KAZ,Kazakhstan,1991,2.6121562
+KAZ,Kazakhstan,1992,2.6556959
+KAZ,Kazakhstan,1993,2.6999609
+KAZ,Kazakhstan,1994,2.7449641
+KAZ,Kazakhstan,1995,2.7907174
+KAZ,Kazakhstan,1996,2.8370688
+KAZ,Kazakhstan,1997,2.8841901
+KAZ,Kazakhstan,1998,2.9320941
+KAZ,Kazakhstan,1999,2.9807937
+KAZ,Kazakhstan,2000,3.0303023
+KAZ,Kazakhstan,2001,3.0827148
+KAZ,Kazakhstan,2002,3.1360343
+KAZ,Kazakhstan,2003,3.1902757
+KAZ,Kazakhstan,2004,3.2454555
+KAZ,Kazakhstan,2005,3.3015895
+KAZ,Kazakhstan,2006,3.2871697
+KAZ,Kazakhstan,2007,3.2728131
+KAZ,Kazakhstan,2008,3.2585189
+KAZ,Kazakhstan,2009,3.2442875
+KAZ,Kazakhstan,2010,3.2301178
+KAZ,Kazakhstan,2011,3.2672822
+KAZ,Kazakhstan,2012,3.3048744
+KAZ,Kazakhstan,2013,3.3428991
+KAZ,Kazakhstan,2014,3.3813612
+KAZ,Kazakhstan,2015,3.4202659
+KAZ,Kazakhstan,2016,3.4371212
+KAZ,Kazakhstan,2017,3.4540591
+KAZ,Kazakhstan,2018,3.4710808
+KAZ,Kazakhstan,2019,3.4547932
+KAZ,Kazakhstan,2020,3.4386718
+KAZ,Kazakhstan,2021,3.4227142
+KAZ,Kazakhstan,2022,3.4069188
+KAZ,Kazakhstan,2023,3.3912828
+KEN,Kenya,1990,1.7056925
+KEN,Kenya,1991,1.7281966
+KEN,Kenya,1992,1.7501231
+KEN,Kenya,1993,1.7723277
+KEN,Kenya,1994,1.7948140
+KEN,Kenya,1995,1.8175856
+KEN,Kenya,1996,1.8406460
+KEN,Kenya,1997,1.8639991
+KEN,Kenya,1998,1.8876485
+KEN,Kenya,1999,1.9115980
+KEN,Kenya,2000,1.9358512
+KEN,Kenya,2001,1.9577125
+KEN,Kenya,2002,1.9798207
+KEN,Kenya,2003,2.0021787
+KEN,Kenya,2004,2.0247889
+KEN,Kenya,2005,2.0476546
+KEN,Kenya,2006,2.0707786
+KEN,Kenya,2007,2.0941637
+KEN,Kenya,2008,2.1178126
+KEN,Kenya,2009,2.1417289
+KEN,Kenya,2010,2.1659150
+KEN,Kenya,2011,2.1852949
+KEN,Kenya,2012,2.2048481
+KEN,Kenya,2013,2.2245760
+KEN,Kenya,2014,2.2444806
+KEN,Kenya,2015,2.2645633
+KEN,Kenya,2016,2.2848258
+KEN,Kenya,2017,2.3052695
+KEN,Kenya,2018,2.3258960
+KEN,Kenya,2019,2.3467073
+KEN,Kenya,2020,2.3677046
+KEN,Kenya,2021,2.4755814
+KEN,Kenya,2022,2.5790622
+KEN,Kenya,2023,2.6068752
+KGZ,Kyrgyzstan,1990,2.6595280
+KGZ,Kyrgyzstan,1991,2.6789260
+KGZ,Kyrgyzstan,1992,2.6984656
+KGZ,Kyrgyzstan,1993,2.7181478
+KGZ,Kyrgyzstan,1994,2.7379732
+KGZ,Kyrgyzstan,1995,2.7579436
+KGZ,Kyrgyzstan,1996,2.7819035
+KGZ,Kyrgyzstan,1997,2.8060713
+KGZ,Kyrgyzstan,1998,2.8304491
+KGZ,Kyrgyzstan,1999,2.8550389
+KGZ,Kyrgyzstan,2000,2.8798423
+KGZ,Kyrgyzstan,2001,2.8992848
+KGZ,Kyrgyzstan,2002,2.9188588
+KGZ,Kyrgyzstan,2003,2.9385653
+KGZ,Kyrgyzstan,2004,2.9584043
+KGZ,Kyrgyzstan,2005,2.9783776
+KGZ,Kyrgyzstan,2006,3.0132511
+KGZ,Kyrgyzstan,2007,3.0485327
+KGZ,Kyrgyzstan,2008,3.0842276
+KGZ,Kyrgyzstan,2009,3.1203403
+KGZ,Kyrgyzstan,2010,3.1568761
+KGZ,Kyrgyzstan,2011,3.1785734
+KGZ,Kyrgyzstan,2012,3.2004197
+KGZ,Kyrgyzstan,2013,3.2224162
+KGZ,Kyrgyzstan,2014,3.2445638
+KGZ,Kyrgyzstan,2015,3.2668638
+KGZ,Kyrgyzstan,2016,3.2893169
+KGZ,Kyrgyzstan,2017,3.3119245
+KGZ,Kyrgyzstan,2018,3.3346872
+KGZ,Kyrgyzstan,2019,3.3786621
+KGZ,Kyrgyzstan,2020,3.4239438
+KGZ,Kyrgyzstan,2021,3.4705811
+KGZ,Kyrgyzstan,2022,3.5186248
+KGZ,Kyrgyzstan,2023,3.5681288
+KHM,Cambodia,1990,1.4333295
+KHM,Cambodia,1991,1.4434121
+KHM,Cambodia,1992,1.4535656
+KHM,Cambodia,1993,1.4637905
+KHM,Cambodia,1994,1.4740875
+KHM,Cambodia,1995,1.4844568
+KHM,Cambodia,1996,1.4954995
+KHM,Cambodia,1997,1.5066245
+KHM,Cambodia,1998,1.5178320
+KHM,Cambodia,1999,1.5291232
+KHM,Cambodia,2000,1.5404981
+KHM,Cambodia,2001,1.5527874
+KHM,Cambodia,2002,1.5651747
+KHM,Cambodia,2003,1.5776608
+KHM,Cambodia,2004,1.5902466
+KHM,Cambodia,2005,1.6029327
+KHM,Cambodia,2006,1.6277829
+KHM,Cambodia,2007,1.6530184
+KHM,Cambodia,2008,1.6786450
+KHM,Cambodia,2009,1.7046691
+KHM,Cambodia,2010,1.7256674
+KHM,Cambodia,2011,1.7131778
+KHM,Cambodia,2012,1.6980500
+KHM,Cambodia,2013,1.6817641
+KHM,Cambodia,2014,1.6656344
+KHM,Cambodia,2015,1.6822410
+KHM,Cambodia,2016,1.7404948
+KHM,Cambodia,2017,1.7937405
+KHM,Cambodia,2018,1.8486149
+KHM,Cambodia,2019,1.9051682
+KHM,Cambodia,2020,1.9461769
+KHM,Cambodia,2021,1.9880682
+KHM,Cambodia,2022,2.0222034
+KHM,Cambodia,2023,2.0579989
+KNA,Saint Kitts and Nevis,1990,
+KNA,Saint Kitts and Nevis,1991,
+KNA,Saint Kitts and Nevis,1992,
+KNA,Saint Kitts and Nevis,1993,
+KNA,Saint Kitts and Nevis,1994,
+KNA,Saint Kitts and Nevis,1995,
+KNA,Saint Kitts and Nevis,1996,
+KNA,Saint Kitts and Nevis,1997,
+KNA,Saint Kitts and Nevis,1998,
+KNA,Saint Kitts and Nevis,1999,
+KNA,Saint Kitts and Nevis,2000,
+KNA,Saint Kitts and Nevis,2001,
+KNA,Saint Kitts and Nevis,2002,
+KNA,Saint Kitts and Nevis,2003,
+KNA,Saint Kitts and Nevis,2004,
+KNA,Saint Kitts and Nevis,2005,
+KNA,Saint Kitts and Nevis,2006,
+KNA,Saint Kitts and Nevis,2007,
+KNA,Saint Kitts and Nevis,2008,
+KNA,Saint Kitts and Nevis,2009,
+KNA,Saint Kitts and Nevis,2010,
+KNA,Saint Kitts and Nevis,2011,
+KNA,Saint Kitts and Nevis,2012,
+KNA,Saint Kitts and Nevis,2013,
+KNA,Saint Kitts and Nevis,2014,
+KNA,Saint Kitts and Nevis,2015,
+KNA,Saint Kitts and Nevis,2016,
+KNA,Saint Kitts and Nevis,2017,
+KNA,Saint Kitts and Nevis,2018,
+KNA,Saint Kitts and Nevis,2019,
+KNA,Saint Kitts and Nevis,2020,
+KNA,Saint Kitts and Nevis,2021,
+KNA,Saint Kitts and Nevis,2022,
+KNA,Saint Kitts and Nevis,2023,
+KOR,Republic of Korea,1990,2.8466084
+KOR,Republic of Korea,1991,2.8794103
+KOR,Republic of Korea,1992,2.9125903
+KOR,Republic of Korea,1993,2.9461524
+KOR,Republic of Korea,1994,2.9801013
+KOR,Republic of Korea,1995,3.0144413
+KOR,Republic of Korea,1996,3.0491772
+KOR,Republic of Korea,1997,3.0843134
+KOR,Republic of Korea,1998,3.1198542
+KOR,Republic of Korea,1999,3.1558046
+KOR,Republic of Korea,2000,3.1921694
+KOR,Republic of Korea,2001,3.2187290
+KOR,Republic of Korea,2002,3.2455096
+KOR,Republic of Korea,2003,3.2725129
+KOR,Republic of Korea,2004,3.2997410
+KOR,Republic of Korea,2005,3.3271956
+KOR,Republic of Korea,2006,3.3548787
+KOR,Republic of Korea,2007,3.3827920
+KOR,Republic of Korea,2008,3.4109375
+KOR,Republic of Korea,2009,3.4393172
+KOR,Republic of Korea,2010,3.4679332
+KOR,Republic of Korea,2011,3.4922595
+KOR,Republic of Korea,2012,3.5167565
+KOR,Republic of Korea,2013,3.5414255
+KOR,Republic of Korea,2014,3.5662673
+KOR,Republic of Korea,2015,3.5912833
+KOR,Republic of Korea,2016,3.6242068
+KOR,Republic of Korea,2017,3.6577768
+KOR,Republic of Korea,2018,3.6920099
+KOR,Republic of Korea,2019,3.7269223
+KOR,Republic of Korea,2020,3.7625313
+KOR,Republic of Korea,2021,3.7988536
+KOR,Republic of Korea,2022,3.8359079
+KOR,Republic of Korea,2023,3.8737125
+KWT,Kuwait,1990,1.9899021
+KWT,Kuwait,1991,1.9971490
+KWT,Kuwait,1992,2.0044222
+KWT,Kuwait,1993,2.0117221
+KWT,Kuwait,1994,2.0190485
+KWT,Kuwait,1995,2.0264015
+KWT,Kuwait,1996,2.0421607
+KWT,Kuwait,1997,2.0580428
+KWT,Kuwait,1998,2.0740483
+KWT,Kuwait,1999,2.0901780
+KWT,Kuwait,2000,2.1064334
+KWT,Kuwait,2001,2.1022277
+KWT,Kuwait,2002,2.0980303
+KWT,Kuwait,2003,2.0938413
+KWT,Kuwait,2004,2.0896606
+KWT,Kuwait,2005,2.0854883
+KWT,Kuwait,2006,2.0977721
+KWT,Kuwait,2007,2.1101284
+KWT,Kuwait,2008,2.1225574
+KWT,Kuwait,2009,2.1350598
+KWT,Kuwait,2010,2.1476357
+KWT,Kuwait,2011,2.1896768
+KWT,Kuwait,2012,2.2325411
+KWT,Kuwait,2013,2.1141942
+KWT,Kuwait,2014,2.1525979
+KWT,Kuwait,2015,2.1916993
+KWT,Kuwait,2016,2.2038727
+KWT,Kuwait,2017,2.2161138
+KWT,Kuwait,2018,2.2222598
+KWT,Kuwait,2019,2.2364578
+KWT,Kuwait,2020,2.2508836
+KWT,Kuwait,2021,2.2655416
+KWT,Kuwait,2022,2.2804365
+KWT,Kuwait,2023,2.2955730
+LAO,Lao People&apos;s DR,1990,1.5128406
+LAO,Lao People&apos;s DR,1991,1.5323187
+LAO,Lao People&apos;s DR,1992,1.5520475
+LAO,Lao People&apos;s DR,1993,1.5720303
+LAO,Lao People&apos;s DR,1994,1.5922705
+LAO,Lao People&apos;s DR,1995,1.6127712
+LAO,Lao People&apos;s DR,1996,1.6273977
+LAO,Lao People&apos;s DR,1997,1.6421567
+LAO,Lao People&apos;s DR,1998,1.6570497
+LAO,Lao People&apos;s DR,1999,1.6720777
+LAO,Lao People&apos;s DR,2000,1.6872420
+LAO,Lao People&apos;s DR,2001,1.7018915
+LAO,Lao People&apos;s DR,2002,1.7148154
+LAO,Lao People&apos;s DR,2003,1.7260257
+LAO,Lao People&apos;s DR,2004,1.7373093
+LAO,Lao People&apos;s DR,2005,1.7486668
+LAO,Lao People&apos;s DR,2006,1.7609496
+LAO,Lao People&apos;s DR,2007,1.7733189
+LAO,Lao People&apos;s DR,2008,1.7857749
+LAO,Lao People&apos;s DR,2009,1.7983185
+LAO,Lao People&apos;s DR,2010,1.8109502
+LAO,Lao People&apos;s DR,2011,1.8242854
+LAO,Lao People&apos;s DR,2012,1.8379331
+LAO,Lao People&apos;s DR,2013,1.8519019
+LAO,Lao People&apos;s DR,2014,1.8662015
+LAO,Lao People&apos;s DR,2015,1.8808413
+LAO,Lao People&apos;s DR,2016,1.8958312
+LAO,Lao People&apos;s DR,2017,1.9111816
+LAO,Lao People&apos;s DR,2018,1.9269031
+LAO,Lao People&apos;s DR,2019,1.9430068
+LAO,Lao People&apos;s DR,2020,1.9595041
+LAO,Lao People&apos;s DR,2021,1.9764069
+LAO,Lao People&apos;s DR,2022,1.9937276
+LAO,Lao People&apos;s DR,2023,2.0114789
+LBN,Lebanon,1990,
+LBN,Lebanon,1991,
+LBN,Lebanon,1992,
+LBN,Lebanon,1993,
+LBN,Lebanon,1994,
+LBN,Lebanon,1995,
+LBN,Lebanon,1996,
+LBN,Lebanon,1997,
+LBN,Lebanon,1998,
+LBN,Lebanon,1999,
+LBN,Lebanon,2000,
+LBN,Lebanon,2001,
+LBN,Lebanon,2002,
+LBN,Lebanon,2003,
+LBN,Lebanon,2004,
+LBN,Lebanon,2005,
+LBN,Lebanon,2006,
+LBN,Lebanon,2007,
+LBN,Lebanon,2008,
+LBN,Lebanon,2009,
+LBN,Lebanon,2010,
+LBN,Lebanon,2011,
+LBN,Lebanon,2012,
+LBN,Lebanon,2013,
+LBN,Lebanon,2014,
+LBN,Lebanon,2015,
+LBN,Lebanon,2016,
+LBN,Lebanon,2017,
+LBN,Lebanon,2018,
+LBN,Lebanon,2019,
+LBN,Lebanon,2020,
+LBN,Lebanon,2021,
+LBN,Lebanon,2022,
+LBN,Lebanon,2023,
+LBR,Liberia,1990,1.4175149
+LBR,Liberia,1991,1.4363227
+LBR,Liberia,1992,1.4553800
+LBR,Liberia,1993,1.4746902
+LBR,Liberia,1994,1.4942565
+LBR,Liberia,1995,1.5140826
+LBR,Liberia,1996,1.5289516
+LBR,Liberia,1997,1.5439668
+LBR,Liberia,1998,1.5591294
+LBR,Liberia,1999,1.5744408
+LBR,Liberia,2000,1.5899026
+LBR,Liberia,2001,1.6033788
+LBR,Liberia,2002,1.6169691
+LBR,Liberia,2003,1.6306746
+LBR,Liberia,2004,1.6444963
+LBR,Liberia,2005,1.6584351
+LBR,Liberia,2006,1.6724452
+LBR,Liberia,2007,1.6865735
+LBR,Liberia,2008,1.7008213
+LBR,Liberia,2009,1.7137016
+LBR,Liberia,2010,1.7246020
+LBR,Liberia,2011,1.7388562
+LBR,Liberia,2012,1.7532282
+LBR,Liberia,2013,1.7677189
+LBR,Liberia,2014,1.7823294
+LBR,Liberia,2015,1.7970608
+LBR,Liberia,2016,1.8119138
+LBR,Liberia,2017,1.8597457
+LBR,Liberia,2018,1.9088403
+LBR,Liberia,2019,1.9592308
+LBR,Liberia,2020,1.9763583
+LBR,Liberia,2021,1.9939151
+LBR,Liberia,2022,2.0119145
+LBR,Liberia,2023,2.0303698
+LCA,Saint Lucia,1990,
+LCA,Saint Lucia,1991,
+LCA,Saint Lucia,1992,
+LCA,Saint Lucia,1993,
+LCA,Saint Lucia,1994,
+LCA,Saint Lucia,1995,
+LCA,Saint Lucia,1996,
+LCA,Saint Lucia,1997,
+LCA,Saint Lucia,1998,
+LCA,Saint Lucia,1999,
+LCA,Saint Lucia,2000,
+LCA,Saint Lucia,2001,
+LCA,Saint Lucia,2002,
+LCA,Saint Lucia,2003,
+LCA,Saint Lucia,2004,
+LCA,Saint Lucia,2005,
+LCA,Saint Lucia,2006,
+LCA,Saint Lucia,2007,
+LCA,Saint Lucia,2008,
+LCA,Saint Lucia,2009,
+LCA,Saint Lucia,2010,
+LCA,Saint Lucia,2011,
+LCA,Saint Lucia,2012,
+LCA,Saint Lucia,2013,
+LCA,Saint Lucia,2014,
+LCA,Saint Lucia,2015,
+LCA,Saint Lucia,2016,
+LCA,Saint Lucia,2017,
+LCA,Saint Lucia,2018,
+LCA,Saint Lucia,2019,
+LCA,Saint Lucia,2020,
+LCA,Saint Lucia,2021,
+LCA,Saint Lucia,2022,
+LCA,Saint Lucia,2023,
+LKA,Sri Lanka,1990,2.5054464
+LKA,Sri Lanka,1991,2.5497124
+LKA,Sri Lanka,1992,2.5833454
+LKA,Sri Lanka,1993,2.6139870
+LKA,Sri Lanka,1994,2.6449916
+LKA,Sri Lanka,1995,2.6763644
+LKA,Sri Lanka,1996,2.7129023
+LKA,Sri Lanka,1997,2.7499390
+LKA,Sri Lanka,1998,2.7874815
+LKA,Sri Lanka,1999,2.8255365
+LKA,Sri Lanka,2000,2.8641109
+LKA,Sri Lanka,2001,2.8711827
+LKA,Sri Lanka,2002,2.8782723
+LKA,Sri Lanka,2003,2.8853793
+LKA,Sri Lanka,2004,2.8925040
+LKA,Sri Lanka,2005,2.8996458
+LKA,Sri Lanka,2006,2.8966329
+LKA,Sri Lanka,2007,2.8936231
+LKA,Sri Lanka,2008,2.8906164
+LKA,Sri Lanka,2009,2.8876126
+LKA,Sri Lanka,2010,2.8846121
+LKA,Sri Lanka,2011,2.8843520
+LKA,Sri Lanka,2012,2.8840921
+LKA,Sri Lanka,2013,2.8838317
+LKA,Sri Lanka,2014,2.8835716
+LKA,Sri Lanka,2015,2.8833117
+LKA,Sri Lanka,2016,2.8830516
+LKA,Sri Lanka,2017,2.8958201
+LKA,Sri Lanka,2018,2.9086452
+LKA,Sri Lanka,2019,2.9068093
+LKA,Sri Lanka,2020,2.9418848
+LKA,Sri Lanka,2021,2.9252176
+LKA,Sri Lanka,2022,2.9326138
+LKA,Sri Lanka,2023,2.9295053
+LSO,Lesotho,1990,1.8270395
+LSO,Lesotho,1991,1.8444122
+LSO,Lesotho,1992,1.8619503
+LSO,Lesotho,1993,1.8796550
+LSO,Lesotho,1994,1.8975281
+LSO,Lesotho,1995,1.9155711
+LSO,Lesotho,1996,1.9367799
+LSO,Lesotho,1997,1.9582232
+LSO,Lesotho,1998,1.9799042
+LSO,Lesotho,1999,2.0018251
+LSO,Lesotho,2000,2.0239887
+LSO,Lesotho,2001,2.0724819
+LSO,Lesotho,2002,2.1221366
+LSO,Lesotho,2003,2.1729813
+LSO,Lesotho,2004,2.2250440
+LSO,Lesotho,2005,2.2783542
+LSO,Lesotho,2006,2.2230270
+LSO,Lesotho,2007,2.1690433
+LSO,Lesotho,2008,2.1163704
+LSO,Lesotho,2009,2.0649769
+LSO,Lesotho,2010,2.0148313
+LSO,Lesotho,2011,2.0472116
+LSO,Lesotho,2012,2.0801122
+LSO,Lesotho,2013,2.1135418
+LSO,Lesotho,2014,2.1475084
+LSO,Lesotho,2015,2.1820211
+LSO,Lesotho,2016,2.2170882
+LSO,Lesotho,2017,2.2527192
+LSO,Lesotho,2018,2.2889225
+LSO,Lesotho,2019,2.2285666
+LSO,Lesotho,2020,2.1720293
+LSO,Lesotho,2021,2.1190155
+LSO,Lesotho,2022,2.0692577
+LSO,Lesotho,2023,2.0225127
+LTU,Lithuania,1990,2.6032367
+LTU,Lithuania,1991,2.6310008
+LTU,Lithuania,1992,2.6590607
+LTU,Lithuania,1993,2.6874201
+LTU,Lithuania,1994,2.7160819
+LTU,Lithuania,1995,2.7450495
+LTU,Lithuania,1996,2.7762823
+LTU,Lithuania,1997,2.8078704
+LTU,Lithuania,1998,2.8398180
+LTU,Lithuania,1999,2.8721292
+LTU,Lithuania,2000,2.9048078
+LTU,Lithuania,2001,2.9379401
+LTU,Lithuania,2002,2.9714503
+LTU,Lithuania,2003,3.0053427
+LTU,Lithuania,2004,3.0396218
+LTU,Lithuania,2005,3.0742917
+LTU,Lithuania,2006,3.0892184
+LTU,Lithuania,2007,3.1042171
+LTU,Lithuania,2008,3.1192887
+LTU,Lithuania,2009,3.1344335
+LTU,Lithuania,2010,3.1496520
+LTU,Lithuania,2011,3.1706119
+LTU,Lithuania,2012,3.1687007
+LTU,Lithuania,2013,3.1744378
+LTU,Lithuania,2014,3.2148886
+LTU,Lithuania,2015,3.2460542
+LTU,Lithuania,2016,3.2755461
+LTU,Lithuania,2017,3.2913842
+LTU,Lithuania,2018,3.3119557
+LTU,Lithuania,2019,3.3326557
+LTU,Lithuania,2020,3.3534851
+LTU,Lithuania,2021,3.3714802
+LTU,Lithuania,2022,3.3896914
+LTU,Lithuania,2023,3.4081213
+LUX,Luxembourg,1990,2.7245162
+LUX,Luxembourg,1991,2.7396224
+LUX,Luxembourg,1992,2.7548120
+LUX,Luxembourg,1993,2.7700863
+LUX,Luxembourg,1994,2.7854450
+LUX,Luxembourg,1995,2.8008888
+LUX,Luxembourg,1996,2.8145690
+LUX,Luxembourg,1997,2.8283157
+LUX,Luxembourg,1998,2.8421297
+LUX,Luxembourg,1999,2.8560109
+LUX,Luxembourg,2000,2.8699603
+LUX,Luxembourg,2001,2.8940752
+LUX,Luxembourg,2002,2.9183924
+LUX,Luxembourg,2003,2.9429142
+LUX,Luxembourg,2004,2.9676421
+LUX,Luxembourg,2005,2.9925776
+LUX,Luxembourg,2006,3.0303767
+LUX,Luxembourg,2007,3.0686533
+LUX,Luxembourg,2008,3.1074133
+LUX,Luxembourg,2009,3.1466630
+LUX,Luxembourg,2010,3.1864083
+LUX,Luxembourg,2011,3.1901970
+LUX,Luxembourg,2012,3.2168441
+LUX,Luxembourg,2013,3.2552981
+LUX,Luxembourg,2014,3.3000889
+LUX,Luxembourg,2015,3.1152720
+LUX,Luxembourg,2016,3.1554682
+LUX,Luxembourg,2017,3.1968930
+LUX,Luxembourg,2018,3.2395930
+LUX,Luxembourg,2019,3.2836177
+LUX,Luxembourg,2020,3.3290191
+LUX,Luxembourg,2021,3.3758507
+LUX,Luxembourg,2022,3.4241693
+LUX,Luxembourg,2023,3.4740348
+LVA,Latvia,1990,2.4488115
+LVA,Latvia,1991,2.5156970
+LVA,Latvia,1992,2.5764022
+LVA,Latvia,1993,2.6235714
+LVA,Latvia,1994,2.6716042
+LVA,Latvia,1995,2.7205162
+LVA,Latvia,1996,2.7420590
+LVA,Latvia,1997,2.7637720
+LVA,Latvia,1998,2.7856574
+LVA,Latvia,1999,2.8077157
+LVA,Latvia,2000,2.8299489
+LVA,Latvia,2001,2.8562593
+LVA,Latvia,2002,2.8828144
+LVA,Latvia,2003,2.9096167
+LVA,Latvia,2004,2.9366677
+LVA,Latvia,2005,2.9639704
+LVA,Latvia,2006,2.9769456
+LVA,Latvia,2007,2.9899778
+LVA,Latvia,2008,3.0030670
+LVA,Latvia,2009,3.0162134
+LVA,Latvia,2010,3.0294175
+LVA,Latvia,2011,3.0380204
+LVA,Latvia,2012,3.0535679
+LVA,Latvia,2013,3.0726786
+LVA,Latvia,2014,3.0814044
+LVA,Latvia,2015,3.0831528
+LVA,Latvia,2016,3.0936627
+LVA,Latvia,2017,3.1156738
+LVA,Latvia,2018,3.1378412
+LVA,Latvia,2019,3.1503239
+LVA,Latvia,2020,3.1651487
+LVA,Latvia,2021,3.1801367
+LVA,Latvia,2022,3.1952899
+LVA,Latvia,2023,3.2106106
+MAC,"China, Macao SAR",1990,1.9807876
+MAC,"China, Macao SAR",1991,1.9981642
+MAC,"China, Macao SAR",1992,2.0156932
+MAC,"China, Macao SAR",1993,2.0333760
+MAC,"China, Macao SAR",1994,2.0512140
+MAC,"China, Macao SAR",1995,2.0692084
+MAC,"China, Macao SAR",1996,2.0955746
+MAC,"China, Macao SAR",1997,2.1222765
+MAC,"China, Macao SAR",1998,2.1493189
+MAC,"China, Macao SAR",1999,2.1767058
+MAC,"China, Macao SAR",2000,2.2044415
+MAC,"China, Macao SAR",2001,2.2316823
+MAC,"China, Macao SAR",2002,2.2592595
+MAC,"China, Macao SAR",2003,2.2871776
+MAC,"China, Macao SAR",2004,2.3154407
+MAC,"China, Macao SAR",2005,2.3440530
+MAC,"China, Macao SAR",2006,2.3898718
+MAC,"China, Macao SAR",2007,2.4365864
+MAC,"China, Macao SAR",2008,2.4842143
+MAC,"China, Macao SAR",2009,2.5327728
+MAC,"China, Macao SAR",2010,2.5749733
+MAC,"China, Macao SAR",2011,2.6027143
+MAC,"China, Macao SAR",2012,2.6253035
+MAC,"China, Macao SAR",2013,2.6480887
+MAC,"China, Macao SAR",2014,2.6710718
+MAC,"China, Macao SAR",2015,2.6942544
+MAC,"China, Macao SAR",2016,2.7176380
+MAC,"China, Macao SAR",2017,2.7598879
+MAC,"China, Macao SAR",2018,2.8039000
+MAC,"China, Macao SAR",2019,2.8497655
+MAC,"China, Macao SAR",2020,2.8975825
+MAC,"China, Macao SAR",2021,2.9474547
+MAC,"China, Macao SAR",2022,2.9994929
+MAC,"China, Macao SAR",2023,3.0538151
+MAR,Morocco,1990,1.3272544
+MAR,Morocco,1991,1.3470261
+MAR,Morocco,1992,1.3670924
+MAR,Morocco,1993,1.3874575
+MAR,Morocco,1994,1.4081260
+MAR,Morocco,1995,1.4291024
+MAR,Morocco,1996,1.4520843
+MAR,Morocco,1997,1.4754357
+MAR,Morocco,1998,1.4991626
+MAR,Morocco,1999,1.5232711
+MAR,Morocco,2000,1.5477673
+MAR,Morocco,2001,1.5697812
+MAR,Morocco,2002,1.5921082
+MAR,Morocco,2003,1.6147528
+MAR,Morocco,2004,1.6377195
+MAR,Morocco,2005,1.6610128
+MAR,Morocco,2006,1.6811063
+MAR,Morocco,2007,1.7014430
+MAR,Morocco,2008,1.7188473
+MAR,Morocco,2009,1.7344966
+MAR,Morocco,2010,1.7502882
+MAR,Morocco,2011,1.7699894
+MAR,Morocco,2012,1.7899122
+MAR,Morocco,2013,1.8100592
+MAR,Morocco,2014,1.8304331
+MAR,Morocco,2015,1.8510363
+MAR,Morocco,2016,1.8718714
+MAR,Morocco,2017,1.8929410
+MAR,Morocco,2018,1.9142478
+MAR,Morocco,2019,1.9357944
+MAR,Morocco,2020,1.9575835
+MAR,Morocco,2021,1.9816583
+MAR,Morocco,2022,2.0065846
+MAR,Morocco,2023,2.0323997
+MDA,Republic of Moldova,1990,2.5755072
+MDA,Republic of Moldova,1991,2.5957863
+MDA,Republic of Moldova,1992,2.6162250
+MDA,Republic of Moldova,1993,2.6368246
+MDA,Republic of Moldova,1994,2.6575866
+MDA,Republic of Moldova,1995,2.6785121
+MDA,Republic of Moldova,1996,2.6948566
+MDA,Republic of Moldova,1997,2.7113008
+MDA,Republic of Moldova,1998,2.7278454
+MDA,Republic of Moldova,1999,2.7444909
+MDA,Republic of Moldova,2000,2.7612381
+MDA,Republic of Moldova,2001,2.7784536
+MDA,Republic of Moldova,2002,2.7957761
+MDA,Republic of Moldova,2003,2.8132069
+MDA,Republic of Moldova,2004,2.8307462
+MDA,Republic of Moldova,2005,2.8483951
+MDA,Republic of Moldova,2006,2.8908191
+MDA,Republic of Moldova,2007,2.9338748
+MDA,Republic of Moldova,2008,2.9775715
+MDA,Republic of Moldova,2009,3.0219195
+MDA,Republic of Moldova,2010,3.0669279
+MDA,Republic of Moldova,2011,3.0804982
+MDA,Republic of Moldova,2012,3.1078186
+MDA,Republic of Moldova,2013,3.0941281
+MDA,Republic of Moldova,2014,3.1078186
+MDA,Republic of Moldova,2015,3.1078186
+MDA,Republic of Moldova,2016,3.1130500
+MDA,Republic of Moldova,2017,3.1182902
+MDA,Republic of Moldova,2018,3.1235392
+MDA,Republic of Moldova,2019,3.1196017
+MDA,Republic of Moldova,2020,3.1274817
+MDA,Republic of Moldova,2021,3.1314292
+MDA,Republic of Moldova,2022,3.1334050
+MDA,Republic of Moldova,2023,3.1846724
+MDG,Madagascar,1990,1.3602694
+MDG,Madagascar,1991,1.3771571
+MDG,Madagascar,1992,1.3942546
+MDG,Madagascar,1993,1.4115642
+MDG,Madagascar,1994,1.4290888
+MDG,Madagascar,1995,1.4468311
+MDG,Madagascar,1996,1.4647934
+MDG,Madagascar,1997,1.4829789
+MDG,Madagascar,1998,1.5013901
+MDG,Madagascar,1999,1.5200299
+MDG,Madagascar,2000,1.5389011
+MDG,Madagascar,2001,1.5488906
+MDG,Madagascar,2002,1.5589449
+MDG,Madagascar,2003,1.5690645
+MDG,Madagascar,2004,1.5792497
+MDG,Madagascar,2005,1.5895011
+MDG,Madagascar,2006,1.5998191
+MDG,Madagascar,2007,1.6102040
+MDG,Madagascar,2008,1.6206564
+MDG,Madagascar,2009,1.6311765
+MDG,Madagascar,2010,1.6417650
+MDG,Madagascar,2011,1.6506845
+MDG,Madagascar,2012,1.6596524
+MDG,Madagascar,2013,1.6686690
+MDG,Madagascar,2014,1.6777347
+MDG,Madagascar,2015,1.6868496
+MDG,Madagascar,2016,1.6960139
+MDG,Madagascar,2017,1.7052282
+MDG,Madagascar,2018,1.7131768
+MDG,Madagascar,2019,1.7201874
+MDG,Madagascar,2020,1.7272267
+MDG,Madagascar,2021,1.7015377
+MDG,Madagascar,2022,1.7130489
+MDG,Madagascar,2023,1.7228785
+MDV,Maldives,1990,1.7155238
+MDV,Maldives,1991,1.6936293
+MDV,Maldives,1992,1.6699839
+MDV,Maldives,1993,1.6466688
+MDV,Maldives,1994,1.6236790
+MDV,Maldives,1995,1.6010103
+MDV,Maldives,1996,1.5812852
+MDV,Maldives,1997,1.5618032
+MDV,Maldives,1998,1.5425612
+MDV,Maldives,1999,1.5235562
+MDV,Maldives,2000,1.5047854
+MDV,Maldives,2001,1.5057446
+MDV,Maldives,2002,1.5067042
+MDV,Maldives,2003,1.5076646
+MDV,Maldives,2004,1.5086255
+MDV,Maldives,2005,1.5095870
+MDV,Maldives,2006,1.5634063
+MDV,Maldives,2007,1.6191444
+MDV,Maldives,2008,1.6768696
+MDV,Maldives,2009,1.7298406
+MDV,Maldives,2010,1.7761234
+MDV,Maldives,2011,1.8205199
+MDV,Maldives,2012,1.8660260
+MDV,Maldives,2013,1.9126697
+MDV,Maldives,2014,1.9604793
+MDV,Maldives,2015,2.0094838
+MDV,Maldives,2016,2.0597136
+MDV,Maldives,2017,2.1111987
+MDV,Maldives,2018,2.2087917
+MDV,Maldives,2019,2.3185792
+MDV,Maldives,2020,2.4425106
+MDV,Maldives,2021,2.5754068
+MDV,Maldives,2022,2.6815765
+MDV,Maldives,2023,2.8004200
+MEX,Mexico,1990,2.1808639
+MEX,Mexico,1991,2.2034669
+MEX,Mexico,1992,2.2263041
+MEX,Mexico,1993,2.2493780
+MEX,Mexico,1994,2.2726910
+MEX,Mexico,1995,2.2962458
+MEX,Mexico,1996,2.3200445
+MEX,Mexico,1997,2.3440900
+MEX,Mexico,1998,2.3683848
+MEX,Mexico,1999,2.3929312
+MEX,Mexico,2000,2.4177320
+MEX,Mexico,2001,2.4370873
+MEX,Mexico,2002,2.4565976
+MEX,Mexico,2003,2.4762638
+MEX,Mexico,2004,2.4960876
+MEX,Mexico,2005,2.5160701
+MEX,Mexico,2006,2.5362124
+MEX,Mexico,2007,2.5565162
+MEX,Mexico,2008,2.5714152
+MEX,Mexico,2009,2.5852568
+MEX,Mexico,2010,2.5991728
+MEX,Mexico,2011,2.6183608
+MEX,Mexico,2012,2.6376903
+MEX,Mexico,2013,2.6571627
+MEX,Mexico,2014,2.6767788
+MEX,Mexico,2015,2.6965396
+MEX,Mexico,2016,2.7164464
+MEX,Mexico,2017,2.7365003
+MEX,Mexico,2018,2.7567019
+MEX,Mexico,2019,2.7770529
+MEX,Mexico,2020,2.7975540
+MEX,Mexico,2021,2.8155680
+MEX,Mexico,2022,2.8338826
+MEX,Mexico,2023,2.8525040
+MKD,North Macedonia,1990,
+MKD,North Macedonia,1991,
+MKD,North Macedonia,1992,
+MKD,North Macedonia,1993,
+MKD,North Macedonia,1994,
+MKD,North Macedonia,1995,
+MKD,North Macedonia,1996,
+MKD,North Macedonia,1997,
+MKD,North Macedonia,1998,
+MKD,North Macedonia,1999,
+MKD,North Macedonia,2000,
+MKD,North Macedonia,2001,
+MKD,North Macedonia,2002,
+MKD,North Macedonia,2003,
+MKD,North Macedonia,2004,
+MKD,North Macedonia,2005,
+MKD,North Macedonia,2006,
+MKD,North Macedonia,2007,
+MKD,North Macedonia,2008,
+MKD,North Macedonia,2009,
+MKD,North Macedonia,2010,
+MKD,North Macedonia,2011,
+MKD,North Macedonia,2012,
+MKD,North Macedonia,2013,
+MKD,North Macedonia,2014,
+MKD,North Macedonia,2015,
+MKD,North Macedonia,2016,
+MKD,North Macedonia,2017,
+MKD,North Macedonia,2018,
+MKD,North Macedonia,2019,
+MKD,North Macedonia,2020,
+MKD,North Macedonia,2021,
+MKD,North Macedonia,2022,
+MKD,North Macedonia,2023,
+MLI,Mali,1990,1.1017406
+MLI,Mali,1991,1.1063306
+MLI,Mali,1992,1.1109399
+MLI,Mali,1993,1.1155683
+MLI,Mali,1994,1.1202160
+MLI,Mali,1995,1.1248831
+MLI,Mali,1996,1.1287813
+MLI,Mali,1997,1.1326931
+MLI,Mali,1998,1.1366184
+MLI,Mali,1999,1.1405573
+MLI,Mali,2000,1.1445098
+MLI,Mali,2001,1.1490548
+MLI,Mali,2002,1.1536179
+MLI,Mali,2003,1.1581990
+MLI,Mali,2004,1.1627983
+MLI,Mali,2005,1.1674159
+MLI,Mali,2006,1.1782527
+MLI,Mali,2007,1.1891900
+MLI,Mali,2008,1.2002290
+MLI,Mali,2009,1.2113705
+MLI,Mali,2010,1.2226152
+MLI,Mali,2011,1.2392150
+MLI,Mali,2012,1.2560401
+MLI,Mali,2013,1.2730936
+MLI,Mali,2014,1.2903787
+MLI,Mali,2015,1.3078984
+MLI,Mali,2016,1.3256561
+MLI,Mali,2017,1.3436548
+MLI,Mali,2018,1.3618978
+MLI,Mali,2019,1.3803886
+MLI,Mali,2020,1.3991305
+MLI,Mali,2021,1.4245569
+MLI,Mali,2022,1.4518466
+MLI,Mali,2023,1.4811655
+MLT,Malta,1990,2.5657740
+MLT,Malta,1991,2.5895066
+MLT,Malta,1992,2.6134591
+MLT,Malta,1993,2.6376331
+MLT,Malta,1994,2.6620307
+MLT,Malta,1995,2.6866539
+MLT,Malta,1996,2.7075832
+MLT,Malta,1997,2.7286756
+MLT,Malta,1998,2.7499323
+MLT,Malta,1999,2.7713544
+MLT,Malta,2000,2.7929437
+MLT,Malta,2001,2.8172722
+MLT,Malta,2002,2.8418126
+MLT,Malta,2003,2.8665669
+MLT,Malta,2004,2.8915365
+MLT,Malta,2005,2.9167237
+MLT,Malta,2006,2.9330752
+MLT,Malta,2007,2.9495184
+MLT,Malta,2008,2.9660537
+MLT,Malta,2009,2.9826820
+MLT,Malta,2010,2.9994032
+MLT,Malta,2011,3.0322776
+MLT,Malta,2012,3.1012235
+MLT,Malta,2013,3.1502016
+MLT,Malta,2014,3.1717370
+MLT,Malta,2015,3.1890712
+MLT,Malta,2016,3.2065001
+MLT,Malta,2017,3.2671421
+MLT,Malta,2018,3.3289309
+MLT,Malta,2019,3.3711541
+MLT,Malta,2020,3.4139125
+MLT,Malta,2021,3.4371500
+MLT,Malta,2022,3.4607368
+MLT,Malta,2023,3.4846799
+MMR,Myanmar,1990,1.3849269
+MMR,Myanmar,1991,1.3953363
+MMR,Myanmar,1992,1.4058238
+MMR,Myanmar,1993,1.4163903
+MMR,Myanmar,1994,1.4270362
+MMR,Myanmar,1995,1.4377620
+MMR,Myanmar,1996,1.4530201
+MMR,Myanmar,1997,1.4684403
+MMR,Myanmar,1998,1.4840239
+MMR,Myanmar,1999,1.4997731
+MMR,Myanmar,2000,1.5156894
+MMR,Myanmar,2001,1.5340116
+MMR,Myanmar,2002,1.5525553
+MMR,Myanmar,2003,1.5713233
+MMR,Myanmar,2004,1.5903181
+MMR,Myanmar,2005,1.6095424
+MMR,Myanmar,2006,1.6330779
+MMR,Myanmar,2007,1.6569574
+MMR,Myanmar,2008,1.6811861
+MMR,Myanmar,2009,1.7057691
+MMR,Myanmar,2010,1.7253780
+MMR,Myanmar,2011,1.7381548
+MMR,Myanmar,2012,1.7510259
+MMR,Myanmar,2013,1.7639925
+MMR,Myanmar,2014,1.7770551
+MMR,Myanmar,2015,1.7902144
+MMR,Myanmar,2016,1.8034712
+MMR,Myanmar,2017,1.8168261
+MMR,Myanmar,2018,1.8302798
+MMR,Myanmar,2019,1.8438333
+MMR,Myanmar,2020,1.8574871
+MMR,Myanmar,2021,1.8837293
+MMR,Myanmar,2022,1.9111141
+MMR,Myanmar,2023,1.9397030
+MNE,Montenegro,1990,
+MNE,Montenegro,1991,
+MNE,Montenegro,1992,
+MNE,Montenegro,1993,
+MNE,Montenegro,1994,
+MNE,Montenegro,1995,
+MNE,Montenegro,1996,
+MNE,Montenegro,1997,
+MNE,Montenegro,1998,
+MNE,Montenegro,1999,
+MNE,Montenegro,2000,
+MNE,Montenegro,2001,
+MNE,Montenegro,2002,
+MNE,Montenegro,2003,
+MNE,Montenegro,2004,
+MNE,Montenegro,2005,
+MNE,Montenegro,2006,
+MNE,Montenegro,2007,
+MNE,Montenegro,2008,
+MNE,Montenegro,2009,
+MNE,Montenegro,2010,
+MNE,Montenegro,2011,
+MNE,Montenegro,2012,
+MNE,Montenegro,2013,
+MNE,Montenegro,2014,
+MNE,Montenegro,2015,
+MNE,Montenegro,2016,
+MNE,Montenegro,2017,
+MNE,Montenegro,2018,
+MNE,Montenegro,2019,
+MNE,Montenegro,2020,
+MNE,Montenegro,2021,
+MNE,Montenegro,2022,
+MNE,Montenegro,2023,
+MNG,Mongolia,1990,2.4814737
+MNG,Mongolia,1991,2.4872537
+MNG,Mongolia,1992,2.4930470
+MNG,Mongolia,1993,2.4988539
+MNG,Mongolia,1994,2.5046742
+MNG,Mongolia,1995,2.5105083
+MNG,Mongolia,1996,2.5301769
+MNG,Mongolia,1997,2.5499997
+MNG,Mongolia,1998,2.5667071
+MNG,Mongolia,1999,2.5802286
+MNG,Mongolia,2000,2.5938213
+MNG,Mongolia,2001,2.6090837
+MNG,Mongolia,2002,2.6244359
+MNG,Mongolia,2003,2.6398785
+MNG,Mongolia,2004,2.6554120
+MNG,Mongolia,2005,2.6710367
+MNG,Mongolia,2006,2.6951168
+MNG,Mongolia,2007,2.7194138
+MNG,Mongolia,2008,2.7439299
+MNG,Mongolia,2009,2.7686670
+MNG,Mongolia,2010,2.7936273
+MNG,Mongolia,2011,2.8126652
+MNG,Mongolia,2012,2.8318329
+MNG,Mongolia,2013,2.8511314
+MNG,Mongolia,2014,2.8705616
+MNG,Mongolia,2015,2.8901238
+MNG,Mongolia,2016,2.9098194
+MNG,Mongolia,2017,2.9296494
+MNG,Mongolia,2018,2.9496145
+MNG,Mongolia,2019,2.8151457
+MNG,Mongolia,2020,2.6868074
+MNG,Mongolia,2021,2.7105544
+MNG,Mongolia,2022,2.7348688
+MNG,Mongolia,2023,2.7597675
+MOZ,Mozambique,1990,1.1179826
+MOZ,Mozambique,1991,1.1171428
+MOZ,Mozambique,1992,1.1163037
+MOZ,Mozambique,1993,1.1154652
+MOZ,Mozambique,1994,1.1146274
+MOZ,Mozambique,1995,1.1137900
+MOZ,Mozambique,1996,1.1169014
+MOZ,Mozambique,1997,1.1200215
+MOZ,Mozambique,1998,1.1231503
+MOZ,Mozambique,1999,1.1262878
+MOZ,Mozambique,2000,1.1294341
+MOZ,Mozambique,2001,1.1354163
+MOZ,Mozambique,2002,1.1414301
+MOZ,Mozambique,2003,1.1474760
+MOZ,Mozambique,2004,1.1535537
+MOZ,Mozambique,2005,1.1596637
+MOZ,Mozambique,2006,1.1638836
+MOZ,Mozambique,2007,1.1681188
+MOZ,Mozambique,2008,1.1723695
+MOZ,Mozambique,2009,1.1766355
+MOZ,Mozambique,2010,1.1809171
+MOZ,Mozambique,2011,1.1861061
+MOZ,Mozambique,2012,1.1913178
+MOZ,Mozambique,2013,1.1965525
+MOZ,Mozambique,2014,1.2018101
+MOZ,Mozambique,2015,1.2070909
+MOZ,Mozambique,2016,1.2123947
+MOZ,Mozambique,2017,1.2177219
+MOZ,Mozambique,2018,1.2230726
+MOZ,Mozambique,2019,1.2284468
+MOZ,Mozambique,2020,1.2338445
+MOZ,Mozambique,2021,1.2586234
+MOZ,Mozambique,2022,1.2838998
+MOZ,Mozambique,2023,1.2914296
+MRT,Mauritania,1990,1.3488865
+MRT,Mauritania,1991,1.3624425
+MRT,Mauritania,1992,1.3761346
+MRT,Mauritania,1993,1.3899645
+MRT,Mauritania,1994,1.4039332
+MRT,Mauritania,1995,1.4180423
+MRT,Mauritania,1996,1.4317679
+MRT,Mauritania,1997,1.4456264
+MRT,Mauritania,1998,1.4596189
+MRT,Mauritania,1999,1.4737469
+MRT,Mauritania,2000,1.4880117
+MRT,Mauritania,2001,1.5035092
+MRT,Mauritania,2002,1.5191681
+MRT,Mauritania,2003,1.5349901
+MRT,Mauritania,2004,1.5509769
+MRT,Mauritania,2005,1.5671302
+MRT,Mauritania,2006,1.5847222
+MRT,Mauritania,2007,1.6025116
+MRT,Mauritania,2008,1.6205008
+MRT,Mauritania,2009,1.6386918
+MRT,Mauritania,2010,1.6570871
+MRT,Mauritania,2011,1.6716207
+MRT,Mauritania,2012,1.6862818
+MRT,Mauritania,2013,1.7010714
+MRT,Mauritania,2014,1.7017401
+MRT,Mauritania,2015,1.7024091
+MRT,Mauritania,2016,1.7203401
+MRT,Mauritania,2017,1.7371583
+MRT,Mauritania,2018,1.7545455
+MRT,Mauritania,2019,1.7725248
+MRT,Mauritania,2020,1.7911212
+MRT,Mauritania,2021,1.8103604
+MRT,Mauritania,2022,1.8302697
+MRT,Mauritania,2023,1.8508774
+MSR,Montserrat,1990,
+MSR,Montserrat,1991,
+MSR,Montserrat,1992,
+MSR,Montserrat,1993,
+MSR,Montserrat,1994,
+MSR,Montserrat,1995,
+MSR,Montserrat,1996,
+MSR,Montserrat,1997,
+MSR,Montserrat,1998,
+MSR,Montserrat,1999,
+MSR,Montserrat,2000,
+MSR,Montserrat,2001,
+MSR,Montserrat,2002,
+MSR,Montserrat,2003,
+MSR,Montserrat,2004,
+MSR,Montserrat,2005,
+MSR,Montserrat,2006,
+MSR,Montserrat,2007,
+MSR,Montserrat,2008,
+MSR,Montserrat,2009,
+MSR,Montserrat,2010,
+MSR,Montserrat,2011,
+MSR,Montserrat,2012,
+MSR,Montserrat,2013,
+MSR,Montserrat,2014,
+MSR,Montserrat,2015,
+MSR,Montserrat,2016,
+MSR,Montserrat,2017,
+MSR,Montserrat,2018,
+MSR,Montserrat,2019,
+MSR,Montserrat,2020,
+MSR,Montserrat,2021,
+MSR,Montserrat,2022,
+MSR,Montserrat,2023,
+MUS,Mauritius,1990,2.0407608
+MUS,Mauritius,1991,2.0638387
+MUS,Mauritius,1992,2.0871778
+MUS,Mauritius,1993,2.1107805
+MUS,Mauritius,1994,2.1346502
+MUS,Mauritius,1995,2.1587899
+MUS,Mauritius,1996,2.1832027
+MUS,Mauritius,1997,2.2078915
+MUS,Mauritius,1998,2.2328594
+MUS,Mauritius,1999,2.2581096
+MUS,Mauritius,2000,2.2836454
+MUS,Mauritius,2001,2.3022335
+MUS,Mauritius,2002,2.3209727
+MUS,Mauritius,2003,2.3398645
+MUS,Mauritius,2004,2.3589101
+MUS,Mauritius,2005,2.3781106
+MUS,Mauritius,2006,2.3974676
+MUS,Mauritius,2007,2.4169822
+MUS,Mauritius,2008,2.4366553
+MUS,Mauritius,2009,2.4564888
+MUS,Mauritius,2010,2.4764836
+MUS,Mauritius,2011,2.4970794
+MUS,Mauritius,2012,2.5178463
+MUS,Mauritius,2013,2.5387859
+MUS,Mauritius,2014,2.5598996
+MUS,Mauritius,2015,2.5742407
+MUS,Mauritius,2016,2.5886347
+MUS,Mauritius,2017,2.6031096
+MUS,Mauritius,2018,2.6176653
+MUS,Mauritius,2019,2.6323023
+MUS,Mauritius,2020,2.6470211
+MUS,Mauritius,2021,2.6640608
+MUS,Mauritius,2022,2.6814015
+MUS,Mauritius,2023,2.6990497
+MWI,Malawi,1990,1.3607252
+MWI,Malawi,1991,1.3809328
+MWI,Malawi,1992,1.4014406
+MWI,Malawi,1993,1.4222529
+MWI,Malawi,1994,1.4433743
+MWI,Malawi,1995,1.4648094
+MWI,Malawi,1996,1.4865628
+MWI,Malawi,1997,1.5086392
+MWI,Malawi,1998,1.5310435
+MWI,Malawi,1999,1.5537806
+MWI,Malawi,2000,1.5768552
+MWI,Malawi,2001,1.5880001
+MWI,Malawi,2002,1.5992237
+MWI,Malawi,2003,1.6105266
+MWI,Malawi,2004,1.6219095
+MWI,Malawi,2005,1.6333728
+MWI,Malawi,2006,1.6449170
+MWI,Malawi,2007,1.6565429
+MWI,Malawi,2008,1.6682509
+MWI,Malawi,2009,1.6800418
+MWI,Malawi,2010,1.6919159
+MWI,Malawi,2011,1.7312102
+MWI,Malawi,2012,1.7669998
+MWI,Malawi,2013,1.8035294
+MWI,Malawi,2014,1.8408141
+MWI,Malawi,2015,1.8788695
+MWI,Malawi,2016,1.9177119
+MWI,Malawi,2017,1.9573570
+MWI,Malawi,2018,1.9978219
+MWI,Malawi,2019,2.0391231
+MWI,Malawi,2020,2.0812783
+MWI,Malawi,2021,2.0994730
+MWI,Malawi,2022,2.1180935
+MWI,Malawi,2023,2.1371524
+MYS,Malaysia,1990,2.2057829
+MYS,Malaysia,1991,2.2525792
+MYS,Malaysia,1992,2.3003681
+MYS,Malaysia,1993,2.3491709
+MYS,Malaysia,1994,2.3990090
+MYS,Malaysia,1995,2.4499044
+MYS,Malaysia,1996,2.4793439
+MYS,Malaysia,1997,2.5091367
+MYS,Malaysia,1998,2.5392878
+MYS,Malaysia,1999,2.5665884
+MYS,Malaysia,2000,2.5873125
+MYS,Malaysia,2001,2.6150911
+MYS,Malaysia,2002,2.6431682
+MYS,Malaysia,2003,2.6715467
+MYS,Malaysia,2004,2.7002296
+MYS,Malaysia,2005,2.7292209
+MYS,Malaysia,2006,2.7593877
+MYS,Malaysia,2007,2.7898884
+MYS,Malaysia,2008,2.8207259
+MYS,Malaysia,2009,2.8519046
+MYS,Malaysia,2010,2.8834276
+MYS,Malaysia,2011,2.9044888
+MYS,Malaysia,2012,2.9257038
+MYS,Malaysia,2013,2.9470737
+MYS,Malaysia,2014,2.9685996
+MYS,Malaysia,2015,2.9902830
+MYS,Malaysia,2016,3.0121248
+MYS,Malaysia,2017,3.0341258
+MYS,Malaysia,2018,3.0562878
+MYS,Malaysia,2019,3.0786114
+MYS,Malaysia,2020,3.1010981
+MYS,Malaysia,2021,3.1322486
+MYS,Malaysia,2022,3.1637118
+MYS,Malaysia,2023,3.2057328
+NAM,Namibia,1990,2.0076065
+NAM,Namibia,1991,2.0105817
+NAM,Namibia,1992,2.0135612
+NAM,Namibia,1993,2.0165453
+NAM,Namibia,1994,2.0195339
+NAM,Namibia,1995,2.0225265
+NAM,Namibia,1996,2.0182109
+NAM,Namibia,1997,2.0139041
+NAM,Namibia,1998,2.0096066
+NAM,Namibia,1999,2.0053182
+NAM,Namibia,2000,2.0010393
+NAM,Namibia,2001,2.0169952
+NAM,Namibia,2002,2.0330782
+NAM,Namibia,2003,2.0492897
+NAM,Namibia,2004,2.0656304
+NAM,Namibia,2005,2.0821013
+NAM,Namibia,2006,2.0933053
+NAM,Namibia,2007,2.1045699
+NAM,Namibia,2008,2.1158948
+NAM,Namibia,2009,2.1272807
+NAM,Namibia,2010,2.1387279
+NAM,Namibia,2011,2.1505420
+NAM,Namibia,2012,2.1625259
+NAM,Namibia,2013,2.1746826
+NAM,Namibia,2014,2.1870151
+NAM,Namibia,2015,2.1995268
+NAM,Namibia,2016,2.2122204
+NAM,Namibia,2017,2.2250996
+NAM,Namibia,2018,2.2381678
+NAM,Namibia,2019,2.2514284
+NAM,Namibia,2020,2.2648847
+NAM,Namibia,2021,2.2785408
+NAM,Namibia,2022,2.2923999
+NAM,Namibia,2023,2.3064659
+NER,Niger,1990,1.0569584
+NER,Niger,1991,1.0629054
+NER,Niger,1992,1.0688860
+NER,Niger,1993,1.0749002
+NER,Niger,1994,1.0809482
+NER,Niger,1995,1.0870303
+NER,Niger,1996,1.0931466
+NER,Niger,1997,1.0992972
+NER,Niger,1998,1.1054825
+NER,Niger,1999,1.1117026
+NER,Niger,2000,1.1179577
+NER,Niger,2001,1.1228008
+NER,Niger,2002,1.1276649
+NER,Niger,2003,1.1325501
+NER,Niger,2004,1.1374564
+NER,Niger,2005,1.1423841
+NER,Niger,2006,1.1473330
+NER,Niger,2007,1.1523033
+NER,Niger,2008,1.1572952
+NER,Niger,2009,1.1623088
+NER,Niger,2010,1.1673441
+NER,Niger,2011,1.1736125
+NER,Niger,2012,1.1799146
+NER,Niger,2013,1.1862504
+NER,Niger,2014,1.1926204
+NER,Niger,2015,1.1990246
+NER,Niger,2016,1.2054631
+NER,Niger,2017,1.2119362
+NER,Niger,2018,1.2184441
+NER,Niger,2019,1.2249869
+NER,Niger,2020,1.2315649
+NER,Niger,2021,1.2401381
+NER,Niger,2022,1.2490596
+NER,Niger,2023,1.2583456
+NGA,Nigeria,1990,1.2225920
+NGA,Nigeria,1991,1.2444333
+NGA,Nigeria,1992,1.2666647
+NGA,Nigeria,1993,1.2892933
+NGA,Nigeria,1994,1.3123262
+NGA,Nigeria,1995,1.3357706
+NGA,Nigeria,1996,1.3596337
+NGA,Nigeria,1997,1.3839233
+NGA,Nigeria,1998,1.4086467
+NGA,Nigeria,1999,1.4338117
+NGA,Nigeria,2000,1.4594264
+NGA,Nigeria,2001,1.4883189
+NGA,Nigeria,2002,1.5177835
+NGA,Nigeria,2003,1.5478314
+NGA,Nigeria,2004,1.5784742
+NGA,Nigeria,2005,1.6097236
+NGA,Nigeria,2006,1.6415917
+NGA,Nigeria,2007,1.6740905
+NGA,Nigeria,2008,1.7072330
+NGA,Nigeria,2009,1.7331269
+NGA,Nigeria,2010,1.7589257
+NGA,Nigeria,2011,1.7816406
+NGA,Nigeria,2012,1.8046490
+NGA,Nigeria,2013,1.8279544
+NGA,Nigeria,2014,1.8515608
+NGA,Nigeria,2015,1.8754721
+NGA,Nigeria,2016,1.8996922
+NGA,Nigeria,2017,1.9242251
+NGA,Nigeria,2018,1.9490746
+NGA,Nigeria,2019,1.9742452
+NGA,Nigeria,2020,1.9997408
+NGA,Nigeria,2021,2.0298769
+NGA,Nigeria,2022,2.0803723
+NGA,Nigeria,2023,2.1343598
+NIC,Nicaragua,1990,1.7245195
+NIC,Nicaragua,1991,1.7409860
+NIC,Nicaragua,1992,1.7576097
+NIC,Nicaragua,1993,1.7743921
+NIC,Nicaragua,1994,1.7913349
+NIC,Nicaragua,1995,1.8084394
+NIC,Nicaragua,1996,1.8275468
+NIC,Nicaragua,1997,1.8468561
+NIC,Nicaragua,1998,1.8663695
+NIC,Nicaragua,1999,1.8860890
+NIC,Nicaragua,2000,1.9060167
+NIC,Nicaragua,2001,1.9206955
+NIC,Nicaragua,2002,1.9354874
+NIC,Nicaragua,2003,1.9503932
+NIC,Nicaragua,2004,1.9654138
+NIC,Nicaragua,2005,1.9805499
+NIC,Nicaragua,2006,2.0021315
+NIC,Nicaragua,2007,2.0239484
+NIC,Nicaragua,2008,2.0460029
+NIC,Nicaragua,2009,2.0682976
+NIC,Nicaragua,2010,2.0908353
+NIC,Nicaragua,2011,2.1117060
+NIC,Nicaragua,2012,2.1327851
+NIC,Nicaragua,2013,2.1540744
+NIC,Nicaragua,2014,2.1755764
+NIC,Nicaragua,2015,2.1972930
+NIC,Nicaragua,2016,2.2192264
+NIC,Nicaragua,2017,2.2413785
+NIC,Nicaragua,2018,2.2637520
+NIC,Nicaragua,2019,2.2863488
+NIC,Nicaragua,2020,2.3091710
+NIC,Nicaragua,2021,2.3401833
+NIC,Nicaragua,2022,2.3722110
+NIC,Nicaragua,2023,2.4052956
+NLD,Netherlands,1990,2.9988306
+NLD,Netherlands,1991,3.0129035
+NLD,Netherlands,1992,3.0270424
+NLD,Netherlands,1993,3.0412476
+NLD,Netherlands,1994,3.0555196
+NLD,Netherlands,1995,3.0698583
+NLD,Netherlands,1996,3.0842643
+NLD,Netherlands,1997,3.0987382
+NLD,Netherlands,1998,3.1132798
+NLD,Netherlands,1999,3.1278899
+NLD,Netherlands,2000,3.1425683
+NLD,Netherlands,2001,3.1551738
+NLD,Netherlands,2002,3.1678295
+NLD,Netherlands,2003,3.1805365
+NLD,Netherlands,2004,3.1932943
+NLD,Netherlands,2005,3.2061031
+NLD,Netherlands,2006,3.2189634
+NLD,Netherlands,2007,3.2318752
+NLD,Netherlands,2008,3.2448390
+NLD,Netherlands,2009,3.2578545
+NLD,Netherlands,2010,3.2709224
+NLD,Netherlands,2011,3.2846835
+NLD,Netherlands,2012,3.2985027
+NLD,Netherlands,2013,3.3123798
+NLD,Netherlands,2014,3.3263156
+NLD,Netherlands,2015,3.3403101
+NLD,Netherlands,2016,3.3543632
+NLD,Netherlands,2017,3.3684754
+NLD,Netherlands,2018,3.3826473
+NLD,Netherlands,2019,3.3968785
+NLD,Netherlands,2020,3.4111695
+NLD,Netherlands,2021,3.4259999
+NLD,Netherlands,2022,3.4409726
+NLD,Netherlands,2023,3.4560895
+NOR,Norway,1990,3.2148683
+NOR,Norway,1991,3.2273183
+NOR,Norway,1992,3.2398164
+NOR,Norway,1993,3.2523627
+NOR,Norway,1994,3.2649579
+NOR,Norway,1995,3.2776017
+NOR,Norway,1996,3.2902946
+NOR,Norway,1997,3.3030367
+NOR,Norway,1998,3.3158278
+NOR,Norway,1999,3.3286688
+NOR,Norway,2000,3.3415594
+NOR,Norway,2001,3.3641994
+NOR,Norway,2002,3.3869925
+NOR,Norway,2003,3.4099402
+NOR,Norway,2004,3.4330432
+NOR,Norway,2005,3.4563031
+NOR,Norway,2006,3.4797206
+NOR,Norway,2007,3.5032964
+NOR,Norway,2008,3.5270321
+NOR,Norway,2009,3.5509286
+NOR,Norway,2010,3.5749872
+NOR,Norway,2011,3.5846438
+NOR,Norway,2012,3.5943267
+NOR,Norway,2013,3.6040356
+NOR,Norway,2014,3.6137710
+NOR,Norway,2015,3.6235328
+NOR,Norway,2016,3.6333206
+NOR,Norway,2017,3.6431348
+NOR,Norway,2018,3.6529758
+NOR,Norway,2019,3.6628432
+NOR,Norway,2020,3.6727374
+NOR,Norway,2021,3.6995394
+NOR,Norway,2022,3.7267551
+NOR,Norway,2023,3.7543919
+NPL,Nepal,1990,1.3100336
+NPL,Nepal,1991,1.3177912
+NPL,Nepal,1992,1.3255948
+NPL,Nepal,1993,1.3334445
+NPL,Nepal,1994,1.3413408
+NPL,Nepal,1995,1.3492838
+NPL,Nepal,1996,1.3541936
+NPL,Nepal,1997,1.3591211
+NPL,Nepal,1998,1.3640667
+NPL,Nepal,1999,1.3690302
+NPL,Nepal,2000,1.3740119
+NPL,Nepal,2001,1.3899999
+NPL,Nepal,2002,1.4061738
+NPL,Nepal,2003,1.4225360
+NPL,Nepal,2004,1.4390887
+NPL,Nepal,2005,1.4558339
+NPL,Nepal,2006,1.4759260
+NPL,Nepal,2007,1.4962956
+NPL,Nepal,2008,1.5169461
+NPL,Nepal,2009,1.5378817
+NPL,Nepal,2010,1.5591062
+NPL,Nepal,2011,1.5902240
+NPL,Nepal,2012,1.6219629
+NPL,Nepal,2013,1.6543353
+NPL,Nepal,2014,1.6873537
+NPL,Nepal,2015,1.7180992
+NPL,Nepal,2016,1.7438825
+NPL,Nepal,2017,1.7700528
+NPL,Nepal,2018,1.7966157
+NPL,Nepal,2019,1.8235772
+NPL,Nepal,2020,1.8509434
+NPL,Nepal,2021,1.8682959
+NPL,Nepal,2022,1.8999624
+NPL,Nepal,2023,1.9332731
+NZL,New Zealand,1990,3.2560680
+NZL,New Zealand,1991,3.2583797
+NZL,New Zealand,1992,3.2606931
+NZL,New Zealand,1993,3.2630081
+NZL,New Zealand,1994,3.2653246
+NZL,New Zealand,1995,3.2676430
+NZL,New Zealand,1996,3.2681952
+NZL,New Zealand,1997,3.2687476
+NZL,New Zealand,1998,3.2693002
+NZL,New Zealand,1999,3.2698529
+NZL,New Zealand,2000,3.2704055
+NZL,New Zealand,2001,3.2723961
+NZL,New Zealand,2002,3.2743878
+NZL,New Zealand,2003,3.2763808
+NZL,New Zealand,2004,3.2783749
+NZL,New Zealand,2005,3.2803705
+NZL,New Zealand,2006,3.2647858
+NZL,New Zealand,2007,3.2492750
+NZL,New Zealand,2008,3.2338381
+NZL,New Zealand,2009,3.2184744
+NZL,New Zealand,2010,3.2031839
+NZL,New Zealand,2011,3.2252200
+NZL,New Zealand,2012,3.2474077
+NZL,New Zealand,2013,3.2697480
+NZL,New Zealand,2014,3.2922423
+NZL,New Zealand,2015,3.3148909
+NZL,New Zealand,2016,3.3376954
+NZL,New Zealand,2017,3.3606570
+NZL,New Zealand,2018,3.3837764
+NZL,New Zealand,2019,3.4070551
+NZL,New Zealand,2020,3.4304936
+NZL,New Zealand,2021,3.4130669
+NZL,New Zealand,2022,3.3958337
+NZL,New Zealand,2023,3.3787918
+OMN,Oman,1990,
+OMN,Oman,1991,
+OMN,Oman,1992,
+OMN,Oman,1993,
+OMN,Oman,1994,
+OMN,Oman,1995,
+OMN,Oman,1996,
+OMN,Oman,1997,
+OMN,Oman,1998,
+OMN,Oman,1999,
+OMN,Oman,2000,
+OMN,Oman,2001,
+OMN,Oman,2002,
+OMN,Oman,2003,
+OMN,Oman,2004,
+OMN,Oman,2005,
+OMN,Oman,2006,
+OMN,Oman,2007,
+OMN,Oman,2008,
+OMN,Oman,2009,
+OMN,Oman,2010,
+OMN,Oman,2011,
+OMN,Oman,2012,
+OMN,Oman,2013,
+OMN,Oman,2014,
+OMN,Oman,2015,
+OMN,Oman,2016,
+OMN,Oman,2017,
+OMN,Oman,2018,
+OMN,Oman,2019,
+OMN,Oman,2020,
+OMN,Oman,2021,
+OMN,Oman,2022,
+OMN,Oman,2023,
+PAK,Pakistan,1990,1.3580371
+PAK,Pakistan,1991,1.3758992
+PAK,Pakistan,1992,1.3939961
+PAK,Pakistan,1993,1.4123311
+PAK,Pakistan,1994,1.4309072
+PAK,Pakistan,1995,1.4497277
+PAK,Pakistan,1996,1.4692748
+PAK,Pakistan,1997,1.4890856
+PAK,Pakistan,1998,1.5091633
+PAK,Pakistan,1999,1.5295118
+PAK,Pakistan,2000,1.5501347
+PAK,Pakistan,2001,1.6025149
+PAK,Pakistan,2002,1.6566651
+PAK,Pakistan,2003,1.7117853
+PAK,Pakistan,2004,1.7552041
+PAK,Pakistan,2005,1.7997242
+PAK,Pakistan,2006,1.7976154
+PAK,Pakistan,2007,1.7955090
+PAK,Pakistan,2008,1.7934053
+PAK,Pakistan,2009,1.7913039
+PAK,Pakistan,2010,1.7892050
+PAK,Pakistan,2011,1.8135983
+PAK,Pakistan,2012,1.8294550
+PAK,Pakistan,2013,1.8436662
+PAK,Pakistan,2014,1.8796792
+PAK,Pakistan,2015,1.8772565
+PAK,Pakistan,2016,1.8748370
+PAK,Pakistan,2017,1.8724207
+PAK,Pakistan,2018,1.8101493
+PAK,Pakistan,2019,1.7702692
+PAK,Pakistan,2020,1.7682595
+PAK,Pakistan,2021,1.7662575
+PAK,Pakistan,2022,1.7642629
+PAK,Pakistan,2023,1.7622757
+PAN,Panama,1990,2.3725593
+PAN,Panama,1991,2.3947976
+PAN,Panama,1992,2.4172442
+PAN,Panama,1993,2.4399014
+PAN,Panama,1994,2.4627709
+PAN,Panama,1995,2.4858549
+PAN,Panama,1996,2.5091550
+PAN,Panama,1997,2.5326736
+PAN,Panama,1998,2.5564127
+PAN,Panama,1999,2.5736935
+PAN,Panama,2000,2.5899103
+PAN,Panama,2001,2.6055963
+PAN,Panama,2002,2.6213775
+PAN,Panama,2003,2.6372540
+PAN,Panama,2004,2.6532269
+PAN,Panama,2005,2.6692965
+PAN,Panama,2006,2.6854632
+PAN,Panama,2007,2.7017279
+PAN,Panama,2008,2.7180912
+PAN,Panama,2009,2.7345538
+PAN,Panama,2010,2.7511158
+PAN,Panama,2011,2.7660251
+PAN,Panama,2012,2.7810154
+PAN,Panama,2013,2.7960868
+PAN,Panama,2014,2.8112400
+PAN,Panama,2015,2.8264751
+PAN,Panama,2016,2.8417931
+PAN,Panama,2017,2.8571937
+PAN,Panama,2018,2.8726780
+PAN,Panama,2019,2.8882463
+PAN,Panama,2020,2.9038990
+PAN,Panama,2021,2.9241471
+PAN,Panama,2022,2.9447486
+PAN,Panama,2023,2.9657114
+PER,Peru,1990,2.2048473
+PER,Peru,1991,2.2373824
+PER,Peru,1992,2.2703974
+PER,Peru,1993,2.3038995
+PER,Peru,1994,2.3378959
+PER,Peru,1995,2.3723941
+PER,Peru,1996,2.4221241
+PER,Peru,1997,2.4728966
+PER,Peru,1998,2.5247331
+PER,Peru,1999,2.5718679
+PER,Peru,2000,2.6080415
+PER,Peru,2001,2.6408205
+PER,Peru,2002,2.6740112
+PER,Peru,2003,2.7076194
+PER,Peru,2004,2.7416496
+PER,Peru,2005,2.7761078
+PER,Peru,2006,2.7570033
+PER,Peru,2007,2.7380302
+PER,Peru,2008,2.7191877
+PER,Peru,2009,2.7004747
+PER,Peru,2010,2.6818907
+PER,Peru,2011,2.6988595
+PER,Peru,2012,2.7159352
+PER,Peru,2013,2.7331190
+PER,Peru,2014,2.7504117
+PER,Peru,2015,2.7678137
+PER,Peru,2016,2.7853260
+PER,Peru,2017,2.8029490
+PER,Peru,2018,2.8206835
+PER,Peru,2019,2.8385301
+PER,Peru,2020,2.8564897
+PER,Peru,2021,2.8354695
+PER,Peru,2022,2.8148386
+PER,Peru,2023,2.7945890
+PHL,Philippines,1990,2.2204103
+PHL,Philippines,1991,2.2440965
+PHL,Philippines,1992,2.2680352
+PHL,Philippines,1993,2.2922292
+PHL,Philippines,1994,2.3166814
+PHL,Philippines,1995,2.3413942
+PHL,Philippines,1996,2.3617010
+PHL,Philippines,1997,2.3821840
+PHL,Philippines,1998,2.4028447
+PHL,Philippines,1999,2.4236841
+PHL,Philippines,2000,2.4447048
+PHL,Philippines,2001,2.4600577
+PHL,Philippines,2002,2.4755073
+PHL,Philippines,2003,2.4910536
+PHL,Philippines,2004,2.5066977
+PHL,Philippines,2005,2.5224400
+PHL,Philippines,2006,2.5390978
+PHL,Philippines,2007,2.5558658
+PHL,Philippines,2008,2.5685673
+PHL,Philippines,2009,2.5799751
+PHL,Philippines,2010,2.5914340
+PHL,Philippines,2011,2.6048682
+PHL,Philippines,2012,2.6183720
+PHL,Philippines,2013,2.6319461
+PHL,Philippines,2014,2.6455903
+PHL,Philippines,2015,2.6593053
+PHL,Philippines,2016,2.6730914
+PHL,Philippines,2017,2.6869490
+PHL,Philippines,2018,2.7008786
+PHL,Philippines,2019,2.7148802
+PHL,Philippines,2020,2.7289543
+PHL,Philippines,2021,2.8323095
+PHL,Philippines,2022,2.9395792
+PHL,Philippines,2023,2.9559977
+POL,Poland,1990,2.7322185
+POL,Poland,1991,2.7647796
+POL,Poland,1992,2.7977283
+POL,Poland,1993,2.8310699
+POL,Poland,1994,2.8648090
+POL,Poland,1995,2.8989501
+POL,Poland,1996,2.9225142
+POL,Poland,1997,2.9462700
+POL,Poland,1998,2.9702187
+POL,Poland,1999,2.9943624
+POL,Poland,2000,3.0187020
+POL,Poland,2001,3.0383267
+POL,Poland,2002,3.0580790
+POL,Poland,2003,3.0779598
+POL,Poland,2004,3.0979698
+POL,Poland,2005,3.1181097
+POL,Poland,2006,3.1402559
+POL,Poland,2007,3.1625593
+POL,Poland,2008,3.1850212
+POL,Poland,2009,3.2076426
+POL,Poland,2010,3.2304246
+POL,Poland,2011,3.2797089
+POL,Poland,2012,3.3276451
+POL,Poland,2013,3.3276451
+POL,Poland,2014,3.3402653
+POL,Poland,2015,3.3571663
+POL,Poland,2016,3.3741529
+POL,Poland,2017,3.3826783
+POL,Poland,2018,3.3912253
+POL,Poland,2019,3.3997941
+POL,Poland,2020,3.4083843
+POL,Poland,2021,3.4350049
+POL,Poland,2022,3.4620860
+POL,Poland,2023,3.4896371
+PRT,Portugal,1990,1.9399900
+PRT,Portugal,1991,1.9661005
+PRT,Portugal,1992,1.9925624
+PRT,Portugal,1993,2.0193806
+PRT,Portugal,1994,2.0465596
+PRT,Portugal,1995,2.0741045
+PRT,Portugal,1996,2.1070919
+PRT,Portugal,1997,2.1406040
+PRT,Portugal,1998,2.1746490
+PRT,Portugal,1999,2.2092357
+PRT,Portugal,2000,2.2443721
+PRT,Portugal,2001,2.2415779
+PRT,Portugal,2002,2.2387869
+PRT,Portugal,2003,2.2359996
+PRT,Portugal,2004,2.2332156
+PRT,Portugal,2005,2.2304351
+PRT,Portugal,2006,2.2560055
+PRT,Portugal,2007,2.2818687
+PRT,Portugal,2008,2.3080287
+PRT,Portugal,2009,2.3344884
+PRT,Portugal,2010,2.3612514
+PRT,Portugal,2011,2.3776233
+PRT,Portugal,2012,2.3941085
+PRT,Portugal,2013,2.4107082
+PRT,Portugal,2014,2.4274228
+PRT,Portugal,2015,2.4442534
+PRT,Portugal,2016,2.4612007
+PRT,Portugal,2017,2.4782655
+PRT,Portugal,2018,2.4954486
+PRT,Portugal,2019,2.5127509
+PRT,Portugal,2020,2.5301731
+PRT,Portugal,2021,2.5623832
+PRT,Portugal,2022,2.5854671
+PRT,Portugal,2023,2.6091442
+PRY,Paraguay,1990,2.0363591
+PRY,Paraguay,1991,2.0518551
+PRY,Paraguay,1992,2.0674691
+PRY,Paraguay,1993,2.0832019
+PRY,Paraguay,1994,2.0990546
+PRY,Paraguay,1995,2.1150277
+PRY,Paraguay,1996,2.1047590
+PRY,Paraguay,1997,2.0945401
+PRY,Paraguay,1998,2.0843709
+PRY,Paraguay,1999,2.0742509
+PRY,Paraguay,2000,2.0641801
+PRY,Paraguay,2001,2.1061277
+PRY,Paraguay,2002,2.1489275
+PRY,Paraguay,2003,2.1925974
+PRY,Paraguay,2004,2.2371542
+PRY,Paraguay,2005,2.2826171
+PRY,Paraguay,2006,2.3000233
+PRY,Paraguay,2007,2.3175626
+PRY,Paraguay,2008,2.3352356
+PRY,Paraguay,2009,2.3530433
+PRY,Paraguay,2010,2.3709867
+PRY,Paraguay,2011,2.4059443
+PRY,Paraguay,2012,2.4414175
+PRY,Paraguay,2013,2.4774134
+PRY,Paraguay,2014,2.5139401
+PRY,Paraguay,2015,2.5510056
+PRY,Paraguay,2016,2.5792260
+PRY,Paraguay,2017,2.6047676
+PRY,Paraguay,2018,2.6305621
+PRY,Paraguay,2019,2.6566122
+PRY,Paraguay,2020,2.6829202
+PRY,Paraguay,2021,2.6999762
+PRY,Paraguay,2022,2.7173252
+PRY,Paraguay,2023,2.7349737
+PSE,State of Palestine,1990,
+PSE,State of Palestine,1991,
+PSE,State of Palestine,1992,
+PSE,State of Palestine,1993,
+PSE,State of Palestine,1994,
+PSE,State of Palestine,1995,
+PSE,State of Palestine,1996,
+PSE,State of Palestine,1997,
+PSE,State of Palestine,1998,
+PSE,State of Palestine,1999,
+PSE,State of Palestine,2000,
+PSE,State of Palestine,2001,
+PSE,State of Palestine,2002,
+PSE,State of Palestine,2003,
+PSE,State of Palestine,2004,
+PSE,State of Palestine,2005,
+PSE,State of Palestine,2006,
+PSE,State of Palestine,2007,
+PSE,State of Palestine,2008,
+PSE,State of Palestine,2009,
+PSE,State of Palestine,2010,
+PSE,State of Palestine,2011,
+PSE,State of Palestine,2012,
+PSE,State of Palestine,2013,
+PSE,State of Palestine,2014,
+PSE,State of Palestine,2015,
+PSE,State of Palestine,2016,
+PSE,State of Palestine,2017,
+PSE,State of Palestine,2018,
+PSE,State of Palestine,2019,
+PSE,State of Palestine,2020,
+PSE,State of Palestine,2021,
+PSE,State of Palestine,2022,
+PSE,State of Palestine,2023,
+QAT,Qatar,1990,1.9639628
+QAT,Qatar,1991,1.9862698
+QAT,Qatar,1992,2.0088303
+QAT,Qatar,1993,2.0316470
+QAT,Qatar,1994,2.0547230
+QAT,Qatar,1995,2.0780609
+QAT,Qatar,1996,2.0987151
+QAT,Qatar,1997,2.1195743
+QAT,Qatar,1998,2.1406410
+QAT,Qatar,1999,2.1619172
+QAT,Qatar,2000,2.1834047
+QAT,Qatar,2001,2.2136021
+QAT,Qatar,2002,2.2442172
+QAT,Qatar,2003,2.2752557
+QAT,Qatar,2004,2.3067236
+QAT,Qatar,2005,2.3386266
+QAT,Qatar,2006,2.4031374
+QAT,Qatar,2007,2.4694276
+QAT,Qatar,2008,2.5375464
+QAT,Qatar,2009,2.5919075
+QAT,Qatar,2010,2.6398301
+QAT,Qatar,2011,2.6576343
+QAT,Qatar,2012,2.7429359
+QAT,Qatar,2013,2.8712204
+QAT,Qatar,2014,2.8558221
+QAT,Qatar,2015,2.8510270
+QAT,Qatar,2016,2.8462400
+QAT,Qatar,2017,2.8577421
+QAT,Qatar,2018,2.8979778
+QAT,Qatar,2019,2.9387801
+QAT,Qatar,2020,2.9801569
+QAT,Qatar,2021,3.0221162
+QAT,Qatar,2022,3.0646665
+QAT,Qatar,2023,3.1440725
+ROU,Romania,1990,2.7502933
+ROU,Romania,1991,2.7713757
+ROU,Romania,1992,2.7926195
+ROU,Romania,1993,2.8140266
+ROU,Romania,1994,2.8355975
+ROU,Romania,1995,2.8573337
+ROU,Romania,1996,2.8731835
+ROU,Romania,1997,2.8891211
+ROU,Romania,1998,2.9051471
+ROU,Romania,1999,2.9212620
+ROU,Romania,2000,2.9374661
+ROU,Romania,2001,2.9506097
+ROU,Romania,2002,2.9638121
+ROU,Romania,2003,2.9770732
+ROU,Romania,2004,2.9903941
+ROU,Romania,2005,3.0037744
+ROU,Romania,2006,3.0227120
+ROU,Romania,2007,3.0417693
+ROU,Romania,2008,3.0609462
+ROU,Romania,2009,3.0802445
+ROU,Romania,2010,3.0996644
+ROU,Romania,2011,3.1184664
+ROU,Romania,2012,3.1373827
+ROU,Romania,2013,3.1564136
+ROU,Romania,2014,3.1755598
+ROU,Romania,2015,3.1948223
+ROU,Romania,2016,3.2142017
+ROU,Romania,2017,3.2336986
+ROU,Romania,2018,3.2533135
+ROU,Romania,2019,3.2730479
+ROU,Romania,2020,3.2929015
+ROU,Romania,2021,3.3090453
+ROU,Romania,2022,3.3299177
+ROU,Romania,2023,3.3535767
+RUS,Russian Federation,1990,2.7233734
+RUS,Russian Federation,1991,2.7559056
+RUS,Russian Federation,1992,2.7888267
+RUS,Russian Federation,1993,2.8221409
+RUS,Russian Federation,1994,2.8558531
+RUS,Russian Federation,1995,2.8899679
+RUS,Russian Federation,1996,2.9435623
+RUS,Russian Federation,1997,2.9981508
+RUS,Russian Federation,1998,3.0537515
+RUS,Russian Federation,1999,3.1103835
+RUS,Russian Federation,2000,3.1680655
+RUS,Russian Federation,2001,3.1798532
+RUS,Russian Federation,2002,3.1916845
+RUS,Russian Federation,2003,3.2035599
+RUS,Russian Federation,2004,3.2154794
+RUS,Russian Federation,2005,3.2274435
+RUS,Russian Federation,2006,3.2414486
+RUS,Russian Federation,2007,3.2555146
+RUS,Russian Federation,2008,3.2696419
+RUS,Russian Federation,2009,3.2838302
+RUS,Russian Federation,2010,3.2980800
+RUS,Russian Federation,2011,3.2994363
+RUS,Russian Federation,2012,3.3007934
+RUS,Russian Federation,2013,3.3021507
+RUS,Russian Federation,2014,3.3035090
+RUS,Russian Federation,2015,3.3048675
+RUS,Russian Federation,2016,3.3062267
+RUS,Russian Federation,2017,3.3075864
+RUS,Russian Federation,2018,3.3089468
+RUS,Russian Federation,2019,3.3103075
+RUS,Russian Federation,2020,3.3116691
+RUS,Russian Federation,2021,3.3130310
+RUS,Russian Federation,2022,3.3277302
+RUS,Russian Federation,2023,3.3425760
+RWA,Rwanda,1990,1.2651980
+RWA,Rwanda,1991,1.2724630
+RWA,Rwanda,1992,1.2797698
+RWA,Rwanda,1993,1.2871186
+RWA,Rwanda,1994,1.2945094
+RWA,Rwanda,1995,1.3019428
+RWA,Rwanda,1996,1.3126082
+RWA,Rwanda,1997,1.3233610
+RWA,Rwanda,1998,1.3342019
+RWA,Rwanda,1999,1.3451316
+RWA,Rwanda,2000,1.3561509
+RWA,Rwanda,2001,1.3756282
+RWA,Rwanda,2002,1.3953854
+RWA,Rwanda,2003,1.4154261
+RWA,Rwanda,2004,1.4357549
+RWA,Rwanda,2005,1.4563756
+RWA,Rwanda,2006,1.4831139
+RWA,Rwanda,2007,1.5103432
+RWA,Rwanda,2008,1.5380722
+RWA,Rwanda,2009,1.5663105
+RWA,Rwanda,2010,1.5950671
+RWA,Rwanda,2011,1.6120420
+RWA,Rwanda,2012,1.6291972
+RWA,Rwanda,2013,1.6600704
+RWA,Rwanda,2014,1.6915284
+RWA,Rwanda,2015,1.6992438
+RWA,Rwanda,2016,1.7147287
+RWA,Rwanda,2017,1.7278779
+RWA,Rwanda,2018,1.7411277
+RWA,Rwanda,2019,1.7883365
+RWA,Rwanda,2020,1.8368253
+RWA,Rwanda,2021,1.8369766
+RWA,Rwanda,2022,1.8371282
+RWA,Rwanda,2023,1.8762873
+SAU,Saudi Arabia,1990,1.9983957
+SAU,Saudi Arabia,1991,2.0188463
+SAU,Saudi Arabia,1992,2.0395060
+SAU,Saudi Arabia,1993,2.0603774
+SAU,Saudi Arabia,1994,2.0814619
+SAU,Saudi Arabia,1995,2.1027627
+SAU,Saudi Arabia,1996,2.1278071
+SAU,Saudi Arabia,1997,2.1531496
+SAU,Saudi Arabia,1998,2.1787941
+SAU,Saudi Arabia,1999,2.2047441
+SAU,Saudi Arabia,2000,2.2310033
+SAU,Saudi Arabia,2001,2.2586010
+SAU,Saudi Arabia,2002,2.2865405
+SAU,Saudi Arabia,2003,2.3148253
+SAU,Saudi Arabia,2004,2.3434603
+SAU,Saudi Arabia,2005,2.3724492
+SAU,Saudi Arabia,2006,2.3984101
+SAU,Saudi Arabia,2007,2.4246552
+SAU,Saudi Arabia,2008,2.4511874
+SAU,Saudi Arabia,2009,2.4780102
+SAU,Saudi Arabia,2010,2.5051260
+SAU,Saudi Arabia,2011,2.5580311
+SAU,Saudi Arabia,2012,2.5949240
+SAU,Saudi Arabia,2013,2.6316938
+SAU,Saudi Arabia,2014,2.6535866
+SAU,Saudi Arabia,2015,2.6756613
+SAU,Saudi Arabia,2016,2.6979201
+SAU,Saudi Arabia,2017,2.7203636
+SAU,Saudi Arabia,2018,2.7794852
+SAU,Saudi Arabia,2019,2.8398914
+SAU,Saudi Arabia,2020,2.9016106
+SAU,Saudi Arabia,2021,2.9297998
+SAU,Saudi Arabia,2022,2.9586763
+SAU,Saudi Arabia,2023,2.9882605
+SDN,Sudan,1990,1.2224963
+SDN,Sudan,1991,1.2381227
+SDN,Sudan,1992,1.2539488
+SDN,Sudan,1993,1.2699772
+SDN,Sudan,1994,1.2862105
+SDN,Sudan,1995,1.3026514
+SDN,Sudan,1996,1.3189955
+SDN,Sudan,1997,1.3355448
+SDN,Sudan,1998,1.3523016
+SDN,Sudan,1999,1.3692688
+SDN,Sudan,2000,1.3864487
+SDN,Sudan,2001,1.4046998
+SDN,Sudan,2002,1.4231912
+SDN,Sudan,2003,1.4419259
+SDN,Sudan,2004,1.4609073
+SDN,Sudan,2005,1.4801387
+SDN,Sudan,2006,1.4881877
+SDN,Sudan,2007,1.4962806
+SDN,Sudan,2008,1.5044174
+SDN,Sudan,2009,1.5125986
+SDN,Sudan,2010,1.5208242
+SDN,Sudan,2011,1.5306720
+SDN,Sudan,2012,1.5405834
+SDN,Sudan,2013,1.5505590
+SDN,Sudan,2014,1.5605992
+SDN,Sudan,2015,1.5707045
+SDN,Sudan,2016,1.5808752
+SDN,Sudan,2017,1.5911117
+SDN,Sudan,2018,1.6014146
+SDN,Sudan,2019,1.6117841
+SDN,Sudan,2020,1.6222208
+SDN,Sudan,2021,1.6328212
+SDN,Sudan,2022,1.6436352
+SDN,Sudan,2023,1.6546677
+SEN,Senegal,1990,1.1853466
+SEN,Senegal,1991,1.1974792
+SEN,Senegal,1992,1.2097361
+SEN,Senegal,1993,1.2221183
+SEN,Senegal,1994,1.2346272
+SEN,Senegal,1995,1.2472643
+SEN,Senegal,1996,1.2600306
+SEN,Senegal,1997,1.2729276
+SEN,Senegal,1998,1.2859567
+SEN,Senegal,1999,1.2991191
+SEN,Senegal,2000,1.3124162
+SEN,Senegal,2001,1.3258950
+SEN,Senegal,2002,1.3395121
+SEN,Senegal,2003,1.3532691
+SEN,Senegal,2004,1.3671674
+SEN,Senegal,2005,1.3812084
+SEN,Senegal,2006,1.3953936
+SEN,Senegal,2007,1.4097245
+SEN,Senegal,2008,1.4242026
+SEN,Senegal,2009,1.4388293
+SEN,Senegal,2010,1.4536064
+SEN,Senegal,2011,1.4709678
+SEN,Senegal,2012,1.4885366
+SEN,Senegal,2013,1.5063152
+SEN,Senegal,2014,1.5243062
+SEN,Senegal,2015,1.5425121
+SEN,Senegal,2016,1.5609354
+SEN,Senegal,2017,1.5795786
+SEN,Senegal,2018,1.5984447
+SEN,Senegal,2019,1.6175361
+SEN,Senegal,2020,1.6368554
+SEN,Senegal,2021,1.6632159
+SEN,Senegal,2022,1.6908764
+SEN,Senegal,2023,1.7172604
+SGP,Singapore,1990,2.0468798
+SGP,Singapore,1991,2.1113441
+SGP,Singapore,1992,2.1778386
+SGP,Singapore,1993,2.2464275
+SGP,Singapore,1994,2.3171763
+SGP,Singapore,1995,2.3901534
+SGP,Singapore,1996,2.4676435
+SGP,Singapore,1997,2.5476460
+SGP,Singapore,1998,2.6070762
+SGP,Singapore,1999,2.6636856
+SGP,Singapore,2000,2.7215242
+SGP,Singapore,2001,2.7076094
+SGP,Singapore,2002,2.6937659
+SGP,Singapore,2003,2.6799932
+SGP,Singapore,2004,2.6662905
+SGP,Singapore,2005,2.6526585
+SGP,Singapore,2006,2.7296035
+SGP,Singapore,2007,2.8087809
+SGP,Singapore,2008,2.8902547
+SGP,Singapore,2009,2.9740920
+SGP,Singapore,2010,3.0603609
+SGP,Singapore,2011,3.0725124
+SGP,Singapore,2012,3.0765736
+SGP,Singapore,2013,3.1031022
+SGP,Singapore,2014,3.1174817
+SGP,Singapore,2015,3.1485193
+SGP,Singapore,2016,3.1505995
+SGP,Singapore,2017,3.1422873
+SGP,Singapore,2018,3.1882777
+SGP,Singapore,2019,3.2136464
+SGP,Singapore,2020,3.2306712
+SGP,Singapore,2021,3.2996759
+SGP,Singapore,2022,3.2801206
+SGP,Singapore,2023,3.3993421
+SLE,Sierra Leone,1990,1.2352698
+SLE,Sierra Leone,1991,1.2479554
+SLE,Sierra Leone,1992,1.2607715
+SLE,Sierra Leone,1993,1.2737192
+SLE,Sierra Leone,1994,1.2867998
+SLE,Sierra Leone,1995,1.3000147
+SLE,Sierra Leone,1996,1.3118451
+SLE,Sierra Leone,1997,1.3237830
+SLE,Sierra Leone,1998,1.3358297
+SLE,Sierra Leone,1999,1.3479860
+SLE,Sierra Leone,2000,1.3602529
+SLE,Sierra Leone,2001,1.3743457
+SLE,Sierra Leone,2002,1.3885844
+SLE,Sierra Leone,2003,1.4029706
+SLE,Sierra Leone,2004,1.4175059
+SLE,Sierra Leone,2005,1.4321917
+SLE,Sierra Leone,2006,1.4467881
+SLE,Sierra Leone,2007,1.4615332
+SLE,Sierra Leone,2008,1.4764286
+SLE,Sierra Leone,2009,1.4914759
+SLE,Sierra Leone,2010,1.5066764
+SLE,Sierra Leone,2011,1.5214646
+SLE,Sierra Leone,2012,1.5363978
+SLE,Sierra Leone,2013,1.5514778
+SLE,Sierra Leone,2014,1.5667056
+SLE,Sierra Leone,2015,1.5820830
+SLE,Sierra Leone,2016,1.5976112
+SLE,Sierra Leone,2017,1.6132920
+SLE,Sierra Leone,2018,1.6291264
+SLE,Sierra Leone,2019,1.6451164
+SLE,Sierra Leone,2020,1.6612635
+SLE,Sierra Leone,2021,1.6839805
+SLE,Sierra Leone,2022,1.7076286
+SLE,Sierra Leone,2023,1.7265378
+SLV,El Salvador,1990,1.6344204
+SLV,El Salvador,1991,1.6626632
+SLV,El Salvador,1992,1.6913941
+SLV,El Salvador,1993,1.7177908
+SLV,El Salvador,1994,1.7401170
+SLV,El Salvador,1995,1.7627333
+SLV,El Salvador,1996,1.7856435
+SLV,El Salvador,1997,1.8088515
+SLV,El Salvador,1998,1.8323612
+SLV,El Salvador,1999,1.8561764
+SLV,El Salvador,2000,1.8803010
+SLV,El Salvador,2001,1.8936981
+SLV,El Salvador,2002,1.9071906
+SLV,El Salvador,2003,1.9207792
+SLV,El Salvador,2004,1.9344647
+SLV,El Salvador,2005,1.9482477
+SLV,El Salvador,2006,1.9621289
+SLV,El Salvador,2007,1.9761089
+SLV,El Salvador,2008,1.9901887
+SLV,El Salvador,2009,2.0043685
+SLV,El Salvador,2010,2.0186496
+SLV,El Salvador,2011,2.0487936
+SLV,El Salvador,2012,2.0793874
+SLV,El Salvador,2013,2.1104381
+SLV,El Salvador,2014,2.1419525
+SLV,El Salvador,2015,2.1739376
+SLV,El Salvador,2016,2.2064002
+SLV,El Salvador,2017,2.2393475
+SLV,El Salvador,2018,2.2727871
+SLV,El Salvador,2019,2.3067257
+SLV,El Salvador,2020,2.3411713
+SLV,El Salvador,2021,2.3529665
+SLV,El Salvador,2022,2.3648212
+SLV,El Salvador,2023,2.3767357
+SOM,Somalia,1990,
+SOM,Somalia,1991,
+SOM,Somalia,1992,
+SOM,Somalia,1993,
+SOM,Somalia,1994,
+SOM,Somalia,1995,
+SOM,Somalia,1996,
+SOM,Somalia,1997,
+SOM,Somalia,1998,
+SOM,Somalia,1999,
+SOM,Somalia,2000,
+SOM,Somalia,2001,
+SOM,Somalia,2002,
+SOM,Somalia,2003,
+SOM,Somalia,2004,
+SOM,Somalia,2005,
+SOM,Somalia,2006,
+SOM,Somalia,2007,
+SOM,Somalia,2008,
+SOM,Somalia,2009,
+SOM,Somalia,2010,
+SOM,Somalia,2011,
+SOM,Somalia,2012,
+SOM,Somalia,2013,
+SOM,Somalia,2014,
+SOM,Somalia,2015,
+SOM,Somalia,2016,
+SOM,Somalia,2017,
+SOM,Somalia,2018,
+SOM,Somalia,2019,
+SOM,Somalia,2020,
+SOM,Somalia,2021,
+SOM,Somalia,2022,
+SOM,Somalia,2023,
+SRB,Serbia,1990,2.5466509
+SRB,Serbia,1991,2.5812378
+SRB,Serbia,1992,2.6118355
+SRB,Serbia,1993,2.6427956
+SRB,Serbia,1994,2.6741228
+SRB,Serbia,1995,2.7058213
+SRB,Serbia,1996,2.7270162
+SRB,Serbia,1997,2.7483768
+SRB,Serbia,1998,2.7699051
+SRB,Serbia,1999,2.7916017
+SRB,Serbia,2000,2.8134685
+SRB,Serbia,2001,2.8450286
+SRB,Serbia,2002,2.8769424
+SRB,Serbia,2003,2.9092143
+SRB,Serbia,2004,2.9418483
+SRB,Serbia,2005,2.9748483
+SRB,Serbia,2006,3.0058434
+SRB,Serbia,2007,3.0371616
+SRB,Serbia,2008,3.0688059
+SRB,Serbia,2009,3.1007802
+SRB,Serbia,2010,3.1330874
+SRB,Serbia,2011,3.1784921
+SRB,Serbia,2012,3.1773491
+SRB,Serbia,2013,3.1762066
+SRB,Serbia,2014,3.2129772
+SRB,Serbia,2015,3.2830734
+SRB,Serbia,2016,3.3091569
+SRB,Serbia,2017,3.3163061
+SRB,Serbia,2018,3.3414514
+SRB,Serbia,2019,3.3667874
+SRB,Serbia,2020,3.4069686
+SRB,Serbia,2021,3.4482226
+SRB,Serbia,2022,3.4905856
+SRB,Serbia,2023,3.5340948
+SSD,South Sudan,1990,
+SSD,South Sudan,1991,
+SSD,South Sudan,1992,
+SSD,South Sudan,1993,
+SSD,South Sudan,1994,
+SSD,South Sudan,1995,
+SSD,South Sudan,1996,
+SSD,South Sudan,1997,
+SSD,South Sudan,1998,
+SSD,South Sudan,1999,
+SSD,South Sudan,2000,
+SSD,South Sudan,2001,
+SSD,South Sudan,2002,
+SSD,South Sudan,2003,
+SSD,South Sudan,2004,
+SSD,South Sudan,2005,
+SSD,South Sudan,2006,
+SSD,South Sudan,2007,
+SSD,South Sudan,2008,
+SSD,South Sudan,2009,
+SSD,South Sudan,2010,
+SSD,South Sudan,2011,
+SSD,South Sudan,2012,
+SSD,South Sudan,2013,
+SSD,South Sudan,2014,
+SSD,South Sudan,2015,
+SSD,South Sudan,2016,
+SSD,South Sudan,2017,
+SSD,South Sudan,2018,
+SSD,South Sudan,2019,
+SSD,South Sudan,2020,
+SSD,South Sudan,2021,
+SSD,South Sudan,2022,
+SSD,South Sudan,2023,
+STP,Sao Tome and Principe,1990,
+STP,Sao Tome and Principe,1991,
+STP,Sao Tome and Principe,1992,
+STP,Sao Tome and Principe,1993,
+STP,Sao Tome and Principe,1994,
+STP,Sao Tome and Principe,1995,
+STP,Sao Tome and Principe,1996,
+STP,Sao Tome and Principe,1997,
+STP,Sao Tome and Principe,1998,
+STP,Sao Tome and Principe,1999,
+STP,Sao Tome and Principe,2000,
+STP,Sao Tome and Principe,2001,
+STP,Sao Tome and Principe,2002,
+STP,Sao Tome and Principe,2003,
+STP,Sao Tome and Principe,2004,
+STP,Sao Tome and Principe,2005,
+STP,Sao Tome and Principe,2006,
+STP,Sao Tome and Principe,2007,
+STP,Sao Tome and Principe,2008,
+STP,Sao Tome and Principe,2009,
+STP,Sao Tome and Principe,2010,
+STP,Sao Tome and Principe,2011,
+STP,Sao Tome and Principe,2012,
+STP,Sao Tome and Principe,2013,
+STP,Sao Tome and Principe,2014,
+STP,Sao Tome and Principe,2015,
+STP,Sao Tome and Principe,2016,
+STP,Sao Tome and Principe,2017,
+STP,Sao Tome and Principe,2018,
+STP,Sao Tome and Principe,2019,
+STP,Sao Tome and Principe,2020,
+STP,Sao Tome and Principe,2021,
+STP,Sao Tome and Principe,2022,
+STP,Sao Tome and Principe,2023,
+SUR,Suriname,1990,
+SUR,Suriname,1991,
+SUR,Suriname,1992,
+SUR,Suriname,1993,
+SUR,Suriname,1994,
+SUR,Suriname,1995,
+SUR,Suriname,1996,
+SUR,Suriname,1997,
+SUR,Suriname,1998,
+SUR,Suriname,1999,
+SUR,Suriname,2000,
+SUR,Suriname,2001,
+SUR,Suriname,2002,
+SUR,Suriname,2003,
+SUR,Suriname,2004,
+SUR,Suriname,2005,
+SUR,Suriname,2006,
+SUR,Suriname,2007,
+SUR,Suriname,2008,
+SUR,Suriname,2009,
+SUR,Suriname,2010,
+SUR,Suriname,2011,
+SUR,Suriname,2012,
+SUR,Suriname,2013,
+SUR,Suriname,2014,
+SUR,Suriname,2015,
+SUR,Suriname,2016,
+SUR,Suriname,2017,
+SUR,Suriname,2018,
+SUR,Suriname,2019,
+SUR,Suriname,2020,
+SUR,Suriname,2021,
+SUR,Suriname,2022,
+SUR,Suriname,2023,
+SVK,Slovakia,1990,3.0871446
+SVK,Slovakia,1991,3.1140137
+SVK,Slovakia,1992,3.1411164
+SVK,Slovakia,1993,3.1684549
+SVK,Slovakia,1994,3.1960313
+SVK,Slovakia,1995,3.2238479
+SVK,Slovakia,1996,3.2295523
+SVK,Slovakia,1997,3.2352672
+SVK,Slovakia,1998,3.2409916
+SVK,Slovakia,1999,3.2467265
+SVK,Slovakia,2000,3.2524714
+SVK,Slovakia,2001,3.2994502
+SVK,Slovakia,2002,3.3471076
+SVK,Slovakia,2003,3.3954535
+SVK,Slovakia,2004,3.4444976
+SVK,Slovakia,2005,3.4942498
+SVK,Slovakia,2006,3.5176375
+SVK,Slovakia,2007,3.5411813
+SVK,Slovakia,2008,3.5648828
+SVK,Slovakia,2009,3.5887430
+SVK,Slovakia,2010,3.6127629
+SVK,Slovakia,2011,3.6718102
+SVK,Slovakia,2012,3.6400588
+SVK,Slovakia,2013,3.6558998
+SVK,Slovakia,2014,3.6558998
+SVK,Slovakia,2015,3.7092040
+SVK,Slovakia,2016,3.7280433
+SVK,Slovakia,2017,3.7442675
+SVK,Slovakia,2018,3.7714646
+SVK,Slovakia,2019,3.7823989
+SVK,Slovakia,2020,3.8096459
+SVK,Slovakia,2021,3.8373008
+SVK,Slovakia,2022,3.8653712
+SVK,Slovakia,2023,3.8938649
+SVN,Slovenia,1990,3.1195607
+SVN,Slovenia,1991,3.1334817
+SVN,Slovenia,1992,3.1474650
+SVN,Slovenia,1993,3.1615107
+SVN,Slovenia,1994,3.1756189
+SVN,Slovenia,1995,3.1897902
+SVN,Slovenia,1996,3.2045333
+SVN,Slovenia,1997,3.2193446
+SVN,Slovenia,1998,3.2342246
+SVN,Slovenia,1999,3.2491729
+SVN,Slovenia,2000,3.2641907
+SVN,Slovenia,2001,3.2708540
+SVN,Slovenia,2002,3.2775309
+SVN,Slovenia,2003,3.2842219
+SVN,Slovenia,2004,3.2909260
+SVN,Slovenia,2005,3.2976439
+SVN,Slovenia,2006,3.3161247
+SVN,Slovenia,2007,3.3347092
+SVN,Slovenia,2008,3.3533976
+SVN,Slovenia,2009,3.3721910
+SVN,Slovenia,2010,3.3910894
+SVN,Slovenia,2011,3.4260716
+SVN,Slovenia,2012,3.4425199
+SVN,Slovenia,2013,3.4661546
+SVN,Slovenia,2014,3.4780326
+SVN,Slovenia,2015,3.5115082
+SVN,Slovenia,2016,3.5356164
+SVN,Slovenia,2017,3.5428813
+SVN,Slovenia,2018,3.5550222
+SVN,Slovenia,2019,3.5672050
+SVN,Slovenia,2020,3.5888703
+SVN,Slovenia,2021,3.6108181
+SVN,Slovenia,2022,3.6330533
+SVN,Slovenia,2023,3.6555808
+SWE,Sweden,1990,3.1354177
+SWE,Sweden,1991,3.1400285
+SWE,Sweden,1992,3.1446459
+SWE,Sweden,1993,3.1492705
+SWE,Sweden,1994,3.1539018
+SWE,Sweden,1995,3.1585395
+SWE,Sweden,1996,3.1631844
+SWE,Sweden,1997,3.1678362
+SWE,Sweden,1998,3.1724946
+SWE,Sweden,1999,3.1771600
+SWE,Sweden,2000,3.1818321
+SWE,Sweden,2001,3.1979313
+SWE,Sweden,2002,3.2141120
+SWE,Sweden,2003,3.2303746
+SWE,Sweden,2004,3.2467191
+SWE,Sweden,2005,3.2631469
+SWE,Sweden,2006,3.2796574
+SWE,Sweden,2007,3.2962515
+SWE,Sweden,2008,3.3129294
+SWE,Sweden,2009,3.3296921
+SWE,Sweden,2010,3.3465393
+SWE,Sweden,2011,3.3563619
+SWE,Sweden,2012,3.3662131
+SWE,Sweden,2013,3.3760931
+SWE,Sweden,2014,3.3860025
+SWE,Sweden,2015,3.3959405
+SWE,Sweden,2016,3.4059081
+SWE,Sweden,2017,3.4159048
+SWE,Sweden,2018,3.4259310
+SWE,Sweden,2019,3.4359863
+SWE,Sweden,2020,3.4460714
+SWE,Sweden,2021,3.4647861
+SWE,Sweden,2022,3.4837241
+SWE,Sweden,2023,3.5028884
+SWZ,Eswatini,1990,1.7699099
+SWZ,Eswatini,1991,1.7663009
+SWZ,Eswatini,1992,1.7626994
+SWZ,Eswatini,1993,1.7591052
+SWZ,Eswatini,1994,1.7555183
+SWZ,Eswatini,1995,1.7519387
+SWZ,Eswatini,1996,1.7382085
+SWZ,Eswatini,1997,1.7245859
+SWZ,Eswatini,1998,1.7110701
+SWZ,Eswatini,1999,1.6939207
+SWZ,Eswatini,2000,1.6763302
+SWZ,Eswatini,2001,1.6440346
+SWZ,Eswatini,2002,1.6123613
+SWZ,Eswatini,2003,1.5812982
+SWZ,Eswatini,2004,1.5508336
+SWZ,Eswatini,2005,1.5209559
+SWZ,Eswatini,2006,1.5576433
+SWZ,Eswatini,2007,1.5952157
+SWZ,Eswatini,2008,1.6336944
+SWZ,Eswatini,2009,1.6731012
+SWZ,Eswatini,2010,1.7123981
+SWZ,Eswatini,2011,1.7244190
+SWZ,Eswatini,2012,1.7365242
+SWZ,Eswatini,2013,1.7487146
+SWZ,Eswatini,2014,1.7609904
+SWZ,Eswatini,2015,1.7733524
+SWZ,Eswatini,2016,1.7858013
+SWZ,Eswatini,2017,1.7983373
+SWZ,Eswatini,2018,1.8109616
+SWZ,Eswatini,2019,1.8236744
+SWZ,Eswatini,2020,1.8364764
+SWZ,Eswatini,2021,1.8493683
+SWZ,Eswatini,2022,1.8623507
+SWZ,Eswatini,2023,1.9097415
+SXM,Sint Maarten (Dutch part),1990,
+SXM,Sint Maarten (Dutch part),1991,
+SXM,Sint Maarten (Dutch part),1992,
+SXM,Sint Maarten (Dutch part),1993,
+SXM,Sint Maarten (Dutch part),1994,
+SXM,Sint Maarten (Dutch part),1995,
+SXM,Sint Maarten (Dutch part),1996,
+SXM,Sint Maarten (Dutch part),1997,
+SXM,Sint Maarten (Dutch part),1998,
+SXM,Sint Maarten (Dutch part),1999,
+SXM,Sint Maarten (Dutch part),2000,
+SXM,Sint Maarten (Dutch part),2001,
+SXM,Sint Maarten (Dutch part),2002,
+SXM,Sint Maarten (Dutch part),2003,
+SXM,Sint Maarten (Dutch part),2004,
+SXM,Sint Maarten (Dutch part),2005,
+SXM,Sint Maarten (Dutch part),2006,
+SXM,Sint Maarten (Dutch part),2007,
+SXM,Sint Maarten (Dutch part),2008,
+SXM,Sint Maarten (Dutch part),2009,
+SXM,Sint Maarten (Dutch part),2010,
+SXM,Sint Maarten (Dutch part),2011,
+SXM,Sint Maarten (Dutch part),2012,
+SXM,Sint Maarten (Dutch part),2013,
+SXM,Sint Maarten (Dutch part),2014,
+SXM,Sint Maarten (Dutch part),2015,
+SXM,Sint Maarten (Dutch part),2016,
+SXM,Sint Maarten (Dutch part),2017,
+SXM,Sint Maarten (Dutch part),2018,
+SXM,Sint Maarten (Dutch part),2019,
+SXM,Sint Maarten (Dutch part),2020,
+SXM,Sint Maarten (Dutch part),2021,
+SXM,Sint Maarten (Dutch part),2022,
+SXM,Sint Maarten (Dutch part),2023,
+SYC,Seychelles,1990,
+SYC,Seychelles,1991,
+SYC,Seychelles,1992,
+SYC,Seychelles,1993,
+SYC,Seychelles,1994,
+SYC,Seychelles,1995,
+SYC,Seychelles,1996,
+SYC,Seychelles,1997,
+SYC,Seychelles,1998,
+SYC,Seychelles,1999,
+SYC,Seychelles,2000,
+SYC,Seychelles,2001,
+SYC,Seychelles,2002,
+SYC,Seychelles,2003,
+SYC,Seychelles,2004,
+SYC,Seychelles,2005,
+SYC,Seychelles,2006,
+SYC,Seychelles,2007,
+SYC,Seychelles,2008,
+SYC,Seychelles,2009,
+SYC,Seychelles,2010,
+SYC,Seychelles,2011,
+SYC,Seychelles,2012,
+SYC,Seychelles,2013,
+SYC,Seychelles,2014,
+SYC,Seychelles,2015,
+SYC,Seychelles,2016,
+SYC,Seychelles,2017,
+SYC,Seychelles,2018,
+SYC,Seychelles,2019,
+SYC,Seychelles,2020,
+SYC,Seychelles,2021,
+SYC,Seychelles,2022,
+SYC,Seychelles,2023,
+SYR,Syrian Arab Republic,1990,1.7546352
+SYR,Syrian Arab Republic,1991,1.7917714
+SYR,Syrian Arab Republic,1992,1.8296937
+SYR,Syrian Arab Republic,1993,1.8684185
+SYR,Syrian Arab Republic,1994,1.9079628
+SYR,Syrian Arab Republic,1995,1.9483441
+SYR,Syrian Arab Republic,1996,1.9895800
+SYR,Syrian Arab Republic,1997,2.0316887
+SYR,Syrian Arab Republic,1998,2.0746887
+SYR,Syrian Arab Republic,1999,2.1185987
+SYR,Syrian Arab Republic,2000,2.1634381
+SYR,Syrian Arab Republic,2001,2.1848195
+SYR,Syrian Arab Republic,2002,2.2064123
+SYR,Syrian Arab Republic,2003,2.2282186
+SYR,Syrian Arab Republic,2004,2.2502403
+SYR,Syrian Arab Republic,2005,2.2724795
+SYR,Syrian Arab Republic,2006,2.2949386
+SYR,Syrian Arab Republic,2007,2.3176196
+SYR,Syrian Arab Republic,2008,2.3405249
+SYR,Syrian Arab Republic,2009,2.3636565
+SYR,Syrian Arab Republic,2010,2.3870168
+SYR,Syrian Arab Republic,2011,2.4125271
+SYR,Syrian Arab Republic,2012,2.4386835
+SYR,Syrian Arab Republic,2013,2.4655061
+SYR,Syrian Arab Republic,2014,2.4930167
+SYR,Syrian Arab Republic,2015,2.5212371
+SYR,Syrian Arab Republic,2016,2.5501904
+SYR,Syrian Arab Republic,2017,2.5733755
+SYR,Syrian Arab Republic,2018,2.5938132
+SYR,Syrian Arab Republic,2019,2.6147110
+SYR,Syrian Arab Republic,2020,2.6360822
+SYR,Syrian Arab Republic,2021,2.6579397
+SYR,Syrian Arab Republic,2022,2.6802969
+SYR,Syrian Arab Republic,2023,2.7031684
+TCA,Turks and Caicos Islands,1990,
+TCA,Turks and Caicos Islands,1991,
+TCA,Turks and Caicos Islands,1992,
+TCA,Turks and Caicos Islands,1993,
+TCA,Turks and Caicos Islands,1994,
+TCA,Turks and Caicos Islands,1995,
+TCA,Turks and Caicos Islands,1996,
+TCA,Turks and Caicos Islands,1997,
+TCA,Turks and Caicos Islands,1998,
+TCA,Turks and Caicos Islands,1999,
+TCA,Turks and Caicos Islands,2000,
+TCA,Turks and Caicos Islands,2001,
+TCA,Turks and Caicos Islands,2002,
+TCA,Turks and Caicos Islands,2003,
+TCA,Turks and Caicos Islands,2004,
+TCA,Turks and Caicos Islands,2005,
+TCA,Turks and Caicos Islands,2006,
+TCA,Turks and Caicos Islands,2007,
+TCA,Turks and Caicos Islands,2008,
+TCA,Turks and Caicos Islands,2009,
+TCA,Turks and Caicos Islands,2010,
+TCA,Turks and Caicos Islands,2011,
+TCA,Turks and Caicos Islands,2012,
+TCA,Turks and Caicos Islands,2013,
+TCA,Turks and Caicos Islands,2014,
+TCA,Turks and Caicos Islands,2015,
+TCA,Turks and Caicos Islands,2016,
+TCA,Turks and Caicos Islands,2017,
+TCA,Turks and Caicos Islands,2018,
+TCA,Turks and Caicos Islands,2019,
+TCA,Turks and Caicos Islands,2020,
+TCA,Turks and Caicos Islands,2021,
+TCA,Turks and Caicos Islands,2022,
+TCA,Turks and Caicos Islands,2023,
+TCD,Chad,1990,
+TCD,Chad,1991,
+TCD,Chad,1992,
+TCD,Chad,1993,
+TCD,Chad,1994,
+TCD,Chad,1995,
+TCD,Chad,1996,
+TCD,Chad,1997,
+TCD,Chad,1998,
+TCD,Chad,1999,
+TCD,Chad,2000,
+TCD,Chad,2001,
+TCD,Chad,2002,
+TCD,Chad,2003,
+TCD,Chad,2004,
+TCD,Chad,2005,
+TCD,Chad,2006,
+TCD,Chad,2007,
+TCD,Chad,2008,
+TCD,Chad,2009,
+TCD,Chad,2010,
+TCD,Chad,2011,
+TCD,Chad,2012,
+TCD,Chad,2013,
+TCD,Chad,2014,
+TCD,Chad,2015,
+TCD,Chad,2016,
+TCD,Chad,2017,
+TCD,Chad,2018,
+TCD,Chad,2019,
+TCD,Chad,2020,
+TCD,Chad,2021,
+TCD,Chad,2022,
+TCD,Chad,2023,
+TGO,Togo,1990,1.4921043
+TGO,Togo,1991,1.5139030
+TGO,Togo,1992,1.5360202
+TGO,Togo,1993,1.5584605
+TGO,Togo,1994,1.5812286
+TGO,Togo,1995,1.6043295
+TGO,Togo,1996,1.6237469
+TGO,Togo,1997,1.6433994
+TGO,Togo,1998,1.6632897
+TGO,Togo,1999,1.6834207
+TGO,Togo,2000,1.7037953
+TGO,Togo,2001,1.7139009
+TGO,Togo,2002,1.7227330
+TGO,Togo,2003,1.7316107
+TGO,Togo,2004,1.7405341
+TGO,Togo,2005,1.7495034
+TGO,Togo,2006,1.7528635
+TGO,Togo,2007,1.7562300
+TGO,Togo,2008,1.7596030
+TGO,Togo,2009,1.7629826
+TGO,Togo,2010,1.7663685
+TGO,Togo,2011,1.7998527
+TGO,Togo,2012,1.8462033
+TGO,Togo,2013,1.8937474
+TGO,Togo,2014,1.9425161
+TGO,Togo,2015,1.9925406
+TGO,Togo,2016,2.0438533
+TGO,Togo,2017,2.0964875
+TGO,Togo,2018,2.1021702
+TGO,Togo,2019,2.1078939
+TGO,Togo,2020,2.1136587
+TGO,Togo,2021,2.1194649
+TGO,Togo,2022,2.1253130
+TGO,Togo,2023,2.1312037
+THA,Thailand,1990,2.0454264
+THA,Thailand,1991,2.0642364
+THA,Thailand,1992,2.0832195
+THA,Thailand,1993,2.1023772
+THA,Thailand,1994,2.1217110
+THA,Thailand,1995,2.1412225
+THA,Thailand,1996,2.1609135
+THA,Thailand,1997,2.1807857
+THA,Thailand,1998,2.2008405
+THA,Thailand,1999,2.2210798
+THA,Thailand,2000,2.2415051
+THA,Thailand,2001,2.2708402
+THA,Thailand,2002,2.3005590
+THA,Thailand,2003,2.3306665
+THA,Thailand,2004,2.3611684
+THA,Thailand,2005,2.3920693
+THA,Thailand,2006,2.4233747
+THA,Thailand,2007,2.4550896
+THA,Thailand,2008,2.4872198
+THA,Thailand,2009,2.5197704
+THA,Thailand,2010,2.5527468
+THA,Thailand,2011,2.5733745
+THA,Thailand,2012,2.5917711
+THA,Thailand,2013,2.6102996
+THA,Thailand,2014,2.6358359
+THA,Thailand,2015,2.6616220
+THA,Thailand,2016,2.6876605
+THA,Thailand,2017,2.6924512
+THA,Thailand,2018,2.6972504
+THA,Thailand,2019,2.7614067
+THA,Thailand,2020,2.7837906
+THA,Thailand,2021,2.8063557
+THA,Thailand,2022,2.8291039
+THA,Thailand,2023,2.8616605
+TJK,Tajikistan,1990,2.8478417
+TJK,Tajikistan,1991,2.8865390
+TJK,Tajikistan,1992,2.9257622
+TJK,Tajikistan,1993,2.9655185
+TJK,Tajikistan,1994,3.0058150
+TJK,Tajikistan,1995,3.0466588
+TJK,Tajikistan,1996,3.0696998
+TJK,Tajikistan,1997,3.0929153
+TJK,Tajikistan,1998,3.1163061
+TJK,Tajikistan,1999,3.1398740
+TJK,Tajikistan,2000,3.1636200
+TJK,Tajikistan,2001,3.1647005
+TJK,Tajikistan,2002,3.1657813
+TJK,Tajikistan,2003,3.1668625
+TJK,Tajikistan,2004,3.1679440
+TJK,Tajikistan,2005,3.1690261
+TJK,Tajikistan,2006,3.1588562
+TJK,Tajikistan,2007,3.1487186
+TJK,Tajikistan,2008,3.1386139
+TJK,Tajikistan,2009,3.1285415
+TJK,Tajikistan,2010,3.1185014
+TJK,Tajikistan,2011,3.1260626
+TJK,Tajikistan,2012,3.1336422
+TJK,Tajikistan,2013,3.1412401
+TJK,Tajikistan,2014,3.1488566
+TJK,Tajikistan,2015,3.1564913
+TJK,Tajikistan,2016,3.1641445
+TJK,Tajikistan,2017,3.1718166
+TJK,Tajikistan,2018,3.1615384
+TJK,Tajikistan,2019,3.1513371
+TJK,Tajikistan,2020,3.1412122
+TJK,Tajikistan,2021,3.1311634
+TJK,Tajikistan,2022,3.1211891
+TJK,Tajikistan,2023,3.1112893
+TKM,Turkmenistan,1990,
+TKM,Turkmenistan,1991,
+TKM,Turkmenistan,1992,
+TKM,Turkmenistan,1993,
+TKM,Turkmenistan,1994,
+TKM,Turkmenistan,1995,
+TKM,Turkmenistan,1996,
+TKM,Turkmenistan,1997,
+TKM,Turkmenistan,1998,
+TKM,Turkmenistan,1999,
+TKM,Turkmenistan,2000,
+TKM,Turkmenistan,2001,
+TKM,Turkmenistan,2002,
+TKM,Turkmenistan,2003,
+TKM,Turkmenistan,2004,
+TKM,Turkmenistan,2005,
+TKM,Turkmenistan,2006,
+TKM,Turkmenistan,2007,
+TKM,Turkmenistan,2008,
+TKM,Turkmenistan,2009,
+TKM,Turkmenistan,2010,
+TKM,Turkmenistan,2011,
+TKM,Turkmenistan,2012,
+TKM,Turkmenistan,2013,
+TKM,Turkmenistan,2014,
+TKM,Turkmenistan,2015,
+TKM,Turkmenistan,2016,
+TKM,Turkmenistan,2017,
+TKM,Turkmenistan,2018,
+TKM,Turkmenistan,2019,
+TKM,Turkmenistan,2020,
+TKM,Turkmenistan,2021,
+TKM,Turkmenistan,2022,
+TKM,Turkmenistan,2023,
+TTO,Trinidad and Tobago,1990,2.5438561
+TTO,Trinidad and Tobago,1991,2.5701883
+TTO,Trinidad and Tobago,1992,2.5914373
+TTO,Trinidad and Tobago,1993,2.6128621
+TTO,Trinidad and Tobago,1994,2.6344640
+TTO,Trinidad and Tobago,1995,2.6562445
+TTO,Trinidad and Tobago,1996,2.6788483
+TTO,Trinidad and Tobago,1997,2.7016444
+TTO,Trinidad and Tobago,1998,2.7246344
+TTO,Trinidad and Tobago,1999,2.7478199
+TTO,Trinidad and Tobago,2000,2.7712030
+TTO,Trinidad and Tobago,2001,2.7945702
+TTO,Trinidad and Tobago,2002,2.8181343
+TTO,Trinidad and Tobago,2003,2.8418972
+TTO,Trinidad and Tobago,2004,2.8658605
+TTO,Trinidad and Tobago,2005,2.8900256
+TTO,Trinidad and Tobago,2006,2.9131432
+TTO,Trinidad and Tobago,2007,2.9364457
+TTO,Trinidad and Tobago,2008,2.9599345
+TTO,Trinidad and Tobago,2009,2.9836111
+TTO,Trinidad and Tobago,2010,3.0074773
+TTO,Trinidad and Tobago,2011,3.0160286
+TTO,Trinidad and Tobago,2012,3.0246046
+TTO,Trinidad and Tobago,2013,3.0332046
+TTO,Trinidad and Tobago,2014,3.0418291
+TTO,Trinidad and Tobago,2015,3.0504782
+TTO,Trinidad and Tobago,2016,3.0591519
+TTO,Trinidad and Tobago,2017,3.0678501
+TTO,Trinidad and Tobago,2018,3.0765731
+TTO,Trinidad and Tobago,2019,3.0853209
+TTO,Trinidad and Tobago,2020,3.0940938
+TTO,Trinidad and Tobago,2021,3.0970228
+TTO,Trinidad and Tobago,2022,3.0999544
+TTO,Trinidad and Tobago,2023,3.1267395
+TUN,Tunisia,1990,1.5837233
+TUN,Tunisia,1991,1.6137872
+TUN,Tunisia,1992,1.6444218
+TUN,Tunisia,1993,1.6756378
+TUN,Tunisia,1994,1.7074466
+TUN,Tunisia,1995,1.7322471
+TUN,Tunisia,1996,1.7593606
+TUN,Tunisia,1997,1.7868983
+TUN,Tunisia,1998,1.8148671
+TUN,Tunisia,1999,1.8432736
+TUN,Tunisia,2000,1.8721248
+TUN,Tunisia,2001,1.9044214
+TUN,Tunisia,2002,1.9372753
+TUN,Tunisia,2003,1.9706957
+TUN,Tunisia,2004,2.0046930
+TUN,Tunisia,2005,2.0392766
+TUN,Tunisia,2006,2.0738084
+TUN,Tunisia,2007,2.1089253
+TUN,Tunisia,2008,2.1446366
+TUN,Tunisia,2009,2.1809528
+TUN,Tunisia,2010,2.2178838
+TUN,Tunisia,2011,2.2733033
+TUN,Tunisia,2012,2.3301072
+TUN,Tunisia,2013,2.3883309
+TUN,Tunisia,2014,2.4480093
+TUN,Tunisia,2015,2.5091789
+TUN,Tunisia,2016,2.5679841
+TUN,Tunisia,2017,2.6110117
+TUN,Tunisia,2018,2.6547599
+TUN,Tunisia,2019,2.6992414
+TUN,Tunisia,2020,2.7444680
+TUN,Tunisia,2021,2.7677217
+TUN,Tunisia,2022,2.7911725
+TUN,Tunisia,2023,2.8397729
+TUR,Türkiye,1990,1.8024300
+TUR,Türkiye,1991,1.8126669
+TUR,Türkiye,1992,1.8229619
+TUR,Türkiye,1993,1.8333154
+TUR,Türkiye,1994,1.8437277
+TUR,Türkiye,1995,1.8541991
+TUR,Türkiye,1996,1.8818239
+TUR,Türkiye,1997,1.9098603
+TUR,Türkiye,1998,1.9383144
+TUR,Türkiye,1999,1.9671924
+TUR,Türkiye,2000,1.9965006
+TUR,Türkiye,2001,2.0174510
+TUR,Türkiye,2002,2.0386214
+TUR,Türkiye,2003,2.0600140
+TUR,Türkiye,2004,2.0816312
+TUR,Türkiye,2005,2.1034749
+TUR,Türkiye,2006,2.1251998
+TUR,Türkiye,2007,2.1471488
+TUR,Türkiye,2008,2.1693246
+TUR,Türkiye,2009,2.1917295
+TUR,Türkiye,2010,2.2143657
+TUR,Türkiye,2011,2.2458408
+TUR,Türkiye,2012,2.2777629
+TUR,Türkiye,2013,2.3101392
+TUR,Türkiye,2014,2.3429754
+TUR,Türkiye,2015,2.3762784
+TUR,Türkiye,2016,2.4100547
+TUR,Türkiye,2017,2.4443114
+TUR,Türkiye,2018,2.4790547
+TUR,Türkiye,2019,2.5142920
+TUR,Türkiye,2020,2.5500300
+TUR,Türkiye,2021,2.5758564
+TUR,Türkiye,2022,2.5990076
+TUR,Türkiye,2023,2.6227481
+TWN,Taiwan,1990,2.3535361
+TWN,Taiwan,1991,2.3967078
+TWN,Taiwan,1992,2.4406714
+TWN,Taiwan,1993,2.4854414
+TWN,Taiwan,1994,2.5310328
+TWN,Taiwan,1995,2.5717363
+TWN,Taiwan,1996,2.6029670
+TWN,Taiwan,1997,2.6345768
+TWN,Taiwan,1998,2.6665704
+TWN,Taiwan,1999,2.6989527
+TWN,Taiwan,2000,2.7317281
+TWN,Taiwan,2001,2.7732451
+TWN,Taiwan,2002,2.8153930
+TWN,Taiwan,2003,2.8581815
+TWN,Taiwan,2004,2.9016204
+TWN,Taiwan,2005,2.9457192
+TWN,Taiwan,2006,2.9718392
+TWN,Taiwan,2007,2.9981904
+TWN,Taiwan,2008,3.0247753
+TWN,Taiwan,2009,3.0515962
+TWN,Taiwan,2010,3.0786548
+TWN,Taiwan,2011,3.1069968
+TWN,Taiwan,2012,3.1359611
+TWN,Taiwan,2013,3.1655650
+TWN,Taiwan,2014,3.1958261
+TWN,Taiwan,2015,3.2267625
+TWN,Taiwan,2016,3.2583935
+TWN,Taiwan,2017,3.2907381
+TWN,Taiwan,2018,3.3238168
+TWN,Taiwan,2019,3.3576505
+TWN,Taiwan,2020,3.3922603
+TWN,Taiwan,2021,3.4276698
+TWN,Taiwan,2022,3.4639008
+TWN,Taiwan,2023,3.5009778
+TZA,U.R. of Tanzania: Mainland,1990,1.3117640
+TZA,U.R. of Tanzania: Mainland,1991,1.3293643
+TZA,U.R. of Tanzania: Mainland,1992,1.3472006
+TZA,U.R. of Tanzania: Mainland,1993,1.3652765
+TZA,U.R. of Tanzania: Mainland,1994,1.3835946
+TZA,U.R. of Tanzania: Mainland,1995,1.4021587
+TZA,U.R. of Tanzania: Mainland,1996,1.4209719
+TZA,U.R. of Tanzania: Mainland,1997,1.4400374
+TZA,U.R. of Tanzania: Mainland,1998,1.4593587
+TZA,U.R. of Tanzania: Mainland,1999,1.4789393
+TZA,U.R. of Tanzania: Mainland,2000,1.4987826
+TZA,U.R. of Tanzania: Mainland,2001,1.5082475
+TZA,U.R. of Tanzania: Mainland,2002,1.5177721
+TZA,U.R. of Tanzania: Mainland,2003,1.5273570
+TZA,U.R. of Tanzania: Mainland,2004,1.5370023
+TZA,U.R. of Tanzania: Mainland,2005,1.5467085
+TZA,U.R. of Tanzania: Mainland,2006,1.5564760
+TZA,U.R. of Tanzania: Mainland,2007,1.5663052
+TZA,U.R. of Tanzania: Mainland,2008,1.5761966
+TZA,U.R. of Tanzania: Mainland,2009,1.5861503
+TZA,U.R. of Tanzania: Mainland,2010,1.5961668
+TZA,U.R. of Tanzania: Mainland,2011,1.6092347
+TZA,U.R. of Tanzania: Mainland,2012,1.6224093
+TZA,U.R. of Tanzania: Mainland,2013,1.6356920
+TZA,U.R. of Tanzania: Mainland,2014,1.6490834
+TZA,U.R. of Tanzania: Mainland,2015,1.6625843
+TZA,U.R. of Tanzania: Mainland,2016,1.6761959
+TZA,U.R. of Tanzania: Mainland,2017,1.6899189
+TZA,U.R. of Tanzania: Mainland,2018,1.7037542
+TZA,U.R. of Tanzania: Mainland,2019,1.7155941
+TZA,U.R. of Tanzania: Mainland,2020,1.7261701
+TZA,U.R. of Tanzania: Mainland,2021,1.7408284
+TZA,U.R. of Tanzania: Mainland,2022,1.7556113
+TZA,U.R. of Tanzania: Mainland,2023,1.7666618
+UGA,Uganda,1990,1.4489888
+UGA,Uganda,1991,1.4730567
+UGA,Uganda,1992,1.4975243
+UGA,Uganda,1993,1.5223982
+UGA,Uganda,1994,1.5476854
+UGA,Uganda,1995,1.5733926
+UGA,Uganda,1996,1.5937992
+UGA,Uganda,1997,1.6144706
+UGA,Uganda,1998,1.6354101
+UGA,Uganda,1999,1.6566211
+UGA,Uganda,2000,1.6781073
+UGA,Uganda,2001,1.7038201
+UGA,Uganda,2002,1.7247885
+UGA,Uganda,2003,1.7446709
+UGA,Uganda,2004,1.7647823
+UGA,Uganda,2005,1.7851257
+UGA,Uganda,2006,1.8210365
+UGA,Uganda,2007,1.8576696
+UGA,Uganda,2008,1.8950397
+UGA,Uganda,2009,1.9331615
+UGA,Uganda,2010,1.9720502
+UGA,Uganda,2011,2.0189834
+UGA,Uganda,2012,2.0670333
+UGA,Uganda,2013,2.1162267
+UGA,Uganda,2014,2.1665909
+UGA,Uganda,2015,2.2181540
+UGA,Uganda,2016,2.2709439
+UGA,Uganda,2017,2.3249903
+UGA,Uganda,2018,2.3803229
+UGA,Uganda,2019,2.4369724
+UGA,Uganda,2020,2.4949701
+UGA,Uganda,2021,2.5709562
+UGA,Uganda,2022,2.6294110
+UGA,Uganda,2023,2.6916752
+UKR,Ukraine,1990,2.7654982
+UKR,Ukraine,1991,2.7998762
+UKR,Ukraine,1992,2.8346817
+UKR,Ukraine,1993,2.8699200
+UKR,Ukraine,1994,2.9055960
+UKR,Ukraine,1995,2.9417157
+UKR,Ukraine,1996,2.9671657
+UKR,Ukraine,1997,2.9928360
+UKR,Ukraine,1998,3.0187283
+UKR,Ukraine,1999,3.0448446
+UKR,Ukraine,2000,3.0711868
+UKR,Ukraine,2001,3.0913339
+UKR,Ukraine,2002,3.1116128
+UKR,Ukraine,2003,3.1320250
+UKR,Ukraine,2004,3.1525710
+UKR,Ukraine,2005,3.1732516
+UKR,Ukraine,2006,3.1813068
+UKR,Ukraine,2007,3.1893828
+UKR,Ukraine,2008,3.1974788
+UKR,Ukraine,2009,3.2055957
+UKR,Ukraine,2010,3.2137330
+UKR,Ukraine,2011,3.2219725
+UKR,Ukraine,2012,3.2302608
+UKR,Ukraine,2013,3.2385979
+UKR,Ukraine,2014,3.2469842
+UKR,Ukraine,2015,3.2554202
+UKR,Ukraine,2016,3.2639065
+UKR,Ukraine,2017,3.2724431
+UKR,Ukraine,2018,3.2810302
+UKR,Ukraine,2019,3.2896686
+UKR,Ukraine,2020,3.2983584
+UKR,Ukraine,2021,3.3071003
+UKR,Ukraine,2022,3.3158946
+UKR,Ukraine,2023,3.3247416
+URY,Uruguay,1990,2.3453553
+URY,Uruguay,1991,2.3541889
+URY,Uruguay,1992,2.3630557
+URY,Uruguay,1993,2.3719559
+URY,Uruguay,1994,2.3808894
+URY,Uruguay,1995,2.3898568
+URY,Uruguay,1996,2.4201071
+URY,Uruguay,1997,2.4507401
+URY,Uruguay,1998,2.4817610
+URY,Uruguay,1999,2.5131745
+URY,Uruguay,2000,2.5449855
+URY,Uruguay,2001,2.5419676
+URY,Uruguay,2002,2.5389533
+URY,Uruguay,2003,2.5359426
+URY,Uruguay,2004,2.5329354
+URY,Uruguay,2005,2.5299318
+URY,Uruguay,2006,2.5415289
+URY,Uruguay,2007,2.5531793
+URY,Uruguay,2008,2.5632803
+URY,Uruguay,2009,2.5711854
+URY,Uruguay,2010,2.5791147
+URY,Uruguay,2011,2.6003246
+URY,Uruguay,2012,2.6217091
+URY,Uruguay,2013,2.6432693
+URY,Uruguay,2014,2.6650069
+URY,Uruguay,2015,2.6869233
+URY,Uruguay,2016,2.7090199
+URY,Uruguay,2017,2.7312982
+URY,Uruguay,2018,2.7537596
+URY,Uruguay,2019,2.7764058
+URY,Uruguay,2020,2.7992382
+URY,Uruguay,2021,2.8979824
+URY,Uruguay,2022,3.0002100
+URY,Uruguay,2023,3.0122070
+USA,United States,1990,3.4350965
+USA,United States,1991,3.4523025
+USA,United States,1992,3.4695950
+USA,United States,1993,3.4869735
+USA,United States,1994,3.5044396
+USA,United States,1995,3.5219932
+USA,United States,1996,3.5332389
+USA,United States,1997,3.5445206
+USA,United States,1998,3.5558386
+USA,United States,1999,3.5671926
+USA,United States,2000,3.5785825
+USA,United States,2001,3.5883372
+USA,United States,2002,3.5981185
+USA,United States,2003,3.6079261
+USA,United States,2004,3.6177609
+USA,United States,2005,3.6276224
+USA,United States,2006,3.6423290
+USA,United States,2007,3.6570947
+USA,United States,2008,3.6719208
+USA,United States,2009,3.6868067
+USA,United States,2010,3.7017534
+USA,United States,2011,3.7070110
+USA,United States,2012,3.7122760
+USA,United States,2013,3.7175486
+USA,United States,2014,3.7228286
+USA,United States,2015,3.7281163
+USA,United States,2016,3.7334113
+USA,United States,2017,3.7387140
+USA,United States,2018,3.7440238
+USA,United States,2019,3.7493415
+USA,United States,2020,3.7546668
+USA,United States,2021,3.7281728
+USA,United States,2022,3.8136435
+USA,United States,2023,3.8298256
+UZB,Uzbekistan,1990,
+UZB,Uzbekistan,1991,
+UZB,Uzbekistan,1992,
+UZB,Uzbekistan,1993,
+UZB,Uzbekistan,1994,
+UZB,Uzbekistan,1995,
+UZB,Uzbekistan,1996,
+UZB,Uzbekistan,1997,
+UZB,Uzbekistan,1998,
+UZB,Uzbekistan,1999,
+UZB,Uzbekistan,2000,
+UZB,Uzbekistan,2001,
+UZB,Uzbekistan,2002,
+UZB,Uzbekistan,2003,
+UZB,Uzbekistan,2004,
+UZB,Uzbekistan,2005,
+UZB,Uzbekistan,2006,
+UZB,Uzbekistan,2007,
+UZB,Uzbekistan,2008,
+UZB,Uzbekistan,2009,
+UZB,Uzbekistan,2010,
+UZB,Uzbekistan,2011,
+UZB,Uzbekistan,2012,
+UZB,Uzbekistan,2013,
+UZB,Uzbekistan,2014,
+UZB,Uzbekistan,2015,
+UZB,Uzbekistan,2016,
+UZB,Uzbekistan,2017,
+UZB,Uzbekistan,2018,
+UZB,Uzbekistan,2019,
+UZB,Uzbekistan,2020,
+UZB,Uzbekistan,2021,
+UZB,Uzbekistan,2022,
+UZB,Uzbekistan,2023,
+VCT,St. Vincent and the Grenadines,1990,
+VCT,St. Vincent and the Grenadines,1991,
+VCT,St. Vincent and the Grenadines,1992,
+VCT,St. Vincent and the Grenadines,1993,
+VCT,St. Vincent and the Grenadines,1994,
+VCT,St. Vincent and the Grenadines,1995,
+VCT,St. Vincent and the Grenadines,1996,
+VCT,St. Vincent and the Grenadines,1997,
+VCT,St. Vincent and the Grenadines,1998,
+VCT,St. Vincent and the Grenadines,1999,
+VCT,St. Vincent and the Grenadines,2000,
+VCT,St. Vincent and the Grenadines,2001,
+VCT,St. Vincent and the Grenadines,2002,
+VCT,St. Vincent and the Grenadines,2003,
+VCT,St. Vincent and the Grenadines,2004,
+VCT,St. Vincent and the Grenadines,2005,
+VCT,St. Vincent and the Grenadines,2006,
+VCT,St. Vincent and the Grenadines,2007,
+VCT,St. Vincent and the Grenadines,2008,
+VCT,St. Vincent and the Grenadines,2009,
+VCT,St. Vincent and the Grenadines,2010,
+VCT,St. Vincent and the Grenadines,2011,
+VCT,St. Vincent and the Grenadines,2012,
+VCT,St. Vincent and the Grenadines,2013,
+VCT,St. Vincent and the Grenadines,2014,
+VCT,St. Vincent and the Grenadines,2015,
+VCT,St. Vincent and the Grenadines,2016,
+VCT,St. Vincent and the Grenadines,2017,
+VCT,St. Vincent and the Grenadines,2018,
+VCT,St. Vincent and the Grenadines,2019,
+VCT,St. Vincent and the Grenadines,2020,
+VCT,St. Vincent and the Grenadines,2021,
+VCT,St. Vincent and the Grenadines,2022,
+VCT,St. Vincent and the Grenadines,2023,
+VEN,Venezuela (Bolivarian Republic of),1990,1.8143348
+VEN,Venezuela (Bolivarian Republic of),1991,1.8480436
+VEN,Venezuela (Bolivarian Republic of),1992,1.8823785
+VEN,Venezuela (Bolivarian Republic of),1993,1.9173515
+VEN,Venezuela (Bolivarian Republic of),1994,1.9529741
+VEN,Venezuela (Bolivarian Republic of),1995,1.9892586
+VEN,Venezuela (Bolivarian Republic of),1996,2.0206509
+VEN,Venezuela (Bolivarian Republic of),1997,2.0525386
+VEN,Venezuela (Bolivarian Republic of),1998,2.0849292
+VEN,Venezuela (Bolivarian Republic of),1999,2.1178315
+VEN,Venezuela (Bolivarian Republic of),2000,2.1512525
+VEN,Venezuela (Bolivarian Republic of),2001,2.1893363
+VEN,Venezuela (Bolivarian Republic of),2002,2.2280946
+VEN,Venezuela (Bolivarian Republic of),2003,2.2675385
+VEN,Venezuela (Bolivarian Republic of),2004,2.3076811
+VEN,Venezuela (Bolivarian Republic of),2005,2.3485343
+VEN,Venezuela (Bolivarian Republic of),2006,2.3971882
+VEN,Venezuela (Bolivarian Republic of),2007,2.4468503
+VEN,Venezuela (Bolivarian Republic of),2008,2.4975410
+VEN,Venezuela (Bolivarian Republic of),2009,2.5492818
+VEN,Venezuela (Bolivarian Republic of),2010,2.5882592
+VEN,Venezuela (Bolivarian Republic of),2011,2.6205151
+VEN,Venezuela (Bolivarian Republic of),2012,2.6531730
+VEN,Venezuela (Bolivarian Republic of),2013,2.6862376
+VEN,Venezuela (Bolivarian Republic of),2014,2.7197144
+VEN,Venezuela (Bolivarian Republic of),2015,2.7536085
+VEN,Venezuela (Bolivarian Republic of),2016,2.7879250
+VEN,Venezuela (Bolivarian Republic of),2017,2.8226693
+VEN,Venezuela (Bolivarian Republic of),2018,2.8578463
+VEN,Venezuela (Bolivarian Republic of),2019,2.8934617
+VEN,Venezuela (Bolivarian Republic of),2020,2.9295211
+VEN,Venezuela (Bolivarian Republic of),2021,2.9835477
+VEN,Venezuela (Bolivarian Republic of),2022,3.0400660
+VEN,Venezuela (Bolivarian Republic of),2023,3.0992200
+VGB,British Virgin Islands,1990,
+VGB,British Virgin Islands,1991,
+VGB,British Virgin Islands,1992,
+VGB,British Virgin Islands,1993,
+VGB,British Virgin Islands,1994,
+VGB,British Virgin Islands,1995,
+VGB,British Virgin Islands,1996,
+VGB,British Virgin Islands,1997,
+VGB,British Virgin Islands,1998,
+VGB,British Virgin Islands,1999,
+VGB,British Virgin Islands,2000,
+VGB,British Virgin Islands,2001,
+VGB,British Virgin Islands,2002,
+VGB,British Virgin Islands,2003,
+VGB,British Virgin Islands,2004,
+VGB,British Virgin Islands,2005,
+VGB,British Virgin Islands,2006,
+VGB,British Virgin Islands,2007,
+VGB,British Virgin Islands,2008,
+VGB,British Virgin Islands,2009,
+VGB,British Virgin Islands,2010,
+VGB,British Virgin Islands,2011,
+VGB,British Virgin Islands,2012,
+VGB,British Virgin Islands,2013,
+VGB,British Virgin Islands,2014,
+VGB,British Virgin Islands,2015,
+VGB,British Virgin Islands,2016,
+VGB,British Virgin Islands,2017,
+VGB,British Virgin Islands,2018,
+VGB,British Virgin Islands,2019,
+VGB,British Virgin Islands,2020,
+VGB,British Virgin Islands,2021,
+VGB,British Virgin Islands,2022,
+VGB,British Virgin Islands,2023,
+VNM,Viet Nam,1990,1.6960757
+VNM,Viet Nam,1991,1.7219350
+VNM,Viet Nam,1992,1.7448840
+VNM,Viet Nam,1993,1.7681390
+VNM,Viet Nam,1994,1.7917038
+VNM,Viet Nam,1995,1.8155828
+VNM,Viet Nam,1996,1.8458487
+VNM,Viet Nam,1997,1.8766192
+VNM,Viet Nam,1998,1.9079027
+VNM,Viet Nam,1999,1.9397076
+VNM,Viet Nam,2000,1.9720428
+VNM,Viet Nam,2001,2.0130806
+VNM,Viet Nam,2002,2.0549724
+VNM,Viet Nam,2003,2.0977359
+VNM,Viet Nam,2004,2.1413894
+VNM,Viet Nam,2005,2.1859515
+VNM,Viet Nam,2006,2.2310185
+VNM,Viet Nam,2007,2.2770145
+VNM,Viet Nam,2008,2.3239589
+VNM,Viet Nam,2009,2.3718712
+VNM,Viet Nam,2010,2.4207711
+VNM,Viet Nam,2011,2.4423420
+VNM,Viet Nam,2012,2.4641051
+VNM,Viet Nam,2013,2.4860620
+VNM,Viet Nam,2014,2.5082147
+VNM,Viet Nam,2015,2.5305648
+VNM,Viet Nam,2016,2.5531139
+VNM,Viet Nam,2017,2.5706637
+VNM,Viet Nam,2018,2.5860636
+VNM,Viet Nam,2019,2.6015556
+VNM,Viet Nam,2020,2.6328189
+VNM,Viet Nam,2021,2.6644578
+VNM,Viet Nam,2022,2.6964767
+VNM,Viet Nam,2023,2.7444472
+YEM,Yemen,1990,1.0398427
+YEM,Yemen,1991,1.0499372
+YEM,Yemen,1992,1.0601298
+YEM,Yemen,1993,1.0704213
+YEM,Yemen,1994,1.0808127
+YEM,Yemen,1995,1.0913050
+YEM,Yemen,1996,1.1073283
+YEM,Yemen,1997,1.1235868
+YEM,Yemen,1998,1.1400840
+YEM,Yemen,1999,1.1568235
+YEM,Yemen,2000,1.1738088
+YEM,Yemen,2001,1.1948171
+YEM,Yemen,2002,1.2162014
+YEM,Yemen,2003,1.2379684
+YEM,Yemen,2004,1.2601252
+YEM,Yemen,2005,1.2826782
+YEM,Yemen,2006,1.3083453
+YEM,Yemen,2007,1.3345259
+YEM,Yemen,2008,1.3612305
+YEM,Yemen,2009,1.3884695
+YEM,Yemen,2010,1.4162533
+YEM,Yemen,2011,1.4508218
+YEM,Yemen,2012,1.4887197
+YEM,Yemen,2013,1.5303395
+YEM,Yemen,2014,1.5761313
+YEM,Yemen,2015,1.6266134
+YEM,Yemen,2016,1.6823835
+YEM,Yemen,2017,1.7354554
+YEM,Yemen,2018,1.7866147
+YEM,Yemen,2019,1.8429887
+YEM,Yemen,2020,1.9052384
+YEM,Yemen,2021,1.9741297
+YEM,Yemen,2022,2.0505528
+YEM,Yemen,2023,2.1355476
+ZAF,South Africa,1990,1.9078441
+ZAF,South Africa,1991,1.9249558
+ZAF,South Africa,1992,1.9422212
+ZAF,South Africa,1993,1.9596413
+ZAF,South Africa,1994,1.9772178
+ZAF,South Africa,1995,1.9949518
+ZAF,South Africa,1996,2.0128448
+ZAF,South Africa,1997,2.0308986
+ZAF,South Africa,1998,2.0491140
+ZAF,South Africa,1999,2.0674930
+ZAF,South Africa,2000,2.0860367
+ZAF,South Africa,2001,2.1245134
+ZAF,South Africa,2002,2.1636999
+ZAF,South Africa,2003,2.2036092
+ZAF,South Africa,2004,2.2442544
+ZAF,South Africa,2005,2.2856493
+ZAF,South Africa,2006,2.3278081
+ZAF,South Africa,2007,2.3707442
+ZAF,South Africa,2008,2.4144723
+ZAF,South Africa,2009,2.4590070
+ZAF,South Africa,2010,2.5043633
+ZAF,South Africa,2011,2.5084379
+ZAF,South Africa,2012,2.5578547
+ZAF,South Africa,2013,2.5739980
+ZAF,South Africa,2014,2.5895402
+ZAF,South Africa,2015,2.6009026
+ZAF,South Africa,2016,2.5945053
+ZAF,South Africa,2017,2.5881236
+ZAF,South Africa,2018,2.6767151
+ZAF,South Africa,2019,2.7683389
+ZAF,South Africa,2020,2.6475275
+ZAF,South Africa,2021,2.8049395
+ZAF,South Africa,2022,2.8531435
+ZAF,South Africa,2023,2.9035025
+ZMB,Zambia,1990,1.8308864
+ZMB,Zambia,1991,1.8817948
+ZMB,Zambia,1992,1.9341189
+ZMB,Zambia,1993,1.9878980
+ZMB,Zambia,1994,2.0431724
+ZMB,Zambia,1995,2.0999835
+ZMB,Zambia,1996,2.0932369
+ZMB,Zambia,1997,2.0865121
+ZMB,Zambia,1998,2.0798087
+ZMB,Zambia,1999,2.0731270
+ZMB,Zambia,2000,2.0664666
+ZMB,Zambia,2001,2.0850298
+ZMB,Zambia,2002,2.1037595
+ZMB,Zambia,2003,2.1226578
+ZMB,Zambia,2004,2.1417255
+ZMB,Zambia,2005,2.1609647
+ZMB,Zambia,2006,2.1730614
+ZMB,Zambia,2007,2.1852257
+ZMB,Zambia,2008,2.1974580
+ZMB,Zambia,2009,2.2097590
+ZMB,Zambia,2010,2.2221286
+ZMB,Zambia,2011,2.2754412
+ZMB,Zambia,2012,2.3300323
+ZMB,Zambia,2013,2.3859336
+ZMB,Zambia,2014,2.4431760
+ZMB,Zambia,2015,2.5017915
+ZMB,Zambia,2016,2.5612147
+ZMB,Zambia,2017,2.6024249
+ZMB,Zambia,2018,2.6442981
+ZMB,Zambia,2019,2.6868451
+ZMB,Zambia,2020,2.7300766
+ZMB,Zambia,2021,2.7443850
+ZMB,Zambia,2022,2.7588925
+ZMB,Zambia,2023,2.7736022
+ZWE,Zimbabwe,1990,1.8028145
+ZWE,Zimbabwe,1991,1.8401767
+ZWE,Zimbabwe,1992,1.8783132
+ZWE,Zimbabwe,1993,1.9172399
+ZWE,Zimbabwe,1994,1.9569736
+ZWE,Zimbabwe,1995,1.9975306
+ZWE,Zimbabwe,1996,2.0115838
+ZWE,Zimbabwe,1997,2.0257359
+ZWE,Zimbabwe,1998,2.0399876
+ZWE,Zimbabwe,1999,2.0543394
+ZWE,Zimbabwe,2000,2.0687923
+ZWE,Zimbabwe,2001,2.1051791
+ZWE,Zimbabwe,2002,2.1422062
+ZWE,Zimbabwe,2003,2.1798842
+ZWE,Zimbabwe,2004,2.2182250
+ZWE,Zimbabwe,2005,2.2572403
+ZWE,Zimbabwe,2006,2.2798555
+ZWE,Zimbabwe,2007,2.3026972
+ZWE,Zimbabwe,2008,2.3257680
+ZWE,Zimbabwe,2009,2.3490696
+ZWE,Zimbabwe,2010,2.3726048
+ZWE,Zimbabwe,2011,2.4158227
+ZWE,Zimbabwe,2012,2.4598279
+ZWE,Zimbabwe,2013,2.5046349
+ZWE,Zimbabwe,2014,2.5502577
+ZWE,Zimbabwe,2015,2.5846531
+ZWE,Zimbabwe,2016,2.6162574
+ZWE,Zimbabwe,2017,2.6482480
+ZWE,Zimbabwe,2018,2.6806297
+ZWE,Zimbabwe,2019,2.7134075
+ZWE,Zimbabwe,2020,2.7465861
+ZWE,Zimbabwe,2021,2.7706606
+ZWE,Zimbabwe,2022,2.7952924
+ZWE,Zimbabwe,2023,2.8204980

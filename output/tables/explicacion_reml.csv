@@ -1,6 +1,0 @@
-hipotesis,variable,signo_esperado,gamma,ee,ic_inf,ic_sup,p,p_holm,n,tau2,tau2_nulo,caso,robustez_signo,signo_ok,apoyada
-H1,fosil_pct_eia,+,-0.01321,0.03801,-0.08771,0.0613,0.7283,0.7283,152,0.04355,0.0922,Principal,4,FALSE,FALSE
-H2,rentas_recursos_pct,-,-0.08968,0.04336,-0.1747,-0.004684,0.03864,0.1546,152,0.04355,0.0922,Principal,4,TRUE,FALSE
-H3,democracia_liberal,+,0.09846,0.04904,0.002346,0.1946,0.04466,0.1546,152,0.04355,0.0922,Principal,4,TRUE,FALSE
-H4,servicios_pct,?,0.07863,0.05466,-0.02851,0.1858,0.1503,0.3007,152,0.04355,0.0922,Principal,4,FALSE,FALSE
-H5,log_pib_pc_ppa,-,-0.1238,0.04721,-0.2163,-0.03129,0.008723,0.04362,152,0.04355,0.0922,Principal,4,TRUE,TRUE

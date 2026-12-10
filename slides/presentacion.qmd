@@ -1,6 +1,6 @@
 ---
-title: "¿Se desacopla el CO2 del crecimiento económico?"
-subtitle: "Panel de 164 países, 2000 a 2022"
+title: "¿Se desacopla el CO~2~ del crecimiento económico?"
+subtitle: "Panel de países, 2000 a 2022"
 author: "Enrique Avila Torres"
 date: 2026-12-10
 date-format: "D [de] MMMM [de] YYYY"
@@ -17,101 +17,67 @@ execute:
 ```{r}
 #| include: false
 library(tidyverse)
-leer_tabla <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FALSE)
-diag <- leer_tabla("gibbs_diagnosticos.csv"); vred <- leer_tabla("gibbs_varianza_explicada.csv")
-reml <- leer_tabla("explicacion_reml.csv"); biv <- leer_tabla("simpl_bivariadas.csv"); mx <- leer_tabla("extra_mexico.csv")
-mle <- leer_tabla("simpl_mle_vs_bayes.csv")
+t_ <- \(f) read_csv(file.path("..", "output", "tables", f), show_col_types = FALSE)
+niv <- t_("desacople_niveles.csv"); agr <- t_("elasticidad_agrupada.csv"); mv <- t_("mv_vs_gibbs.csv"); rel <- t_("relaciones.csv")
+n_ <- \(v, c) niv$n[niv$variante == v & niv$clase == c]
+tot <- \(v) sum(niv$n[niv$variante == v])
+r_ <- \(x, y, s = "rho") rel[[s]][rel$x == x & rel$y == y]
+mu <- t_("muestra.csv"); cmp <- t_("incluidos_vs_excluidos.csv")
 ```
 
 ## Pregunta
 
-- Los países buscan crecer y reducir emisiones (Acuerdo de París, crecimiento verde, el caso de México)
-- ¿En cuántos países el CO2 **bajó** mientras el PIB crecía? (desacople absoluto)
-- ¿Cuánto sube el CO2 por cada 1% de crecimiento? (elasticidad $\beta$)
-- ¿Se relaciona con ingreso, educación, mezcla de energía y bienestar?
+- Los países buscan crecer y reducir emisiones (Acuerdo de París, el caso de México)
+- ¿En cuántos países el CO~2~ **bajó** mientras el PIB crecía?
+- ¿Cuánto sube el CO~2~ por cada 1% de crecimiento? (elasticidad)
+- ¿Se relaciona con ingreso, educación, mezcla fósil y bienestar?
 
 ## Datos
 
-- 164 países, 2000 a 2022: CO2 (Global Carbon Budget), PIB (Maddison)
-- Educación: capital humano (Penn World Table); salud: esperanza de vida, mortalidad, IDH
-- Bienestar percibido: escalera de Cantril (World Happiness Report)
-- Fuente común: Our World in Data y Banco Mundial
+- Países con CO~2~ y PIB completos, 2000 a 2022 (Global Carbon Budget, Maddison)
+- Quedan `r mu$con_co2_y_pib_completos` de `r mu$paises_en_owid`; los `r mu$paises_en_owid - mu$con_co2_y_pib_completos` excluidos (sin PIB de Maddison) son territorios pequeños: `r sprintf("%.1f", cmp$pct_poblacion[cmp$grupo == "Excluidos"])`% de la población
+- Educación: capital humano (Penn World Table)
+- Salud: esperanza de vida, mortalidad, IDH; bienestar: escalera de Cantril (2015-2022)
+- Mezcla de energía: EIA
+
+## Variables
+
+![](../output/figures/fig1_histogramas.png){fig-align="center" width="85%"}
 
 ## Desacople en niveles
 
-![](../output/figures/simpl_desacople.png){fig-align="center" width="70%"}
+![](../output/figures/fig2_desacople.png){fig-align="center" width="65%"}
 
-- Absoluto: **42 de 164 (26%)**; relativo: 81 (49%); sin desacople: 35 (21%)
-- Termina en 2019: 33 absoluto. Con CO2 de consumo: 24 de 118
+- Absoluto: **`r n_("base", "absoluto")` de `r tot("base")`**; relativo: `r n_("base", "relativo")`
+- Si el periodo termina en 2019: `r n_("hasta_2019", "absoluto")`
+- En los `r tot("consumo")` países con CO~2~ de consumo: `r n_("base_mismos_consumo", "absoluto")` territorial contra `r n_("consumo", "absoluto")` de consumo (compatible con traslado por comercio, no probado)
 
 ## Elasticidad con bootstrap
 
-![](../output/figures/simpl_bootstrap.png){fig-align="center" width="60%"}
+![](../output/figures/fig3_bootstrap.png){fig-align="center" width="60%"}
 
-- Agrupada 0.64 (IC bootstrap 0.54 a 0.77); mediana por país 0.73
-- Sin 2020: 0.57 y 0.62
+- Agrupada `r sprintf("%.2f", agr$estimado[1])` (IC `r sprintf("%.2f a %.2f", agr$ic_inf[1], agr$ic_sup[1])`); mediana `r sprintf("%.2f", agr$estimado[2])`
+- Sin 2020: `r sprintf("%.2f", agr$estimado[3])` y `r sprintf("%.2f", agr$estimado[4])`
 
-## Modelo jerárquico
+## Modelo bayesiano de dos niveles
 
-$\hat\beta_i\sim N(\beta_i,se_i^2)$, $\beta_i\sim N(\mu,\tau^2)$
+$\hat\beta_i\sim N(\beta_i,s_i^2)$, $\beta_i\sim N(\mu,\tau^2)$
 
-![](../output/figures/simpl_contraccion.png){fig-align="center" width="52%"}
+![](../output/figures/fig4_contraccion.png){fig-align="center" width="50%"}
 
-Gibbs: $\mu=$ `r sprintf("%.2f", mle$posterior_media[1])`, $\tau=$ `r sprintf("%.2f", mle$posterior_media[2])`; coincide con máxima verosimilitud
+Gibbs: $\mu=$ `r sprintf("%.2f", mv$media_posterior[1])`, $\tau=$ `r sprintf("%.2f", mv$media_posterior[2])`; coincide con máxima verosimilitud
 
-## Convergencia
+## Relaciones entre variables
 
-![](../output/figures/simpl_trazas.png){fig-align="center" width="85%"}
+![](../output/figures/fig5_relaciones.png){fig-align="center" width="62%"}
 
-Cuatro cadenas con inicios dispersos que se mezclan bien ($\hat R\le$ `r sprintf("%.3f", max(diag$rhat))`)
-
-## Simulación
-
-- Con $\beta_i$ conocidos, el jerárquico reduce el error de MCO entre 52% y 77%, con cobertura cercana al 95%
-- Colas pesadas: casi sin cambio
-- Si el error estándar de MCO está subestimado en 50%, la cobertura baja a 0.86-0.92
-
-## Relaciones entre países
-
-![](../output/figures/simpl_bivariadas.png){fig-align="center"}
-
-- $\beta$ casi no se relaciona con ingreso, educación ni bienestar
-- Más energía fósil va con una $\beta$ algo *menor* ($\rho=$ `r sprintf("%.2f", biv$rho[biv$x == "fosil_pct" & biv$y == "beta_post"])`), pero desaparece con controles
-- Ricos y educados redujeron más su intensidad de carbono ($\rho\approx-0.7$, permutación $p<0.001$)
-
-## Hipótesis fijadas de antemano (H1 a H5)
-
-![](../output/figures/simpl_coeficientes.png){fig-align="center" width="70%"}
-
-- Solo el ingreso (H5) cumple la regla: $\gamma=$ `r sprintf("%.2f", reml$gamma[5])` por desviación estándar, Holm `r sprintf("%.3f", reml$p_holm[5])`; frágil (p>0.05 en 2 de 4 robusteces)
-- Rentas de recursos y democracia: p cruda ≈ 0.04, no sobreviven a Holm; mezcla fósil (H1): nula al controlar por las demás
-- Las covariables reducen $\tau^2$ en `r round(vred$reduccion_pct)`%, pero con IC 95% de `r round(vred$reduccion_ic_inf)`% a `r round(vred$reduccion_ic_sup)`%: muy incierto
-
-## Sensibilidad a la fuente
-
-![](../output/figures/sensibilidad_fuente.png){fig-align="center" width="65%"}
-
-- Elasticidad agrupada entre 0.61 y 0.79 según CO2 y PIB
-- Con CO2 de consumo la mediana de $\beta_i$ pasa a 1.08
-
-## México
-
-- Elasticidad $\beta=$ `r sprintf("%.2f", mx$beta_post[1])` (IC creíble `r sprintf("%.2f", mx$ic_inf[1])` a `r sprintf("%.2f", mx$ic_sup[1])`): igual a la mediana de sus diez pares por ingreso (`r sprintf("%.2f", median(mx$beta_post[-1]))`)
-- 2000-2022: el PIB creció `r round(100 * (exp(mx$dlog_pib[1]) - 1))`% y el CO2 `r round(100 * (exp(mx$dlog_co2[1]) - 1))`% → **desacople relativo**, no absoluto
-- Corto plazo: un año con 2 puntos más de crecimiento va con unos `r sprintf("%.1f", 2 * mx$beta_post[1])` puntos más de CO2
-
-## Implicaciones de política
-
-- El crecimiento no condena a más CO2: 1 de cada 4 países lo redujo mientras crecía
-- Pero en el país típico cada punto de PIB aún trae ~0.7 puntos de CO2: el desacople no llega solo con el crecimiento
-- Los que más separaron CO2 y PIB son los más ricos y educados; no se encontró una variable "palanca" robusta (solo el ingreso, y frágil)
-- Para México: cumplir sus metas mientras crece exige políticas que bajen la tendencia de sus emisiones; esperar a que el ingreso lo resuelva no basta
-- Cautela: asociaciones entre países, no efectos causales
+- Elasticidad con ingreso: $\rho=$ `r sprintf("%.2f", r_("log_pib_pc_ppa", "beta_post"))`; con cambio en intensidad: `r sprintf("%.2f", r_("log_pib_pc_ppa", "dlog_intensidad"))`
+- Intensidad con educación: `r sprintf("%.2f", r_("capital_humano", "dlog_intensidad"))`; con la elasticidad, nada claro
+- 12 pruebas exploratorias, sin ajuste por multiplicidad
 
 ## Conclusiones
 
-- Desacople absoluto en 1 de cada 4 países; relativo en 1 de cada 2
-- 1% más de PIB va con 0.6 a 0.7% más de CO2 en un año típico
-- Al controlar por las demás variables, solo el ingreso se asocia (débilmente) con una elasticidad menor
-- Los países con más ingreso, educación y bienestar redujeron más su intensidad de carbono
-- Limitaciones: depende de fechas y de CO2 territorial o de consumo; 22 años por país; $se_i$ tomado como conocido; cribado previo; asociación, no causalidad
+- El desacople absoluto existe, pero es menos común con CO~2~ de consumo y si el periodo termina en 2019
+- 1% más de PIB va con menos de 1% más de CO~2~, con mucha variación entre países
+- Más ingreso, educación y bienestar van con más desacople de largo plazo
+- Asociaciones entre países, no causalidad
