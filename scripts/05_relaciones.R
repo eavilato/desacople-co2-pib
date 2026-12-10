@@ -30,9 +30,9 @@ write_csv(rel, "output/tables/relaciones.csv")
 print(rel |> select(x_lab, y_lab, n, rho, p_perm, ic_inf, ic_sup), n = 20, width = 200)
 
 # Figura 5: dos variables clave (ingreso y educación) contra las dos medidas de desacople.
-# Etiquetas cortas para que quepan en los paneles; figura al tamaño impreso con letra de 9 pt.
-cortas_x <- c(log_pib_pc_ppa = "Ingreso (log PIB pc PPA)", capital_humano = "Educación (capital humano)")
-cortas_y <- c(beta_post = "Elasticidad", dlog_intensidad = "Cambio en intensidad")
+# Etiquetas cortas para que quepan en los paneles; figura al tamaño impreso con letra de 9 a 10 pt.
+cortas_x <- c(log_pib_pc_ppa = "Ingreso\n(log PIB pc PPA)", capital_humano = "Educación\n(capital humano)")
+cortas_y <- c(beta_post = "Elasticidad", dlog_intensidad = "Cambio en\nintensidad")
 pl <- paises |> select(iso3c, beta_post, dlog_intensidad, log_pib_pc_ppa, capital_humano) |>
   pivot_longer(c(log_pib_pc_ppa, capital_humano), names_to = "x", values_to = "xv") |>
   pivot_longer(c(beta_post, dlog_intensidad), names_to = "y", values_to = "yv") |>
@@ -41,9 +41,9 @@ p <- ggplot(pl, aes(xv, yv)) + geom_point(alpha = .5, size = .9, na.rm = TRUE) +
   geom_smooth(method = "loess", se = FALSE, color = "firebrick", linewidth = .7,
               formula = y ~ x, na.rm = TRUE) +
   facet_grid(y ~ x, scales = "free", switch = "both") +
-  labs(x = NULL, y = NULL) + theme_minimal(base_size = 9) +
-  theme(strip.placement = "outside", strip.text = element_text(face = "bold"),
-        axis.text = element_text(size = 8))
+  labs(x = NULL, y = NULL) + theme_minimal(base_size = 10) +
+  theme(strip.placement = "outside", strip.text = element_text(face = "bold", size = 9),
+        axis.text = element_text(size = 8.5))
 ggsave("output/figures/fig5_relaciones.png", p, width = 3.3, height = 2.6, dpi = 300)   # ancho impreso
 
 # Correlaciones entre las variables de desarrollo (ingreso, educación, salud y bienestar),
