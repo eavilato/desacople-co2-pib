@@ -1,0 +1,204 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;
+$body-color: #1d1d1f;
+$link-color: #0066cc;
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$presentation-font-size-root: 34px;
+$presentation-heading-font: $font-family-sans-serif;
+$presentation-heading-color: #1d1d1f;
+$presentation-heading-font-weight: 650;
+$presentation-heading-letter-spacing: -0.02em;
+$presentation-h2-font-size: 1.45em;
+
+/*-- scss:rules --*/
+.reveal .slides { text-align: left; }
+.reveal .slides section { padding: 0 20px; }
+.reveal h2 { line-height: 1.12; margin-bottom: 0.7em; max-width: 92%; }
+.reveal p, .reveal li { color: #424245; line-height: 1.35; }
+.reveal ul { margin-left: 0.6em; }
+.reveal li { margin: 0.35em 0; }
+
+.reveal .kicker { font-size: 0.5em; letter-spacing: 0.14em; text-transform: uppercase; color: #86868b; margin-bottom: 0.3em; font-weight: 600; }
+.reveal .muted { color: #86868b; }
+.reveal .small { font-size: 0.6em; }
+.reveal .tiny { font-size: 0.45em; color: #86868b; }
+.reveal .acento { color: #0a7d4f; }
+.reveal .rojo { color: #c0392b; }
+
+/* cifras grandes */
+.reveal .cifras { display: flex; gap: 2.2em; align-items: flex-start; margin-top: 0.6em; }
+.reveal .cifra { flex: 1; }
+.reveal .cifra .n { font-size: 3.1em; font-weight: 700; letter-spacing: -0.04em; line-height: 1; color: #1d1d1f; }
+.reveal .cifra .n.acento { color: #0a7d4f; }
+.reveal .cifra .n.gris { color: #86868b; }
+.reveal .cifra .l { font-size: 0.6em; color: #6e6e73; margin-top: 0.45em; line-height: 1.3; }
+.reveal .flecha { font-size: 2.2em; color: #c7c7cc; align-self: center; flex: 0 0 auto; }
+
+/* portada y cierre */
+.reveal .portada h1 { font-size: 2.4em; letter-spacing: -0.035em; line-height: 1.05; font-weight: 700; margin-top: 1.4em; }
+.reveal .portada .sub { font-size: 0.75em; color: #6e6e73; margin-top: 1.2em; }
+
+/* figuras */
+.reveal .fig { text-align: center; }
+.reveal .fig img { max-height: 500px; margin: 0 auto; }
+.reveal .dos { display: flex; gap: 1.6em; align-items: center; }
+.reveal .dos > div { flex: 1; }
+.reveal .dos > div.fig { flex: 1.55; }
+.reveal .dos .fig img { width: 100%; max-height: 560px; object-fit: contain; }
+
+/* barras simples */
+.reveal .barra { display: flex; align-items: center; margin: 0.35em 0; font-size: 0.62em; }
+.reveal .barra .et { width: 9em; color: #424245; }
+.reveal .barra .b { height: 0.95em; border-radius: 3px; margin-right: 0.5em; }
+.reveal .barra .v { color: #1d1d1f; font-weight: 600; }
+
+/* definiciones (diapositiva 4) */
+.reveal .defs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.15em 1.8em; margin-top: 0.5em; }
+.reveal .def { border-left: 5px solid #0a7d4f; padding: 0.1em 0 0.1em 0.7em; }
+.reveal .def .t { font-size: 0.86em; font-weight: 700; color: #1d1d1f; letter-spacing: -0.01em; }
+.reveal .def .d { font-size: 0.64em; color: #424245; line-height: 1.32; margin-top: 0.2em; }
+.reveal .def .d b { color: #1d1d1f; }
+.reveal .def .f { font-size: 0.56em; color: #86868b; margin-top: 0.25em; }
+
+/* método junto a cada pregunta (diapositiva 2) */
+.reveal ol.preguntas li .met { color: #86868b; font-size: 0.82em; }
+
+/* datos y descriptivos (diapositiva 3) */
+.reveal .datos .franja { font-size: 0.56em; color: #424245; margin: -0.3em 0 0.5em; line-height: 1.3; }
+.reveal .datos .franja b { color: #1d1d1f; }
+.reveal table.desc { width: 100%; border-collapse: collapse; font-size: 0.54em; }
+.reveal table.desc th { color: #86868b; font-weight: 600; text-align: right; padding: 0 0.6em 0.3em; border-bottom: 2px solid #1d1d1f; }
+.reveal table.desc td { text-align: right; padding: 0.16em 0.6em; border-bottom: 1px solid #e5e5ea; color: #424245; font-variant-numeric: tabular-nums; }
+.reveal table.desc th:first-child, .reveal table.desc td:first-child { text-align: left; padding-left: 0; color: #1d1d1f; }
+.reveal .datos .limpieza { font-size: 0.5em; color: #424245; margin-top: 0.55em; line-height: 1.32; }
+.reveal .datos .tiny { margin-top: 0.4em; }
+
+/* referencias (diapositiva 17) */
+.reveal .refs { margin-top: 1.1em; line-height: 1.35; }
+
+/* respuestas finales (diapositiva 18) */
+.reveal ol.resp { font-size: 0.76em; margin-left: 1.2em; }
+.reveal ol.resp li { margin: 0.55em 0; color: #424245; }
+.reveal ol.resp li b { color: #1d1d1f; }
+.reveal .mexico { font-size: 0.72em; margin: 1.1em 0 0.9em; padding: 0.5em 0.8em; background: #f0f7f3; border-left: 5px solid #0a7d4f; color: #1d1d1f; }
+
+/* lista de herramientas */
+.reveal table.herr { width: 100%; border-collapse: collapse; font-size: 0.78em; margin-top: 0.6em; }
+.reveal table.herr th { text-align: left; font-size: 0.72em; color: #86868b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; padding: 0 0.6em 0.5em 0; border-bottom: 2px solid #1d1d1f; }
+.reveal table.herr td { padding: 0.85em 0.6em 0.85em 0; border-bottom: 1px solid #e5e5ea; color: #424245; vertical-align: baseline; }
+.reveal table.herr td b { color: #1d1d1f; }
+.reveal table.herr td:nth-child(3), .reveal table.herr td:nth-child(4), .reveal table.herr th:nth-child(3), .reveal table.herr th:nth-child(4) { text-align: center; white-space: nowrap; }
+.reveal table.herr td:nth-child(3) { color: #0a7d4f; font-weight: 700; }
+
+.reveal .slide-number { font-size: 0.45em; color: #aeaeb2; }
+
+/* preguntas de investigación */
+.reveal ol.preguntas { font-size: 0.6em; margin-top: 0.9em; margin-left: 1.2em; }
+.reveal ol.preguntas li { margin: 0.15em 0; color: #1d1d1f; }
+
+/* modelo de dos niveles */
+.reveal .modelo { font-size: 0.62em; margin-top: 1em; color: #1d1d1f; }
+.reveal .modelo > div { margin: 0.25em 0; }
+.reveal .modelo .et { display: inline-block; width: 12em; color: #86868b; font-size: 0.85em; }
+
+/* gorro sobre una letra (β̂, R̂) sin depender de caracteres combinados */
+.reveal .gorro { position: relative; display: inline-block; }
+.reveal .gorro::after { content: "^"; position: absolute; left: 50%; transform: translateX(-50%); top: -0.42em; font-size: 0.8em; }
+
+/* tabla de contracción */
+.reveal table.contr { font-size: 0.62em; border-collapse: collapse; margin: 0; }
+.reveal table.contr th, .reveal table.contr td { padding: 0.2em 0.6em; border-bottom: 1px solid #e5e5ea; text-align: right; }
+.reveal table.contr th { color: #86868b; font-weight: 600; }
+.reveal table.contr td:first-child, .reveal table.contr th:first-child { text-align: left; color: #1d1d1f; }
+.reveal table.contr td:last-child { color: #0a7d4f; font-weight: 600; }
+
+/* diapositiva de sensibilidad */
+.reveal .sens .fila { display: grid; grid-template-columns: 5.2em 1fr 6.5em 1.4fr; align-items: center; gap: 1.2em; padding: 0.55em 0; border-bottom: 1px solid #e5e5ea; }
+.reveal .sens .eje { font-size: 0.5em; letter-spacing: 0.12em; text-transform: uppercase; color: #86868b; font-weight: 600; line-height: 1.3; }
+.reveal .sens .paso { display: flex; flex-direction: column; align-items: center; }
+.reveal .sens .paso .flecha { font-size: 2em; color: #c7c7cc; line-height: 1; }
+.reveal .sens .paso .delta { font-size: 0.55em; color: #c0392b; font-weight: 700; margin-top: 0.2em; }
+.reveal .leccion { margin-top: 1.1em; font-size: 0.6em; color: #424245; background: #f5f5f7; border-left: 4px solid #0a7d4f; padding: 0.8em 1em; line-height: 1.4; }
+.reveal .leccion b { color: #1d1d1f; }
+
+/* diapositivas de cifras: centradas en vertical y repartidas a lo ancho */
+.reveal .centro { height: 480px; display: flex; flex-direction: column; justify-content: center; gap: 1.2em; }
+.reveal .centro .cifras { justify-content: space-evenly; margin-top: 0; gap: 1.5em; }
+.reveal .centro .cifras .cifra { flex: 0 1 30%; text-align: center; }
+.reveal .centro .cifras .cifra:first-child:nth-last-child(2), .reveal .centro .cifras .cifra:last-child:nth-child(2) { flex-basis: 40%; }
+.reveal .centro .cifras .cifra .n { white-space: nowrap; }
+.reveal .centro .cifras .cifra .n { font-size: 3.6em; }
+.reveal .centro .cifras .cifra .l { font-size: 0.62em; }
+.reveal .centro > .small, .reveal .centro > div.small { text-align: center; }
+.reveal .centro .modelo { margin: 0 auto; }
+
+/* diapositiva de MV y Gibbs */
+.reveal .mvg .cifras { justify-content: space-evenly; margin-top: 0.2em; }
+.reveal .mvg .cifras .cifra { flex: 0 1 30%; text-align: center; }
+.reveal .mvg .cifras .cifra .n { font-size: 2.6em; }
+.reveal .mvg .cifras .cifra .l { font-size: 0.55em; }
+.reveal .mvg .abajo { display: flex; gap: 1.2em; align-items: center; margin-top: 0.9em; border-top: 1px solid #e5e5ea; padding-top: 0.7em; }
+.reveal .mvg .abajo .modelo { flex: 0.9; margin: 0; font-size: 0.55em; }
+.reveal .mvg .abajo .modelo > div { margin: 0.5em 0; }
+.reveal .mvg .abajo .modelo .tit { font-weight: 700; color: #1d1d1f; font-size: 1.1em; }
+.reveal .mvg .abajo .modelo .et { width: auto; font-size: 0.85em; }
+.reveal .mvg .abajo .modelo .conv { color: #6e6e73; }
+.reveal .mvg .abajo .fig { flex: 1.3; }
+.reveal .mvg .abajo .fig img { width: 100%; max-height: 290px; object-fit: contain; }
+.reveal .mvg .abajo .fig .pie { font-size: 0.5em; color: #86868b; }
+
+/* matriz de correlaciones */
+.reveal .senal { align-items: center; height: 470px; }
+.reveal .senal > div:first-child { flex: 0.8; }
+.reveal .senal > div:last-child { flex: 1.3; }
+.reveal .senal .cifra .n { font-size: 2.8em; }
+.reveal table.matriz { border-collapse: separate; border-spacing: 4px; font-size: 0.55em; margin: 0 auto; }
+.reveal table.matriz th { font-weight: 600; color: #6e6e73; padding: 0.3em 0.5em; text-align: right; vertical-align: middle; border: none; }
+.reveal table.matriz tr:first-child th { text-align: center; vertical-align: bottom; width: 5.2em; }
+.reveal table.matriz td { width: 5.2em; height: 2.6em; text-align: center; vertical-align: middle; font-weight: 700; color: #1d1d1f; border-radius: 6px; border: none; }
+.reveal table.matriz td.vacia { background: transparent; }
+.reveal .senal .pie { font-size: 0.45em; color: #86868b; text-align: center; margin-top: 0.6em; }
+
+/* diapositiva de la mezcla fósil: las 12 correlaciones */
+.reveal .fosil-dos { display: flex; gap: 1.4em; align-items: center; height: 480px; }
+.reveal .fosil-dos .izq { flex: 0.55; }
+.reveal .fosil-dos .izq .n { font-size: 2.6em; }
+.reveal .fosil-dos .der { flex: 1.45; }
+.reveal table.doce { width: 100%; border-collapse: collapse; font-size: 0.56em; }
+.reveal table.doce th { font-weight: 600; color: #6e6e73; text-align: left; padding: 0.35em 0.6em 0.35em 0; border-bottom: 1px solid #e5e5ea; vertical-align: middle; }
+.reveal table.doce tr:first-child th { font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.06em; color: #86868b; border-bottom: 2px solid #1d1d1f; }
+.reveal table.doce td { padding: 0.35em 0.6em; border-bottom: 1px solid #e5e5ea; width: 40%; vertical-align: middle; }
+.reveal table.doce tr.fosil th, .reveal table.doce tr.fosil td { background: #fdf1ef; color: #1d1d1f; }
+.reveal table.doce tr.fosil td:nth-child(2) .b0 { background: #c0392b !important; }
+.reveal .barra0 { position: relative; height: 0.8em; background: #f5f5f7; border-radius: 3px; }
+.reveal .barra0 .eje0 { position: absolute; left: 50%; top: -0.15em; bottom: -0.15em; width: 1px; background: #86868b; }
+.reveal .barra0 .b0 { position: absolute; top: 0; bottom: 0; border-radius: 3px; }
+.reveal table.doce .val { font-weight: 700; color: #1d1d1f; margin-top: 0.15em; }
+.reveal table.doce .val .muted { font-weight: 400; }
+.reveal .fosil-dos .pie { font-size: 0.5em; color: #86868b; margin-top: 0.6em; }
+
+/* diapositiva de México */
+.reveal .mex .cifras { justify-content: space-evenly; margin-top: 0.1em; }
+.reveal .mex .cifras .cifra { flex: 0 1 30%; text-align: center; }
+.reveal .mex .cifras .cifra .n { font-size: 2.6em; }
+.reveal .mex .cifras .cifra .l { font-size: 0.55em; }
+.reveal .mex .abajo { display: flex; gap: 2em; margin-top: 1.1em; align-items: center; border-top: 1px solid #e5e5ea; padding-top: 0.8em; }
+.reveal .mex .abajo > div { flex: 1; }
+.reveal .mex .tit { font-size: 0.55em; font-weight: 700; color: #1d1d1f; margin-bottom: 0.6em; }
+.reveal .mex .ritmo .fila { display: flex; align-items: center; font-size: 0.56em; margin: 0.7em 0; }
+.reveal .mex .ritmo .et { flex: 0 0 9.5em; color: #424245; }
+.reveal .mex .ritmo .b { height: 1.3em; border-radius: 3px; margin-right: 0.5em; }
+.reveal .mex .ritmo .v { font-weight: 700; color: #1d1d1f; white-space: nowrap; }
+.reveal .mex .ritmo .b { flex: 0 0 auto; }
+.reveal .mex .nota { font-size: 0.5em; color: #86868b; margin-top: 0.6em; }
+.reveal .mex .dots { display: grid; grid-template-columns: repeat(10, 1.1em); gap: 0.4em; font-size: 0.95em; }
+.reveal .mex .dot { width: 1.1em; height: 1.1em; border-radius: 50%; background: #e5e5ea; }
+.reveal .mex .dot.si { background: #0a7d4f; }
+
+/* diapositiva de elasticidades por país */
+.reveal .seis .cifras { justify-content: space-evenly; margin-top: 0; }
+.reveal .seis .cifras .cifra { flex: 0 1 30%; text-align: center; }
+.reveal .seis .cifras .cifra .n { font-size: 2.3em; }
+.reveal .seis .cifras .cifra .l { font-size: 0.5em; }
+.reveal .seis .forest { margin-top: 0.6em; border-top: 1px solid #e5e5ea; padding-top: 0.4em; }
+.reveal .seis .forest svg { display: block; max-height: 300px; }

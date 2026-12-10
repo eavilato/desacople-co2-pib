@@ -19,7 +19,7 @@ scripts/           00 descarga, 01 limpieza, 02 descriptivos y desacople, 03 ela
                    08 cifras, tablas y figuras del informe extendido (report/informe-extendido.qmd)
 output/            Tablas (versionadas) y figuras (se regeneran)
 report/            Informe final (informe.qmd), material complementario (complemento.qmd) y código R (codigo.qmd) en Quarto
-slides/            Presentación en Quarto revealjs (presentacion.qmd)
+slides/            Presentación oral en Quarto revealjs (presentacion.qmd), PDF de la presentación y de las notas, estilo y figuras
 docs/              Propuesta, signos esperados (pruebas exploratorias) y diccionario de datos
 PLAN.md            Plan y estado
 USO-IA.md          Registro de uso de herramientas de IA
@@ -41,7 +41,7 @@ quarto render report/informe.qmd        # informe final (PDF y HTML): cuerpo de 
 quarto render report/complemento.qmd    # material complementario (secciones A a C)
 quarto render report/codigo.qmd         # código R completo, documento aparte
 quarto render report/informe-extendido.qmd   # versión extendida, sin límite de páginas
-quarto render slides/presentacion.qmd
+(cd slides && quarto render presentacion.qmd && node exportar.mjs)   # presentación y PDF (diapositivas y notas)
 ```
 
 `scripts/00_descargar_datos.R` solo hace falta para actualizar los datos crudos. El diccionario y las licencias están en [`docs/fuentes-datos.md`](docs/fuentes-datos.md) y los signos esperados en [`docs/hipotesis.md`](docs/hipotesis.md). Los resultados son asociaciones entre países, no efectos causales.
