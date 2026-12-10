@@ -11,7 +11,7 @@ source("R/funciones.R")
 set.seed(1105)
 d <- read_csv("output/tables/elasticidad_paises.csv", show_col_types = FALSE) |>
   filter(caso == "todos", is.finite(beta), is.finite(ee), ee > 0)
-tema <- theme_minimal(base_size = 9) + theme(axis.text = element_text(size = 8))   # figuras al tamaño impreso
+tema <- theme_minimal(base_size = 10) + theme(axis.text = element_text(size = 9))   # figuras al tamaño impreso
 
 # 1. Máxima verosimilitud ---------------------------------------------------------------
 mv <- mv_normal(d$beta, d$ee)

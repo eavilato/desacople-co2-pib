@@ -6,13 +6,14 @@ date: 2026-12-09
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 abstract: |
-  Código R completo que produce todas las tablas y figuras del informe y del *Material complementario*. Se corre desde la raíz del repositorio (github.com/eavilato/desacople-co2-pib) con los scripts 01 a 06 en orden; `00_descargar_datos.R` solo hace falta para volver a descargar los datos crudos. Paquetes: tidyverse, ggrepel y coda.
+  Código R completo que produce todas las tablas y figuras del informe y del *Material complementario*. Se corre desde la raíz del repositorio (github.com/eavilato/desacople-co2-pib) con los scripts 01 a 07 en orden; `00_descargar_datos.R` solo hace falta para volver a descargar los datos crudos. Paquetes: tidyverse, ggrepel y coda.
 format:
   pdf:
     pdf-engine: xelatex
     toc: false
     number-sections: false
     fontsize: 10pt
+    monofont: "Menlo"   # tiene CO₂, μ y τ; la monoespaciada por omisión los pierde
     geometry: margin=2cm
     code-overflow: wrap
     include-in-header:
@@ -77,6 +78,14 @@ execute:
 
 ```{r}
 #| file: ../scripts/06_bootstrap_bloques.R
+#| echo: true
+#| eval: false
+```
+
+## `07_cifras_informe.R`
+
+```{r}
+#| file: ../scripts/07_cifras_informe.R
 #| echo: true
 #| eval: false
 ```
