@@ -79,7 +79,7 @@ Este trabajo usa datos de `r nrow(read_csv("../output/tables/paises.csv", show_c
 3. ¿Cómo se relacionan entre sí el ingreso, la educación, la salud y el bienestar percibido (satisfacción con la vida)?
 4. ¿Se relaciona el desacople con esas variables y con la mezcla de energía fósil?
 
-Los signos esperados para la pregunta 4 vienen de la propuesta: que los países con más ingreso, educación y bienestar se desacoplaran más, y que más energía fósil implicara menos desacople. Un cribado del 28 de noviembre ya había correlacionado cinco de estas variables con la elasticidad, así que las pruebas son exploratorias.
+Los signos esperados para la pregunta 4 vienen de la propuesta: que los países con más ingreso, educación y bienestar se desacoplaran más, y que más energía fósil implicara menos desacople. Estas variables se eligieron después de explorar los mismos datos, así que las pruebas son exploratorias.
 
 # Datos y variables
 
