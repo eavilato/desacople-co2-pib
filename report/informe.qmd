@@ -231,6 +231,6 @@ En cambio, el **cambio en la intensidad de carbono** se asocia fuertemente con e
 - Naciones Unidas (2015). *Acuerdo de París*. Convención Marco sobre el Cambio Climático.
 - SEMARNAT (2025). *Actualización de la Contribución Determinada a nivel Nacional 3.0 de México*. Gobierno de México. Registro de NDC de la CMNUCC, unfccc.int/sites/default/files/2025-11/NDC 3.0 México_spanish.pdf (pp. 15 y 46).
 
-# Apéndice. Código y uso de IA {.unnumbered}
+# Apéndices. Código y Material Complementario {.unnumbered}
 
-El código R completo (funciones y scripts 01 a 06) está en el documento aparte *Código R* (codigo.pdf), y con los datos en github.com/eavilato/desacople-co2-pib. El análisis se hizo en R (R Core Team, 2024) con tidyverse (Wickham y Grolemund, 2017); las referencias del bootstrap por bloques están en el Material complementario. Se usó Claude (Anthropic) como apoyo para programar y revisar el código; las decisiones de análisis son del autor.
+El código R completo (funciones y scripts 01 a 06) está en el documento aparte *Código R* (codigo.pdf), y con los datos en github.com/eavilato/desacople-co2-pib. El análisis se hizo en R (R Core Team, 2024) con tidyverse (Wickham y Grolemund, 2017); los diagnósticos del muestreador de Gibbs, los países excluidos y el bootstrap por bloques, con sus referencias, están en el documento aparte *Material complementario* (complemento.pdf, secciones A a C). Se usó Claude (Anthropic) como apoyo para programar y revisar el código; las decisiones de análisis son del autor.

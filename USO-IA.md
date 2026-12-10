@@ -1,6 +1,6 @@
 # Registro de uso de herramientas de IA
 
-Registro detallado del uso de herramientas de IA. En el informe la declaración es una sola línea del Apéndice (código y uso de IA); el detalle está aquí.
+Registro detallado del uso de herramientas de IA. En el informe la declaración es una sola línea de los Apéndices (Código y Material Complementario); el detalle está aquí.
 
 | Fecha | Herramienta | Para qué | Qué revisé o cambié yo |
 |---|---|---|---|
