@@ -1,0 +1,25 @@
+cifra,valor,descripcion
+tau_ee_x1.25,0.19826533280304892,tau de MV con errores estándar 25% mayores
+tau_ee_x0.8,0.29566191894658067,tau de MV con errores estándar 20% menores
+rho_directa_log_pib_pc_ppa,0.0038064246477191306,Spearman de la elasticidad directa con log_pib_pc_ppa
+rho_directa_capital_humano,0.102799385372692,Spearman de la elasticidad directa con capital_humano
+rho_directa_fosil_pct,-0.2735300413501755,Spearman de la elasticidad directa con fosil_pct
+rho_ee_ingreso,-0.5461935753522809,Spearman entre error estándar e ingreso
+rho_ingreso_dlog_pib,-0.33974802961547645,Spearman ingreso con cambio log del PIB
+rho_ingreso_dlog_co2,-0.7109207069500836,Spearman ingreso con cambio log del CO2
+fiabilidad_mediana,0.2643228347502623,fiabilidad mediana de la elasticidad (1 - contracción)
+cota_atenuacion_ingreso,0.31369636893146985,cota de la correlación ingreso-elasticidad corregida por atenuación
+absoluto_total,40,países con desacople absoluto y dato de ingreso
+absoluto_cuarto_rico,27,"de ellos, en el cuarto más rico"
+absoluto_cuarto_pobre,0,"de ellos, en el cuarto más pobre"
+sin_desacople_total,35,países sin desacople y con dato de ingreso
+sin_desacople_cuarto_pobre,27,"de ellos, en el cuarto más pobre"
+co2_pc_cuarto_pobre,0.3117417966728855,"CO2 per cápita mediano, cuarto más pobre"
+co2_pc_cuarto_rico,7.554463600089177,"CO2 per cápita mediano, cuarto más rico"
+pares_mexico,29,países con ingreso entre 0.74 y 1.35 veces el de México
+pares_mexico_reducen_mas,17,"de ellos, los que redujeron más su intensidad de carbono"
+rho_ev_2000_2022_intensidad,-0.5381569123900413,Spearman de la esperanza de vida 2000-2022 con el cambio en intensidad
+dif_2020,0.07188050477435126,elasticidad agrupada con 2020 menos sin 2020
+dif_2020_ee,0.027436568378423377,error estándar bootstrap de la diferencia
+dif_2020_ic_inf,0.016506650175585644,"IC 95% de la diferencia, extremo inferior"
+dif_2020_ic_sup,0.1212084489322224,"IC 95% de la diferencia, extremo superior"

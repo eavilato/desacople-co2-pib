@@ -10,7 +10,7 @@ dir.create("output/figures", showWarnings = FALSE, recursive = TRUE)
 B <- 2000
 panel <- readRDS("data/processed/panel.rds") |>
   filter(between(year, 2001, 2022), is.finite(crec_co2), is.finite(crec_pib))
-tema <- theme_minimal(base_size = 9) + theme(axis.text = element_text(size = 8))   # figura al tamaño impreso
+tema <- theme_minimal(base_size = 10) + theme(axis.text = element_text(size = 9))   # figura al tamaño impreso
 
 # 1. Elasticidad de cada país y su error estándar bootstrap (remuestreo de años) -----------
 por_pais <- function(d) {
@@ -49,12 +49,15 @@ print(agr)
 # Figura 3: distribución bootstrap de la elasticidad agrupada
 bh <- bind_rows(a1$boot, a2$boot)
 est <- filter(agr, estadistico == "agrupada")
-p <- ggplot(bh, aes(agrupada, fill = caso)) +
-  geom_histogram(bins = 40, alpha = .6, position = "identity", color = "white") +
-  geom_vline(data = est, aes(xintercept = estimado, color = caso), show.legend = FALSE) +
-  scale_fill_manual(values = c("grey40", "firebrick")) +
-  scale_color_manual(values = c("grey20", "firebrick4")) +
-  labs(x = "Elasticidad agrupada (réplicas bootstrap de países)", y = "Frecuencia", fill = NULL) +
+# Dos curvas de densidad en vez de histogramas encimados; la línea vertical es la estimación
+p <- ggplot(bh, aes(agrupada, color = caso, linetype = caso)) +
+  geom_density(linewidth = .8, key_glyph = "path") +
+  geom_vline(data = est, aes(xintercept = estimado, color = caso, linetype = caso),
+             linewidth = .4, show.legend = FALSE) +
+  scale_color_manual(values = c("grey25", "firebrick")) +
+  scale_linetype_manual(values = c("dashed", "solid")) +
+  labs(x = "Elasticidad agrupada (réplicas bootstrap)", y = "Densidad",
+       color = NULL, linetype = NULL) +
   tema + theme(legend.position = "bottom")
 ggsave("output/figures/fig3_bootstrap.png", p, width = 3.4, height = 2.2, dpi = 300)
 
