@@ -1,0 +1,46 @@
+cifra,valor,descripcion
+absoluto_estable_2015_2022,28,países con desacople absoluto con cualquier año final de 2015 a 2022
+ji2_clase_ingreso,112.6681353021978,estadístico ji cuadrada de clase de desacople por cuarto de ingreso
+ji2_clase_ingreso_p,9.999000099990002e-5,"p de permutación (10,000) de la ji cuadrada"
+absolutos_no_ricos,13,países con desacople absoluto fuera del cuarto más rico (con dato de ingreso)
+absolutos_sin_ingreso,2,países con desacople absoluto sin dato de ingreso
+absolutos_tambien_2019,31,"de los absolutos, también absolutos con 2019 como año final"
+absolutos_con_consumo,34,"de los absolutos, con CO2 de consumo"
+absolutos_consumo_absoluto,23,"de ellos, absolutos también con CO2 de consumo"
+mx_beta,0.7222530707631052,elasticidad directa de México 2001-2022
+mx_boot_ee,0.2148539202371308,error estándar bootstrap de México (réplicas de esta figura)
+mx_boot_ic_inf,0.11229243709989527,"IC 95% de percentiles de México, réplicas de esta figura"
+mx_boot_ic_sup,0.9504258621202273,"IC 95% de percentiles de México, réplicas de esta figura"
+mx_dlog_co2,0.17423708879199126,cambio log del CO2 de México 2000-2022
+mx_dlog_pib,0.493653398148827,cambio log del PIB de México 2000-2022
+mx_dlog_intensidad,-0.31941630935683574,cambio log de la intensidad de México
+mx_rango_intensidad,82,países con mayor reducción de intensidad que México
+mx_co2_pc_2000,3.954897976592334,CO2 per cápita de México 2000 (t)
+mx_co2_pc_2022,3.610020614071741,CO2 per cápita de México 2022 (t)
+mx_pico_anio,2012,año de máximo CO2 territorial de México
+mx_pico_co2,501.196,CO2 territorial máximo de México (Mt)
+mx_co2_2022,464.296,CO2 territorial de México 2022 (Mt)
+mx_dlog_consumo,0.21505172363239758,cambio log del CO2 de consumo de México
+mx_fosil_2000,96.00925065849134,mezcla fósil de México 2000 (%)
+mx_fosil_2022,94.75683658040333,mezcla fósil de México 2022 (%)
+mx_pib_pc_ppa,20717.62091304348,PIB per cápita PPA promedio de México
+mx_q_ing,3,cuarto de ingreso de México (1 = más pobre)
+mx_beta_post,0.7092436337148197,media posterior de la elasticidad de México
+mx_post_ic_inf,0.3840738229780502,"IC creíble de México, inferior"
+mx_post_ic_sup,1.0391571003682254,"IC creíble de México, superior"
+mx_p_menor_1,0.9592,P(beta < 1) de México
+mx_contraccion,0.41316515047957286,contracción de México
+mx_ee,0.21916130125194824,error estándar bootstrap de México (tabla de 03)
+beta_directa_negativas,11,países con elasticidad directa negativa
+beta_post_min,0.19739017740907097,mínima media posterior
+beta_post_max,1.2558567348213174,máxima media posterior
+beta_directa_sd,0.5550413820548459,desviación estándar de las elasticidades directas
+beta_post_sd,0.1402435057681141,desviación estándar de las medias posteriores
+beta_directa_mediana,0.7268527686833479,mediana de las elasticidades directas
+beta_directa_menor_0_ic,0,países con IC bootstrap entero bajo 0
+beta_directa_ic_inf_mayor_1,1,países con IC bootstrap entero sobre 1
+ee_mediano,0.43575795749866747,error estándar bootstrap mediano
+ee_min,0.09378658253127174,error estándar bootstrap mínimo
+ee_max,2.80458936107413,error estándar bootstrap máximo
+gibbs_beta_rhat_mayor_1.01,0,países cuyo beta_i tiene R-hat mayor que 1.01
+gibbs_beta_ess_mediano,18609.077735856,ESS mediano de los 164 beta_i

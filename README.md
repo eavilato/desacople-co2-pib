@@ -15,7 +15,8 @@ R/funciones.R      Bootstrap, permutación, máxima verosimilitud y Gibbs
 scripts/           00 descarga, 01 limpieza, 02 descriptivos y desacople, 03 elasticidad con bootstrap,
                    04 modelo bayesiano (Gibbs), 05 relaciones entre variables,
                    06 sensibilidad: bootstrap por bloques (sección C de report/complemento.qmd),
-                   07 cifras del texto del informe que no salen de una tabla anterior
+                   07 cifras del texto del informe que no salen de una tabla anterior,
+                   08 cifras, tablas y figuras del informe extendido (report/informe-extendido.qmd)
 output/            Tablas (versionadas) y figuras (se regeneran)
 report/            Informe final (informe.qmd), material complementario (complemento.qmd) y código R (codigo.qmd) en Quarto
 slides/            Presentación en Quarto revealjs (presentacion.qmd)
@@ -30,7 +31,7 @@ Requisitos: R (4.3 o posterior) y Quarto. Paquetes: `tidyverse`, `coda` (tamaño
 
 ```r
 # desde la raíz del repositorio; cada script corre en su propio entorno
-for (s in sort(list.files("scripts", "^0[1-7]_.*\\.R$", full.names = TRUE))) source(s, local = new.env())
+for (s in sort(list.files("scripts", "^0[1-8]_.*\\.R$", full.names = TRUE))) source(s, local = new.env())
 ```
 
 Corre R en UTF-8 (por ejemplo `LANG=en_US.UTF-8`); con el idioma "C" los acentos salen rotos.
@@ -39,6 +40,7 @@ Corre R en UTF-8 (por ejemplo `LANG=en_US.UTF-8`); con el idioma "C" los acentos
 quarto render report/informe.qmd        # informe final (PDF y HTML): cuerpo de 6 páginas y referencias
 quarto render report/complemento.qmd    # material complementario (secciones A a C)
 quarto render report/codigo.qmd         # código R completo, documento aparte
+quarto render report/informe-extendido.qmd   # versión extendida, sin límite de páginas
 quarto render slides/presentacion.qmd
 ```
 
