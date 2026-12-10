@@ -67,8 +67,11 @@ print(seis)
 message(sprintf("Países con elasticidad < 1: %d de %d", sum(el_todos$beta < 1), nrow(el_todos)))
 
 # 4. Comprobación: elasticidad con efectos fijos de país (solo variación dentro de cada país)
+#    y con efectos fijos de país y año (quita además los choques comunes, como 2009 y 2020)
 fe <- \(d) coef(lm(crec_co2 ~ crec_pib + factor(iso3c), data = d))[["crec_pib"]]
+fe2 <- \(d) coef(lm(crec_co2 ~ crec_pib + factor(iso3c) + factor(year), data = d))[["crec_pib"]]
 ef <- tibble(caso = c("Todos los años (2001-2022)", "Sin 2020"),
-             efectos_fijos = c(fe(panel), fe(filter(panel, year != 2020))))
+             efectos_fijos = c(fe(panel), fe(filter(panel, year != 2020))),
+             efectos_fijos_pais_anio = c(fe2(panel), fe2(filter(panel, year != 2020))))
 write_csv(ef, "output/tables/elasticidad_efectos_fijos.csv")
 print(ef)

@@ -1,6 +1,6 @@
 # Registro de uso de herramientas de IA
 
-Registro detallado del uso de herramientas de IA. En el informe la declaración es una sola línea del Apéndice C (código R); el detalle está aquí.
+Registro detallado del uso de herramientas de IA. En el informe la declaración es una sola línea de los Apéndices (Código y Material Complementario); el detalle está aquí.
 
 | Fecha | Herramienta | Para qué | Qué revisé o cambié yo |
 |---|---|---|---|
@@ -12,3 +12,4 @@ Registro detallado del uso de herramientas de IA. En el informe la declaración 
 | 2026-12-08 y 09 | Claude (Anthropic) | Corregir hallazgos de tres auditorías (PRs 16 a 19): proporción de fósiles mayor a 100 %, regla de limpieza de salud, educación y pruebas exploratorias, comparación territorial contra consumo en los mismos países, legibilidad de las figuras, CO₂ con subíndice, bienestar 2015-2022, tabla de economías excluidas, declaración de IA al Apéndice C y aclaración de que la elasticidad agrupada no tiene efectos fijos | Aprobé cada corte de correcciones y revisé el render |
 | 2026-12-09 | Claude (Anthropic) | Correlaciones entre ingreso, educación, salud y bienestar (script 05 y tabla del informe), propuesta actualizada con lo que se hizo y retoques de redacción (IDH, economías, cita de Chihara, pendiente agrupada) | Pedí estos cambios; pendiente revisar el texto final |
 | 2026-12-09 | Claude (Anthropic) | Bootstrap por bloques móviles para la elasticidad por país como sensibilidad (script 06, Apéndice C), con autocorrelación de residuos y simulación de cobertura | Pedí integrarlo como apéndice; pendiente revisar el texto final |
+| 2026-12-09 | Claude (Anthropic) | Correcciones de la cuarta auditoría: Figuras 2 y 5 guardadas al ancho impreso, código R en un documento aparte (`report/codigo.qmd`), correlaciones con la elasticidad directa, elasticidad con efectos fijos de país y año, tamaño efectivo de muestra del Gibbs y Tabla 6 dentro del margen | Pedí estas correcciones; pendiente revisar el render |

@@ -1,6 +1,6 @@
 # ¿Se desacopla el CO₂ del crecimiento económico? Panel de países, 2000 a 2022
 
-Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias Computacionales. Autor: Enrique Avila Torres. Entrega: 10 de diciembre de 2026.
+Proyecto individual del curso **Estadística Aplicada**, Maestría en Ciencias Computacionales. Autor: Enrique Avila Torres. Entrega: 9 de diciembre de 2026.
 
 **Preguntas:** ¿en cuántos países el CO₂ bajó con PIB creciente? ¿Cuánto crece el CO₂ cuando crece el PIB? ¿Se relaciona el desacople con ingreso, educación, mezcla fósil y bienestar?
 
@@ -16,7 +16,7 @@ scripts/           00 descarga, 01 limpieza, 02 descriptivos y desacople, 03 ela
                    04 modelo bayesiano (Gibbs), 05 relaciones entre variables,
                    06 sensibilidad: bootstrap por bloques (sección C de report/complemento.qmd)
 output/            Tablas (versionadas) y figuras (se regeneran)
-report/            Informe final (informe.qmd) y material complementario (complemento.qmd) en Quarto
+report/            Informe final (informe.qmd), material complementario (complemento.qmd) y código R (codigo.qmd) en Quarto
 slides/            Presentación en Quarto revealjs (presentacion.qmd)
 docs/              Propuesta, signos esperados (pruebas exploratorias) y diccionario de datos
 PLAN.md            Plan y estado
@@ -25,7 +25,7 @@ USO-IA.md          Registro de uso de herramientas de IA
 
 ## Cómo reproducir
 
-Requisitos: R (4.3 o posterior) y Quarto. Paquetes: `tidyverse` y `ggrepel` (etiquetas de la figura 2; sin él se usan etiquetas simples), y `jsonlite`, `readxl` solo para volver a descargar los datos.
+Requisitos: R (4.3 o posterior) y Quarto. Paquetes: `tidyverse`, `coda` (tamaño efectivo de muestra del Gibbs) y `ggrepel` (etiquetas de la figura 2; sin él se usan etiquetas simples), y `jsonlite`, `readxl` solo para volver a descargar los datos.
 
 ```r
 # desde la raíz del repositorio; cada script corre en su propio entorno
@@ -35,7 +35,9 @@ for (s in sort(list.files("scripts", "^0[1-6]_.*\\.R$", full.names = TRUE))) sou
 Corre R en UTF-8 (por ejemplo `LANG=en_US.UTF-8`); con el idioma "C" los acentos salen rotos.
 
 ```bash
-quarto render report/informe.qmd        # informe final (PDF y HTML)
+quarto render report/informe.qmd        # informe final (PDF y HTML): cuerpo de 6 páginas y referencias
+quarto render report/complemento.qmd    # material complementario (secciones A a C)
+quarto render report/codigo.qmd         # código R completo, documento aparte
 quarto render slides/presentacion.qmd
 ```
 

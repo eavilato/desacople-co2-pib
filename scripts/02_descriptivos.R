@@ -80,11 +80,11 @@ orden <- c("absoluto", "relativo", "sin desacople", "PIB no crece")
 dest <- c("USA", "CHN", "IND", "MEX", "DEU", "BRA", "GBR", "IDN", "JPN")
 etiquetas <- if (requireNamespace("ggrepel", quietly = TRUE)) {
   ggrepel::geom_text_repel(data = filter(paises, iso3c %in% dest), aes(label = iso3c),
-                           color = "black", size = 2.6, min.segment.length = 0,
+                           color = "black", size = 2.8, min.segment.length = 0,
                            segment.color = "grey40", segment.size = .25, seed = 1)
 } else {
   geom_text(data = filter(paises, iso3c %in% dest), aes(label = iso3c),
-            color = "black", size = 2.6, vjust = -.7, check_overlap = TRUE)
+            color = "black", size = 2.8, vjust = -.7, check_overlap = TRUE)
 }
 p <- ggplot(mutate(paises, clase = factor(clase, levels = orden)), aes(dlog_pib, dlog_co2)) +
   geom_abline(slope = 1, intercept = 0, linetype = 2, color = "grey50") +
@@ -99,6 +99,8 @@ p <- ggplot(mutate(paises, clase = factor(clase, levels = orden)), aes(dlog_pib,
                      breaks = orden) +
   labs(x = "Cambio log del PIB, 2000-2022",
        y = expression("Cambio log del " * CO[2] * ", 2000-2022"), color = NULL, shape = NULL) +
-  tema + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0)) +
-  guides(color = guide_legend(nrow = 1, override.aes = list(size = 2)))
-ggsave("output/figures/fig2_desacople.png", p, width = 4.0, height = 2.7, dpi = 300)
+  tema + theme(legend.position = "bottom", legend.margin = margin(0, 0, 0, 0),
+               legend.text = element_text(size = 8), legend.key.size = unit(8, "pt")) +
+  guides(color = guide_legend(nrow = 2, override.aes = list(size = 2)))
+# Se guarda al ancho en que se imprime (3.3 in en el informe), así la letra sale en 8-9 pt
+ggsave("output/figures/fig2_desacople.png", p, width = 3.3, height = 2.5, dpi = 300)
