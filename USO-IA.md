@@ -4,7 +4,7 @@ Registro detallado del uso de herramientas de IA. En el informe la declaración 
 
 ## Resumen
 
-Claude (Anthropic) escribió, a partir de mis instrucciones, la mayor parte del código R, de los documentos y de la redacción del informe y las diapositivas. Lo hizo en ramas `claude/*` que fusioné en `main` como los PR 1 a 30 (los commits llevan «Co-Authored-By: Claude»). Usé agentes de Claude (el «revisor estadístico» de Vera) y una revisión con Codex (OpenAI) para auditar el proyecto contra la rúbrica del curso; los hallazgos que elegí aplicar se corrigieron en los PR 14 a 30. Soy responsable de todo el contenido.
+Claude (Anthropic) escribió, a partir de mis instrucciones, la mayor parte del código R, de los documentos y de la redacción del informe y las diapositivas. Lo hizo en ramas `claude/*` que fusioné en `main` como los PR 1 a 32 (los commits llevan «Co-Authored-By: Claude»). Usé agentes de Claude (el «revisor estadístico» de Vera) y una revisión con Codex (OpenAI) para auditar el proyecto contra la rúbrica del curso; los hallazgos que elegí aplicar se corrigieron en los PR 14 a 32. Soy responsable de todo el contenido.
 
 ## Decisiones del autor
 
@@ -14,7 +14,7 @@ Claude (Anthropic) escribió, a partir de mis instrucciones, la mayor parte del 
 - Calendario: fijé la entrega para el jueves 10 de diciembre y recalendaricé el plan (PR 4).
 - Formato: elegí la versión simplificada como plantilla del informe final (PR 12 y 13).
 - Alcance: decidí descartar las versiones previas y rehacer el proyecto solo con métodos del temario, quitando REML, Holm, meta-regresión, el modelo jerárquico con covariables y los análisis extra (PR 15).
-- Auditorías: encargué cada auditoría y decidí qué hallazgos aplicar y en qué orden (PR 14, 16 a 19 y 21 a 30).
+- Auditorías: encargué cada auditoría y decidí qué hallazgos aplicar y en qué orden (PR 14, 16 a 19, 21 a 30 y 32).
 - Bootstrap por bloques: pedí agregarlo como análisis de sensibilidad en un apéndice y no como análisis principal (PR 22).
 - Cada cambio entró a `main` solo cuando yo fusioné el PR.
 
@@ -34,4 +34,5 @@ Claude (Anthropic) escribió, a partir de mis instrucciones, la mayor parte del 
 | 2026-12-06 a 2026-12-09 | Claude (agente «revisor estadístico» de Vera) y Codex (OpenAI) | Auditorías del proyecto contra la rúbrica del curso: revisiones del 6 de diciembre, revisión del PR 15 el 8 de diciembre, cuatro auditorías desde cero el 8 y 9 de diciembre, una revisión de redacción el 9 de diciembre y una auditoría con Codex el 9 de diciembre | Encargué cada auditoría y elegí qué hallazgos corregir |
 | 2026-12-09 | Claude (Anthropic) | Cuatro preguntas en el informe y ajustes de la auditoría de rúbrica (PR 21); correcciones de la auditoría final y de la segunda y tercera auditorías finales, con el material complementario en un documento aparte (PR 23, 24 y 26); mejoras en la interpretación de resultados (PR 25) | Pedí estas correcciones y aprobé cada PR |
 | 2026-12-09 | Claude (Anthropic) | Redacción del informe para un lector nuevo a partir de la revisión de redacción: hallazgos de prioridad alta (PR 28), media (PR 29) y baja (PR 30) | Pedí estas correcciones y aprobé cada PR |
+| 2026-12-10 | Claude (Anthropic) | Quinta auditoría y correcciones de prioridad media: figuras más legibles y cifras del informe calculadas en un script (PR 32) | Pedí estas correcciones y aprobé el PR |
 | 2026-12-10 | Claude (Anthropic) | Revisión de esta declaración contra el historial del repositorio y redacción del párrafo de uso de IA del informe | Pedí la revisión y aprobé el texto |
