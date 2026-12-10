@@ -2,7 +2,7 @@
 title: "Código R"
 subtitle: "¿Se desacopla el CO~2~ del crecimiento económico? Panel de 164 economías, 2000 a 2022"
 author: "Enrique Avila Torres"
-date: 2026-12-10
+date: 2026-12-09
 date-format: "D [de] MMMM [de] YYYY"
 lang: es
 abstract: |
