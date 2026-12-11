@@ -27,7 +27,7 @@ format:
 :::
 
 ::: {.notes}
-**⏱ Tiempo: 0:00 → 0:30 (30 s).** Acumulado: 0:30. Meta global: acabar en 19:25, con 35 segundos de colchón antes de los 20.
+**⏱ Tiempo: 0:00 → 0:30 (30 s).** Acumulado: 0:30. Meta global: acabar en 19:15, con 45 segundos de colchón antes de los 20.
 
 **Qué decir.** "Buenos días. Soy Enrique Avila. Mi proyecto responde una pregunta sencilla de plantear y difícil de contestar: ¿se puede hacer crecer la economía sin que crezcan igual las emisiones de CO₂? Usé datos de 164 economías entre 2000 y 2022 y las herramientas del curso: estadística descriptiva, bootstrap, máxima verosimilitud, un modelo bayesiano con muestreador de Gibbs y pruebas de permutación."
 
@@ -116,23 +116,21 @@ format:
 **Fuente.** output/tables/descriptivas.csv (tabla), muestra.csv (223 → 164), incluidos_vs_excluidos.csv (1.3%, 0.2%, poblaciones medianas), sección 2 del informe.
 :::
 
-## Seis ideas que voy a usar en toda la presentación
+## Cuatro ideas que voy a usar en toda la presentación
 
 <div class="defs">
 <div class="def"><div class="t">Desacople</div><div class="d">La economía crece más rápido que el CO₂. <b>Absoluto:</b> el CO₂ baja. <b>Relativo:</b> sube, pero menos que el PIB.</div><div class="f">Se mide de punta a punta: 2022 contra 2000.</div></div>
-<div class="def"><div class="t">Cambio en logaritmos</div><div class="d">Cuánto creció algo: log(valor 2022) − log(valor 2000). Si es chico, se lee como porcentaje.</div><div class="f">0.10 ≈ 10%; para cambios grandes, exp(x) − 1.</div></div>
 <div class="def"><div class="t">Elasticidad</div><div class="d">En qué porcentaje cambia el CO₂ cuando el PIB cambia 1% de un año a otro.</div><div class="f">1 = crecen igual; menos de 1 = el CO₂ crece menos.</div></div>
 <div class="def"><div class="t">Intensidad de carbono</div><div class="d">CO₂ por unidad de PIB. Si baja, cada unidad de producción emite menos.</div><div class="f">Su cambio = cambio del CO₂ − cambio del PIB.</div></div>
-<div class="def"><div class="t">Ciclo y tendencia</div><div class="d"><b>Ciclo:</b> cómo se mueven año con año (la elasticidad). <b>Tendencia:</b> a dónde llegaron en 22 años (la intensidad).</div></div>
 <div class="def"><div class="t">CO₂ territorial y de consumo</div><div class="d"><b>Territorial:</b> lo emitido dentro del país. <b>De consumo:</b> suma lo emitido para producir lo que importa y resta lo que exporta.</div></div>
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 2:40 → 3:35 (55 s).** Acumulado: 3:35.
+**⏱ Tiempo: 2:40 → 3:25 (45 s).** Acumulado: 3:25.
 
-**Qué decir.** "Antes de los resultados, seis ideas que voy a usar toda la charla. *Desacople*: que la economía crezca más rápido que el CO₂; es absoluto si el CO₂ de plano baja y relativo si sube, pero menos. Los cambios los mido en logaritmos, que se leen casi como porcentajes. La *elasticidad* dice en qué porcentaje cambia el CO₂ cuando el PIB cambia 1% de un año a otro: mide el ciclo. La *intensidad de carbono* es el CO₂ por unidad de PIB; su cambio en 22 años mide la tendencia. Y el CO₂ se puede contar donde se emite, el territorial, o donde se consume."
+**Qué decir.** "Antes de los resultados, cuatro ideas que voy a usar toda la charla. *Desacople*: que la economía crezca más rápido que el CO₂; es absoluto si el CO₂ de plano baja y relativo si sube, pero menos. La *elasticidad* dice en qué porcentaje cambia el CO₂ cuando el PIB cambia 1% de un año a otro. La *intensidad de carbono* es el CO₂ por unidad de PIB: si baja, cada unidad de producción emite menos. Y el CO₂ se puede contar donde se emite, el territorial, o donde se consume, el de consumo."
 
-**Dónde reaparece cada idea.** Desacople: diapositivas 6 a 8. Cambio en logaritmos: 5 a 7. Elasticidad: 9 a 12 y 15. Intensidad: 14 y 16. Ciclo y tendencia: 14. Territorial y de consumo: 8.
+**Dónde reaparece cada idea.** Desacople: diapositivas 6 a 8. Elasticidad: 9 a 12 y 15. Intensidad: 14 y 16. Territorial y de consumo: 8. Los cambios en logaritmos se explican en la nota de la 3 y en la 9; ciclo y tendencia se dicen en voz alta en la 14.
 
 **⚠ No las mezcles.** Desacople absoluto (CO₂ de 2022 menor que el de 2000) **no** es "elasticidad negativa". Estados Unidos tiene desacople absoluto y elasticidad 1.71 (diapositiva 10).
 
@@ -159,7 +157,7 @@ format:
 <div class="tiny">CO₂ total en 2022: media de 222 Mt contra mediana de 22 Mt. Por eso se describe con la mediana.</div>
 
 ::: {.notes}
-**⏱ Tiempo: 3:35 → 4:30 (55 s).** Acumulado: 4:30.
+**⏱ Tiempo: 3:25 → 4:20 (55 s).** Acumulado: 4:20.
 
 **Qué decir.** "A la izquierda, la distribución de seis variables entre los 164. Entre 2000 y 2022, la mediana entre países del PIB se multiplicó por 2.3 y la del CO₂ por 1.6: las emisiones crecieron, pero menos que la economía. Y eso con una energía que en la mediana fue 93% fósil. Uso la mediana porque las emisiones están muy concentradas: la media es diez veces la mediana, porque unos pocos países grandes emiten casi todo."
 
@@ -206,7 +204,7 @@ format:
 <div class="tiny">Cambios en logaritmos de 2000 a 2022. Absoluto: Δlog CO₂ &lt; 0 con Δlog PIB &gt; 0.</div>
 
 ::: {.notes}
-**⏱ Tiempo: 4:30 → 5:05 (35 s).** Acumulado: 5:05.
+**⏱ Tiempo: 4:20 → 4:55 (35 s).** Acumulado: 4:55.
 
 **Qué decir.** "Con esas definiciones, cada país cae en una de cuatro zonas según cómo cambiaron su PIB y su CO₂ entre 2000 y 2022. Abajo a la derecha, el PIB creció y el CO₂ bajó: **absoluto**. Debajo de la diagonal, **relativo**. Arriba de ella, sin desacople. Y a la izquierda, los países cuyo PIB no creció."
 
@@ -236,7 +234,7 @@ format:
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 5:05 → 6:20 (75 s).** Acumulado: 6:20.
+**⏱ Tiempo: 4:55 → 6:10 (75 s).** Acumulado: 6:10.
 
 **Qué decir.** "Este es el resultado. Cada punto es un país. 42 de 164, uno de cada cuatro, redujeron su CO₂ mientras su PIB crecía: son los círculos azul oscuro bajo el eje. 81 más, la mitad, se desacoplaron de forma relativa. 35 no se desacoplaron y en 6 el PIB no creció. Los de desacople absoluto son sobre todo países ricos: Alemania, Reino Unido, Estados Unidos, Japón. México está en relativo; India y China, también en relativo, con mucho crecimiento."
 
@@ -275,7 +273,7 @@ format:
 <div class="leccion"><b>El signo sobrevive, el conteo no es firme.</b> Sigue habiendo desacople absoluto en todas las variantes, pero cuántos países lo logran depende del año final y de la medida del CO₂. La caída con CO₂ de consumo es <i>compatible</i> con que parte de la reducción se traslade por el comercio; no lo prueba.</div>
 
 ::: {.notes}
-**⏱ Tiempo: 6:20 → 7:20 (60 s).** Acumulado: 7:20.
+**⏱ Tiempo: 6:10 → 7:10 (60 s).** Acumulado: 7:10.
 
 **Qué decir.** "Pero ese 42 hay que tomarlo con cuidado. Si el periodo termina en 2019, antes de la pandemia, los casos de desacople absoluto bajan a 33: el resultado depende del año final, porque 2020 bajó las emisiones y la recuperación fue incompleta. Y si en lugar de medir el CO₂ que se emite dentro del país mido el que se *consume*, sumando lo emitido en China o en otro lado para fabricar lo que el país importa y restando lo que emite para exportar, en los mismos 118 países el desacople absoluto baja de 34 a 24."
 
@@ -306,7 +304,7 @@ format:
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 7:20 → 8:40 (80 s).** Acumulado: 8:40.
+**⏱ Tiempo: 7:10 → 8:30 (80 s).** Acumulado: 8:30.
 
 **Qué decir.** "La segunda pregunta es cuánto CO₂ adicional trae crecer. Eso es la **elasticidad** que definí al inicio. Juntando todos los años de todos los países sale 0.64: 1% más de PIB va con 0.64% más de CO₂. Si fuera 1, crecerían igual; menor que 1 quiere decir que en el margen el CO₂ crece menos que el PIB. Para saber qué tan seguro estoy, remuestreé países completos 2,000 veces con bootstrap: el intervalo va de 0.54 a 0.76. Si quito 2020, cuando la pandemia hizo caer a la vez PIB y emisiones, baja a 0.57: parte de la relación viene de ese año."
 
@@ -377,7 +375,7 @@ format:
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 8:40 → 9:55 (75 s).** Acumulado: 9:55.
+**⏱ Tiempo: 8:30 → 9:45 (75 s).** Acumulado: 9:45.
 
 **Qué decir.** "También estimé la elasticidad de cada país, pero cada una sale de solo 22 cambios anuales, y eso se nota. México tiene 0.72, pero su intervalo va de 0.11 a 0.97: muy ancho, aunque excluye el 0 y el 1. 121 de los 164 países tienen una elasticidad estimada menor que 1, pero solo en 31 el intervalo bootstrap queda entero por debajo de 1. Abajo, seis países grandes: todos los intervalos son anchos. Fíjense en Alemania y Estados Unidos: los dos bajaron su CO₂ entre 2000 y 2022, y aun así su elasticidad no es negativa; la de Estados Unidos es 1.7, con el intervalo entero arriba de 1. Bajar las emisiones de punta a punta y la elasticidad de año a año son cosas distintas. Con tan pocos datos por país, cada estimación sola es ruidosa; eso motiva el modelo que sigue."
 
@@ -420,7 +418,7 @@ format:
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 9:55 → 11:50 (115 s).** Acumulado: 11:50. Es la diapositiva técnica central: no corras.
+**⏱ Tiempo: 9:45 → 11:40 (115 s).** Acumulado: 11:40. Es la diapositiva técnica central: no corras.
 
 **Qué decir.** "Para aprovechar a todos los países a la vez usé un modelo de dos niveles, el del ejemplo 24.11 de Wasserman. En el primer nivel, la elasticidad estimada de cada país es su elasticidad verdadera más ruido, con el error estándar que me dio el bootstrap. En el segundo nivel, las elasticidades verdaderas de los países vienen de una distribución común con media μ y desviación τ. Lo estimé de dos maneras: por máxima verosimilitud y con un modelo bayesiano usando el muestreador de Gibbs. Coinciden: la elasticidad media es 0.69, con intervalo creíble de 0.62 a 0.77, y la variación entre países es grande, τ de 0.26: unos dos tercios de los países estarían entre 0.44 y 0.95. Abajo a la derecha están las cuatro cadenas de Gibbs, que arrancaron en valores muy distintos: recorren la misma banda y el R̂ es 1.000, así que convergieron."
 
@@ -470,7 +468,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 11:50 → 13:20 (90 s).** Acumulado: 13:20.
+**⏱ Tiempo: 11:40 → 13:10 (90 s).** Acumulado: 13:10.
 
 **Qué decir.** "Lo interesante del modelo es la *contracción*. Cada país se acerca a la media del grupo, y se acerca más cuanto más ruidosos son sus datos. En la figura, el eje horizontal es la elasticidad estimada solo con los datos del país y el vertical la que da el modelo; la línea punteada es la media y la diagonal gris es "sin cambio": cuanto más lejos de ella cae un punto, más lo movió el modelo. Los países amarillos y naranjas, con error estándar grande, quedan casi pegados a la media; los morados oscuros, con datos precisos, casi no se mueven. En la tabla: Jamaica sola daría 2.96, un número muy ruidoso, y el modelo la lleva a 0.89; Benín sola daría un valor negativo; México casi no se mueve. Con el modelo, 87 países tienen probabilidad mayor a 0.9 de tener elasticidad menor que 1; sin el modelo, solo con bootstrap, eran 31. Pero cuidado: no es que los datos de cada país digan más; viene sobre todo de la contracción. Un país del que no supiera nada ya tendría 0.88 de probabilidad, solo por la media y la dispersión del grupo."
 
@@ -512,7 +510,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 13:20 → 14:05 (45 s).** Acumulado: 14:05.
+**⏱ Tiempo: 13:10 → 13:55 (45 s).** Acumulado: 13:55.
 
 **Qué decir.** "La tercera pregunta es cómo se relacionan el ingreso, la educación, la salud y el bienestar. La respuesta es: muchísimo. Las diez correlaciones entre ellas van de 0.75 a 0.92 en valor absoluto. Los países con más ingreso tienen más educación, viven más, pierden menos niños y dicen estar más satisfechos con su vida. Esto importa para lo que sigue: cuando vea que el desacople se relaciona con el ingreso y con la educación, no son dos hallazgos, es el mismo."
 
@@ -541,7 +539,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 14:05 → 15:35 (90 s).** Acumulado: 15:35. Es el hallazgo principal: dilo despacio.
+**⏱ Tiempo: 13:55 → 15:25 (90 s).** Acumulado: 15:25. Es el hallazgo principal: dilo despacio.
 
 **Qué decir.** "Y aquí está el resultado más claro. Mido el desacople de dos formas. Arriba, la elasticidad, que mide el ciclo: cómo se mueve el CO₂ con el PIB de un año a otro. Abajo, el cambio en la intensidad de carbono, es decir, cuánto CO₂ por unidad de PIB ganó o perdió el país en 22 años: la tendencia. Con el ingreso, la elasticidad no tiene ninguna relación: ρ de 0.00. Pero la intensidad sí, y fuerte: ρ de −0.70. Los países más ricos y más educados redujeron mucho más su intensidad de carbono. Lo mismo pasa con la esperanza de vida, el IDH y la satisfacción con la vida, todas entre −0.55 y −0.70. En resumen: el desacople parece una tendencia de largo plazo ligada al desarrollo, no una respuesta al ciclo económico."
 
@@ -582,7 +580,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 15:35 → 16:20 (45 s).** Acumulado: 16:20.
+**⏱ Tiempo: 15:25 → 16:10 (45 s).** Acumulado: 16:10.
 
 **Qué decir.** "Esperaba que los países con energía más fósil se desacoplaran menos. Pasó lo contrario: más energía fósil va con una elasticidad *menor*, ρ de −0.31. Y con la tendencia, la mezcla fósil no tiene relación. Hay dos explicaciones posibles, que no probé: en los exportadores de petróleo o minerales el PIB sigue a los precios y no al uso de energía; y donde abunda la hidráulica o la nuclear, los fósiles cubren la demanda adicional desde una base pequeña."
 
@@ -625,7 +623,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 </div>
 
 ::: {.notes}
-**⏱ Tiempo: 16:20 → 17:35 (75 s).** Acumulado: 17:35.
+**⏱ Tiempo: 16:10 → 17:25 (75 s).** Acumulado: 17:25.
 
 **Qué decir.** "¿Y México? De 2000 a 2022 su PIB creció 64% y su CO₂ 19%: desacople relativo. Su intensidad de carbono bajó 1.5% al año, mientras su PIB creció 2.2% al año. La cuenta es sencilla: si el PIB sigue creciendo 2.2% al año, para que las emisiones *bajen* la intensidad tiene que caer más de 2.2% al año, contra 1.5% hoy: 1.5 veces su ritmo actual. Y hay margen para mejorar: 17 de 29 países con un ingreso parecido redujeron su intensidad más que México."
 
@@ -658,7 +656,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 <div class="tiny refs"><b>Referencias.</b> Wasserman (2004), <i>All of Statistics</i>, caps. 8, 10 y 24 · Gelman y Rubin (1992) · Global Carbon Budget (Friedlingstein et al., 2025) · Maddison Project Database 2023 (Bolt y van Zanden, 2024) · Banco Mundial, WDI · Penn World Table 11.0 · PNUD (2025) · World Happiness Report · EIA · Naciones Unidas (2015) · SEMARNAT (2025). Análisis en R (R Core Team, 2024).</div>
 
 ::: {.notes}
-**⏱ Tiempo: 17:35 → 18:25 (50 s).** Acumulado: 18:25.
+**⏱ Tiempo: 17:25 → 18:15 (50 s).** Acumulado: 18:15.
 
 **Qué decir.** "Antes de cerrar, lo que no puedo decir. Son asociaciones entre países, no efectos causales: no digo que hacerse rico *cause* el desacople. 2020 pesa: cambia la elasticidad, y el conteo cambia si el periodo termina en 2019. Los intervalos por país cubren cerca de 92%, no 95%. El modelo toma como conocido el error de cada país. Las 12 correlaciones son exploratorias. Y faltan algunos países inestables." (Las referencias de abajo no se leen.)
 
@@ -689,7 +687,7 @@ Repito miles de veces; después de un calentamiento, los valores simulados son e
 <div class="tiny">Código y datos: github.com/eavilato/desacople-co2-pib · Informe, código R y material complementario en la entrega.</div>
 
 ::: {.notes}
-**⏱ Tiempo: 18:25 → 19:25 (60 s).** Acumulado: 19:25. Te quedan 35 segundos de colchón antes de los 20.
+**⏱ Tiempo: 18:15 → 19:15 (60 s).** Acumulado: 19:15. Te quedan 45 segundos de colchón antes de los 20.
 
 **Qué decir.** "Respondo las cuatro preguntas. Uno: uno de cada cuatro países bajó su CO₂ mientras crecía, pero el número depende de cómo se mida. Dos: en promedio, cada 1% de crecimiento trae alrededor de 0.6% más de CO₂, y eso varía mucho entre países. Tres: ingreso, educación, salud y bienestar se mueven juntos, como una sola señal de desarrollo. Cuatro: esa señal va con la tendencia del CO₂, no con su ciclo; y, al revés de lo esperado, más energía fósil va con una elasticidad menor. Para México, el reto es que su intensidad de carbono caiga más de 2.2% al año, contra 1.5% hoy. Gracias; con gusto respondo preguntas."
 
